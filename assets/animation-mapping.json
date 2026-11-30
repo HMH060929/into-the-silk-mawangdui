@@ -1,0 +1,145 @@
+[
+  {
+    "archive": "第一镜.zip",
+    "source": "第一镜/file_00000000fde481fd9176e488429c1b09.gif",
+    "output": "assets\\encounter\\envoys-animated.webp",
+    "frames": 9,
+    "duration": [
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140
+    ],
+    "loop": 0
+  },
+  {
+    "archive": "第一镜.zip",
+    "source": "第一镜/file_000000002e5481fd869c5f3f548d7412.gif",
+    "output": "assets\\painting\\bird-animated.webp",
+    "frames": 9,
+    "duration": [
+      120,
+      120,
+      120,
+      120,
+      120,
+      120,
+      120,
+      120,
+      120
+    ],
+    "loop": 0
+  },
+  {
+    "archive": "第一镜.zip",
+    "source": "第一镜/file_00000000d84081fd881912ba00b823b3.gif",
+    "output": "assets\\encounter\\xinzhui-maids-animated.webp",
+    "frames": 9,
+    "duration": [
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140
+    ],
+    "loop": 0
+  },
+  {
+    "archive": "第三境.zip",
+    "source": "第三境/file_00000000bec481fd9b7619a57e6f3641.gif",
+    "output": "assets\\painting\\beasts-animated.webp",
+    "frames": 8,
+    "duration": [
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180
+    ],
+    "loop": 0
+  },
+  {
+    "archive": "第三境.zip",
+    "source": "第三境/file_00000000c7648212add6bd51c63d0f7c.gif",
+    "output": "assets\\painting\\fish-animated.webp",
+    "frames": 9,
+    "duration": [
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180
+    ],
+    "loop": 0
+  },
+  {
+    "archive": "第三境.zip",
+    "source": "第三境/file_00000000404881fd8234808f173b05a8.gif",
+    "output": "assets\\painting\\giant-animated.webp",
+    "frames": 9,
+    "duration": [
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180
+    ],
+    "loop": 0
+  },
+  {
+    "archive": "第二镜.zip",
+    "source": "第二镜/file_00000000fcd48212863d141da859ca07.gif",
+    "output": "assets\\painting\\banquet-animated.webp",
+    "frames": 9,
+    "duration": [
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180
+    ],
+    "loop": 0
+  },
+  {
+    "archive": "第二镜.zip",
+    "source": "第二镜/file_00000000eef48230a8ee356f9a015fb1.gif",
+    "output": "assets\\painting\\roof-animated.webp",
+    "frames": 9,
+    "duration": [
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140
+    ],
+    "loop": 0
+  }
+]
