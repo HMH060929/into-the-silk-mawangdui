@@ -47,3 +47,225 @@
 [35mCSS change detected[39m css\three-realms.css
 [36mChange detected[39m assets\painting\bird-animated.webp
 [36mChange detected[39m assets\painting\bird-animated.webp
+[36mChange detected[39m assets\第一镜.zip
+[36mChange detected[39m assets\第二镜.zip
+[36mChange detected[39m assets\第三境.zip
+[31mERROR:[39m Error: EBUSY: resource busy or locked, watch 'assets\第二境 2026-11-30 17-44-02.mp4'
+    at FSWatcher.<computed> (node:internal/fs/watchers:323:19)
+    at Object.watch (node:fs:2608:36)
+    at createFsWatchInstance (C:\Users\honor\.vscode\extensions\ritwickdey.liveserver-5.7.10\node_modules\chokidar\lib\nodefs-handler.js:119:15)
+    at setFsWatchListener (C:\Users\honor\.vscode\extensions\ritwickdey.liveserver-5.7.10\node_modules\chokidar\lib\nodefs-handler.js:166:15)
+    at NodeFsHandler._watchWithNodeFs (C:\Users\honor\.vscode\extensions\ritwickdey.liveserver-5.7.10\node_modules\chokidar\lib\nodefs-handler.js:331:14)
+    at NodeFsHandler._handleFile (C:\Users\honor\.vscode\extensions\ritwickdey.liveserver-5.7.10\node_modules\chokidar\lib\nodefs-handler.js:395:23)
+    at NodeFsHandler._addToNodeFs (C:\Users\honor\.vscode\extensions\ritwickdey.liveserver-5.7.10\node_modules\chokidar\lib\nodefs-handler.js:637:21) {
+  errno: -4082,
+  syscall: 'watch',
+  code: 'EBUSY',
+  path: 'assets\\第二境 2026-11-30 17-44-02.mp4',
+  filename: 'assets\\第二境 2026-11-30 17-44-02.mp4'
+}
+[36mChange detected[39m assets\第二境 2026-11-30 17-44-02.mp4
+[36mChange detected[39m assets\第三境 2026-11-30 17-45-06.mp4
+[31mERROR:[39m Error: EBUSY: resource busy or locked, watch 'assets\第四境 2026-11-30 17-46-16.mp4'
+    at FSWatcher.<computed> (node:internal/fs/watchers:323:19)
+    at Object.watch (node:fs:2608:36)
+    at createFsWatchInstance (C:\Users\honor\.vscode\extensions\ritwickdey.liveserver-5.7.10\node_modules\chokidar\lib\nodefs-handler.js:119:15)
+    at setFsWatchListener (C:\Users\honor\.vscode\extensions\ritwickdey.liveserver-5.7.10\node_modules\chokidar\lib\nodefs-handler.js:166:15)
+    at NodeFsHandler._watchWithNodeFs (C:\Users\honor\.vscode\extensions\ritwickdey.liveserver-5.7.10\node_modules\chokidar\lib\nodefs-handler.js:331:14)
+    at NodeFsHandler._handleFile (C:\Users\honor\.vscode\extensions\ritwickdey.liveserver-5.7.10\node_modules\chokidar\lib\nodefs-handler.js:395:23)
+    at NodeFsHandler._addToNodeFs (C:\Users\honor\.vscode\extensions\ritwickdey.liveserver-5.7.10\node_modules\chokidar\lib\nodefs-handler.js:637:21) {
+  errno: -4082,
+  syscall: 'watch',
+  code: 'EBUSY',
+  path: 'assets\\第四境 2026-11-30 17-46-16.mp4',
+  filename: 'assets\\第四境 2026-11-30 17-46-16.mp4'
+}
+[36mChange detected[39m assets\第四境 2026-11-30 17-46-16.mp4
+[31mERROR:[39m Error: EBUSY: resource busy or locked, watch 'assets\第五境 2026-11-30 17-47-51.mp4'
+    at FSWatcher.<computed> (node:internal/fs/watchers:323:19)
+    at Object.watch (node:fs:2608:36)
+    at createFsWatchInstance (C:\Users\honor\.vscode\extensions\ritwickdey.liveserver-5.7.10\node_modules\chokidar\lib\nodefs-handler.js:119:15)
+    at setFsWatchListener (C:\Users\honor\.vscode\extensions\ritwickdey.liveserver-5.7.10\node_modules\chokidar\lib\nodefs-handler.js:166:15)
+    at NodeFsHandler._watchWithNodeFs (C:\Users\honor\.vscode\extensions\ritwickdey.liveserver-5.7.10\node_modules\chokidar\lib\nodefs-handler.js:331:14)
+    at NodeFsHandler._handleFile (C:\Users\honor\.vscode\extensions\ritwickdey.liveserver-5.7.10\node_modules\chokidar\lib\nodefs-handler.js:395:23)
+    at NodeFsHandler._addToNodeFs (C:\Users\honor\.vscode\extensions\ritwickdey.liveserver-5.7.10\node_modules\chokidar\lib\nodefs-handler.js:637:21) {
+  errno: -4082,
+  syscall: 'watch',
+  code: 'EBUSY',
+  path: 'assets\\第五境 2026-11-30 17-47-51.mp4',
+  filename: 'assets\\第五境 2026-11-30 17-47-51.mp4'
+}
+[36mChange detected[39m assets\第五境 2026-11-30 17-47-51.mp4
+[36mChange detected[39m index.html
+[36mChange detected[39m assets\encounter\envoys-animated.webp
+[36mChange detected[39m assets\encounter\envoys-animated.webp
+[36mChange detected[39m index.html
+[36mChange detected[39m html\realms\encounter.html
+[36mChange detected[39m assets\painting\bird-animated.webp
+[36mChange detected[39m assets\painting\bird-animated.webp
+[36mChange detected[39m assets\encounter\xinzhui-maids-animated.webp
+[36mChange detected[39m assets\encounter\xinzhui-maids-animated.webp
+[36mChange detected[39m index.html
+[36mChange detected[39m html\decode\identify-xinzhui.html
+[36mChange detected[39m html\realms\encounter.html
+[36mChange detected[39m assets\painting\beasts-animated.webp
+[36mChange detected[39m assets\painting\beasts-animated.webp
+[36mChange detected[39m html\realms\underworld.html
+[36mChange detected[39m assets\painting\fish-animated.webp
+[36mChange detected[39m assets\painting\fish-animated.webp
+[36mChange detected[39m index.html
+[36mChange detected[39m html\realms\underworld.html
+[36mChange detected[39m assets\painting\giant-animated.webp
+[36mChange detected[39m assets\painting\giant-animated.webp
+[36mChange detected[39m index.html
+[36mChange detected[39m html\decode\giant-hands.html
+[36mChange detected[39m html\realms\underworld.html
+[36mChange detected[39m assets\painting\banquet-animated.webp
+[36mChange detected[39m assets\painting\banquet-animated.webp
+[36mChange detected[39m index.html
+[36mChange detected[39m html\decode\vessels.html
+[36mChange detected[39m html\realms\human.html
+[36mChange detected[39m assets\painting\roof-animated.webp
+[36mChange detected[39m assets\painting\roof-animated.webp
+[36mChange detected[39m index.html
+[36mChange detected[39m html\realms\human.html
+[36mChange detected[39m assets\animation-mapping.json
+[36mChange detected[39m html\realms\encounter.html
+[36mChange detected[39m html\realms\human.html
+[36mChange detected[39m html\realms\underworld.html
+[36mChange detected[39m html\realms\gate.html
+[36mChange detected[39m index.html
+[36mChange detected[39m html\realms\heaven.html
+[35mCSS change detected[39m css\realm-reference.css
+[36mChange detected[39m html\realms\encounter.html
+[36mChange detected[39m html\realms\gate.html
+[36mChange detected[39m html\realms\heaven.html
+[36mChange detected[39m html\realms\human.html
+[36mChange detected[39m html\realms\underworld.html
+[35mCSS change detected[39m css\realm-reference.css
+[36mChange detected[39m html\decode\giant-hands.html
+[36mChange detected[39m assets\painting\bird-animated.webp
+[36mChange detected[39m html\realms\encounter.html
+[36mChange detected[39m html\decode\identify-xinzhui.html
+[36mChange detected[39m html\decode\vessels.html
+[36mChange detected[39m index.html
+[36mChange detected[39m html\realms\gate.html
+[36mChange detected[39m html\realms\heaven.html
+[36mChange detected[39m html\realms\human.html
+[36mChange detected[39m html\realms\underworld.html
+[36mChange detected[39m assets\animation-mapping.json
+[36mChange detected[39m assets\encounter\envoys-animated.webp
+[36mChange detected[39m assets\encounter\xinzhui-maids-animated.webp
+[36mChange detected[39m assets\painting\banquet-animated.webp
+[36mChange detected[39m assets\第二境 2026-11-30 17-44-02.mp4
+[36mChange detected[39m assets\第三境 2026-11-30 17-45-06.mp4
+[36mChange detected[39m assets\painting\beasts-animated.webp
+[36mChange detected[39m assets\painting\fish-animated.webp
+[36mChange detected[39m assets\painting\giant-animated.webp
+[36mChange detected[39m assets\painting\roof-animated.webp
+[35mCSS change detected[39m css\realm-reference.css
+[36mChange detected[39m assets\第四境 2026-11-30 17-46-16.mp4
+[36mChange detected[39m assets\第五境 2026-11-30 17-47-51.mp4
+[36mChange detected[39m assets\animation-mapping.json
+[36mChange detected[39m assets\encounter\envoys-animated.webp
+[36mChange detected[39m assets\painting\bird-animated.webp
+[36mChange detected[39m assets\encounter\xinzhui-maids-animated.webp
+[36mChange detected[39m assets\painting\banquet-animated.webp
+[36mChange detected[39m assets\painting\beasts-animated.webp
+[36mChange detected[39m assets\painting\fish-animated.webp
+[36mChange detected[39m assets\painting\giant-animated.webp
+[36mChange detected[39m assets\painting\roof-animated.webp
+[36mChange detected[39m assets\第三境 2026-11-30 17-45-06.mp4
+[36mChange detected[39m assets\第三境 2026-11-30 17-45-06.mp4
+[36mChange detected[39m assets\第二境 2026-11-30 17-44-02.mp4
+[36mChange detected[39m assets\第二境 2026-11-30 17-44-02.mp4
+[36mChange detected[39m assets\第五境 2026-11-30 17-47-51.mp4
+[36mChange detected[39m assets\第五境 2026-11-30 17-47-51.mp4
+[36mChange detected[39m assets\第四境 2026-11-30 17-46-16.mp4
+[36mChange detected[39m assets\第四境 2026-11-30 17-46-16.mp4
+[36mChange detected[39m html\decode\giant-hands.html
+[35mCSS change detected[39m css\realm-reference.css
+[36mChange detected[39m html\realms\encounter.html
+[36mChange detected[39m html\decode\giant-hands.html
+[36mChange detected[39m html\decode\identify-xinzhui.html
+[36mChange detected[39m html\decode\vessels.html
+[36mChange detected[39m index.html
+[36mChange detected[39m html\realms\gate.html
+[36mChange detected[39m html\realms\heaven.html
+[36mChange detected[39m html\realms\human.html
+[36mChange detected[39m html\realms\underworld.html
+[36mChange detected[39m assets\painting\bird-animated.webp
+[36mChange detected[39m html\decode\giant-hands.html
+[36mChange detected[39m html\realms\encounter.html
+[36mChange detected[39m html\decode\identify-xinzhui.html
+[36mChange detected[39m html\decode\vessels.html
+[36mChange detected[39m assets\animation-mapping.json
+[36mChange detected[39m assets\encounter\envoys-animated.webp
+[36mChange detected[39m assets\painting\banquet-animated.webp
+[36mChange detected[39m assets\encounter\xinzhui-maids-animated.webp
+[36mChange detected[39m assets\第三境 2026-11-30 17-45-06.mp4
+[36mChange detected[39m assets\painting\beasts-animated.webp
+[36mChange detected[39m assets\painting\fish-animated.webp
+[36mChange detected[39m assets\painting\giant-animated.webp
+[36mChange detected[39m assets\painting\roof-animated.webp
+[35mCSS change detected[39m css\realm-reference.css
+[36mChange detected[39m assets\第二境 2026-11-30 17-44-02.mp4
+[36mChange detected[39m assets\第五境 2026-11-30 17-47-51.mp4
+[36mChange detected[39m assets\第四境 2026-11-30 17-46-16.mp4
+[36mChange detected[39m assets\painting\bird-animated.webp
+[36mChange detected[39m index.html
+[36mChange detected[39m html\realms\gate.html
+[36mChange detected[39m html\realms\heaven.html
+[36mChange detected[39m html\realms\human.html
+[36mChange detected[39m html\realms\underworld.html
+[36mChange detected[39m assets\painting\bird-animated.webp
+[36mChange detected[39m assets\animation-mapping.json
+[36mChange detected[39m assets\encounter\envoys-animated.webp
+[36mChange detected[39m assets\painting\bird-animated.webp
+[36mChange detected[39m assets\encounter\xinzhui-maids-animated.webp
+[36mChange detected[39m assets\painting\banquet-animated.webp
+[36mChange detected[39m assets\painting\beasts-animated.webp
+[36mChange detected[39m assets\painting\fish-animated.webp
+[36mChange detected[39m assets\painting\giant-animated.webp
+[36mChange detected[39m assets\painting\roof-animated.webp
+[36mChange detected[39m assets\第三境 2026-11-30 17-45-06.mp4
+[36mChange detected[39m assets\第三境 2026-11-30 17-45-06.mp4
+[36mChange detected[39m assets\第二境 2026-11-30 17-44-02.mp4
+[36mChange detected[39m assets\第二境 2026-11-30 17-44-02.mp4
+[36mChange detected[39m assets\第五境 2026-11-30 17-47-51.mp4
+[36mChange detected[39m assets\第五境 2026-11-30 17-47-51.mp4
+[36mChange detected[39m assets\第四境 2026-11-30 17-46-16.mp4
+[36mChange detected[39m assets\第四境 2026-11-30 17-46-16.mp4
+[36mChange detected[39m html\decode\giant-hands.html
+[36mChange detected[39m html\decode\identify-xinzhui.html
+[35mCSS change detected[39m css\realm-reference.css
+[36mChange detected[39m html\realms\encounter.html
+[36mChange detected[39m index.html
+[36mChange detected[39m html\decode\vessels.html
+[36mChange detected[39m html\realms\gate.html
+[36mChange detected[39m html\realms\heaven.html
+[36mChange detected[39m html\realms\human.html
+[36mChange detected[39m html\realms\underworld.html
+[36mChange detected[39m assets\painting\bird-animated.webp
+[36mChange detected[39m html\decode\giant-hands.html
+[36mChange detected[39m html\realms\encounter.html
+[36mChange detected[39m index.html
+[36mChange detected[39m html\decode\identify-xinzhui.html
+[36mChange detected[39m html\decode\vessels.html
+[36mChange detected[39m assets\animation-mapping.json
+[36mChange detected[39m assets\encounter\envoys-animated.webp
+[36mChange detected[39m assets\painting\banquet-animated.webp
+[36mChange detected[39m assets\encounter\xinzhui-maids-animated.webp
+[36mChange detected[39m assets\第三境 2026-11-30 17-45-06.mp4
+[36mChange detected[39m assets\第二境 2026-11-30 17-44-02.mp4
+[36mChange detected[39m assets\painting\beasts-animated.webp
+[36mChange detected[39m assets\painting\fish-animated.webp
+[36mChange detected[39m assets\painting\giant-animated.webp
+[36mChange detected[39m assets\painting\roof-animated.webp
+[35mCSS change detected[39m css\realm-reference.css
+[36mChange detected[39m assets\第五境 2026-11-30 17-47-51.mp4
+[36mChange detected[39m assets\第四境 2026-11-30 17-46-16.mp4
+[36mChange detected[39m html\realms\gate.html
+[36mChange detected[39m html\realms\heaven.html
+[36mChange detected[39m html\realms\human.html
+[36mChange detected[39m html\realms\underworld.html
