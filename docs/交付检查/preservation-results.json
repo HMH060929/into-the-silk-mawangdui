@@ -1,0 +1,51 @@
+{
+  "backup_integrity": true,
+  "all_original_assets_byte_identical": true,
+  "original_asset_count": 59,
+  "reading_content": [
+    {
+      "file": "index.html",
+      "lost_reading_text": []
+    },
+    {
+      "file": "html/decode/giant-hands.html",
+      "lost_reading_text": []
+    },
+    {
+      "file": "html/decode/identify-xinzhui.html",
+      "lost_reading_text": []
+    },
+    {
+      "file": "html/decode/sun-bird.html",
+      "lost_reading_text": []
+    },
+    {
+      "file": "html/decode/twin-gates.html",
+      "lost_reading_text": []
+    },
+    {
+      "file": "html/decode/vessels.html",
+      "lost_reading_text": []
+    },
+    {
+      "file": "html/realms/encounter.html",
+      "lost_reading_text": []
+    },
+    {
+      "file": "html/realms/gate.html",
+      "lost_reading_text": []
+    },
+    {
+      "file": "html/realms/heaven.html",
+      "lost_reading_text": []
+    },
+    {
+      "file": "html/realms/human.html",
+      "lost_reading_text": []
+    },
+    {
+      "file": "html/realms/underworld.html",
+      "lost_reading_text": []
+    }
+  ]
+}

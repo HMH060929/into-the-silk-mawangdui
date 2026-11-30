@@ -1,0 +1,94 @@
+[
+  {
+    "original": "问题1 2026-11-29 14-22-22.mp4",
+    "bytes": 13137614,
+    "sha256": "aefe6341dd2e7f33d51c2b0980344e48004dd51c59707ab69863592ed0138a0c",
+    "duration_seconds": 8.91,
+    "frames": [
+      1.0692,
+      4.2768,
+      7.3062
+    ],
+    "contact_sheet": "reference\\screenshots\\视频内容核对\\问题1 2026-11-29 14-22-22-接触表.jpg",
+    "organized_path": "reference/videos/01-问题1.mp4"
+  },
+  {
+    "original": "示范111-29 14-27-40.mp4",
+    "bytes": 14104970,
+    "sha256": "97ad938f630c30a7fa1ce1eccacd82e708e20c1c130858c5100a5b892556ab16",
+    "duration_seconds": 9.73,
+    "frames": [
+      1.1676,
+      4.6704,
+      7.9786
+    ],
+    "contact_sheet": "reference\\screenshots\\视频内容核对\\示范111-29 14-27-40-接触表.jpg",
+    "organized_path": "reference/videos/02-示范1.mp4"
+  },
+  {
+    "original": "问题2 2026-11-29 14-25-31.mp4",
+    "bytes": 14529430,
+    "sha256": "e1fceaba2dfd3a71b7bbe5dec38e6572a4013abed381b7809bb7f23b36cf64fa",
+    "duration_seconds": 10.58,
+    "frames": [
+      1.2696,
+      5.0784,
+      8.6756
+    ],
+    "contact_sheet": "reference\\screenshots\\视频内容核对\\问题2 2026-11-29 14-25-31-接触表.jpg",
+    "organized_path": "reference/videos/03-问题2.mp4"
+  },
+  {
+    "original": "示范2 2026-11-29 14-29-03.mp4",
+    "bytes": 18857604,
+    "sha256": "bccf8f9f37f7b640e77c621ae99c2d45059cef9a0ca3cb48953586cbb18c7d95",
+    "duration_seconds": 12.43,
+    "frames": [
+      1.4915999999999998,
+      5.966399999999999,
+      10.192599999999999
+    ],
+    "contact_sheet": "reference\\screenshots\\视频内容核对\\示范2 2026-11-29 14-29-03-接触表.jpg",
+    "organized_path": "reference/videos/04-示范2.mp4"
+  },
+  {
+    "original": "五境内容.mp4",
+    "bytes": 82732023,
+    "sha256": "652588cbd8eeaaa35c8bc3c7d99d5294e9f5f7fa94b023894cfe6835a6cf63c0",
+    "duration_seconds": 46.75,
+    "frames": [
+      5.609999999999999,
+      22.439999999999998,
+      38.335
+    ],
+    "contact_sheet": "reference\\screenshots\\视频内容核对\\五境内容-接触表.jpg",
+    "supplemental_backup": "backups\\新增五境视频原始备份-20261129.zip",
+    "organized_path": "reference/videos/05-五境内容.mp4"
+  },
+  {
+    "original": "一帛入梦｜27.mp4",
+    "bytes": 168961539,
+    "sha256": "f142e8bc70fba0fea81817dd046d4038b551cce125d8b7204a2bccee6880b0ff",
+    "duration_seconds": 84.22,
+    "frames": [
+      10.106399999999999,
+      40.425599999999996,
+      69.0604
+    ],
+    "contact_sheet": "reference\\screenshots\\视频内容核对\\一帛入梦｜27-接触表.jpg",
+    "organized_path": "reference/videos/06-原版一帛入梦.mp4"
+  },
+  {
+    "original": "汉梦 · 马王堆｜27号.mp4",
+    "bytes": 81336153,
+    "sha256": "6485a408d8f991e1c9be617d660b841965113f9a7098e57dab0be072d057db79",
+    "duration_seconds": 40.84,
+    "frames": [
+      4.9008,
+      19.6032,
+      33.4888
+    ],
+    "contact_sheet": "reference\\screenshots\\视频内容核对\\汉梦 · 马王堆｜27号-接触表.jpg",
+    "organized_path": "reference/videos/07-汉梦交互参考.mp4"
+  }
+]

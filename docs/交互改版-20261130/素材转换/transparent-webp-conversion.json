@@ -1,0 +1,181 @@
+{
+  "status": "final",
+  "source": "assets/file_0000000026848212a4ac1a156edd9145.gif",
+  "destination": "assets/painting/bird-animated.webp",
+  "faithful_comparison": "docs/交互改版-20261130/素材转换/bird-animated-faithful-black.webp",
+  "format": "WEBP",
+  "size": [
+    553,
+    309
+  ],
+  "frames": 9,
+  "durations_ms": [
+    160,
+    160,
+    160,
+    160,
+    160,
+    160,
+    160,
+    160,
+    160
+  ],
+  "total_duration_ms": 1440,
+  "loop": 0,
+  "bytes": 404262,
+  "source_bytes": 572486,
+  "sha256": "086e3c7a4666e051c069dd65d0a273a30a5bc90aec0e8770c520979ea5cd3cd4",
+  "source_transparency": false,
+  "output_transparency": true,
+  "distinct_frames": 9,
+  "all_alpha_exact": true,
+  "all_visible_rgb_exact": true,
+  "no_resizing_or_cropping": true,
+  "source_edge_limit": "原GIF部分帧的右翼/卷翼已触及画布边缘，转换保留全部原画布与边缘有色像素，没有新增裁切；没有重绘或臆造原帧以外的内容。",
+  "algorithm": [
+    "逐帧以RGB最大值不超过8/255判定近黑，四连通从画布边缘填充背景。",
+    "保留与边缘不连通的内部黑色；剔除原GIF画布边缘独立的细横线/竖线连通域（细长比大于30，或小于3.5%的稀疏边界线）。",
+    "在每帧自己的轮廓上以小尺度闭合保护羽翼内部描线，并保留约2px外轮廓带；未使用固定静态遮罩。",
+    "只调整alpha，不修改任何保留像素的RGB，不裁剪不重绘；以lossless Animated WebP保存。",
+    "逐帧解码验证alpha及全部可见RGB与处理帧一致。完全透明像素下的隐藏RGB可能被WebP编码器归零，不影响显示。"
+  ],
+  "frame_checks": [
+    {
+      "frame": 0,
+      "duration_ms": 160,
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_exact_match": true,
+      "visible_rgb_exact_match": true,
+      "visible_rgb_unchanged_from_gif": true,
+      "sha256_rgba": "c5dfb5fa00b4b05f0c8e9f27bea876e4b64432f9212e6edc62619d03948849a8",
+      "source_foreground_boundary_contact_pixels": 0,
+      "source_foreground_boundary_contact_preserved": true,
+      "transparent_pixels": 84587
+    },
+    {
+      "frame": 1,
+      "duration_ms": 160,
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_exact_match": true,
+      "visible_rgb_exact_match": true,
+      "visible_rgb_unchanged_from_gif": true,
+      "sha256_rgba": "f381f259a04dba3eb171a661fa09c5fb3889daa6b7b7ad8749dc096ce4b8a142",
+      "source_foreground_boundary_contact_pixels": 16,
+      "source_foreground_boundary_contact_preserved": false,
+      "transparent_pixels": 84451
+    },
+    {
+      "frame": 2,
+      "duration_ms": 160,
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_exact_match": true,
+      "visible_rgb_exact_match": true,
+      "visible_rgb_unchanged_from_gif": true,
+      "sha256_rgba": "991886bfccb44b66c9a6c5e5658393f66e32d75a9aac0ef525a22ed99249b6a5",
+      "source_foreground_boundary_contact_pixels": 0,
+      "source_foreground_boundary_contact_preserved": true,
+      "transparent_pixels": 84761
+    },
+    {
+      "frame": 3,
+      "duration_ms": 160,
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_exact_match": true,
+      "visible_rgb_exact_match": true,
+      "visible_rgb_unchanged_from_gif": true,
+      "sha256_rgba": "0920d48f8af22e4f631b29807d9e233f05b52cf1fa0caab67727ae6cc2d0ebab",
+      "source_foreground_boundary_contact_pixels": 2,
+      "source_foreground_boundary_contact_preserved": true,
+      "transparent_pixels": 82963
+    },
+    {
+      "frame": 4,
+      "duration_ms": 160,
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_exact_match": true,
+      "visible_rgb_exact_match": true,
+      "visible_rgb_unchanged_from_gif": true,
+      "sha256_rgba": "1487a68a5cb9f4e51659449a6061be24e448b4d6a7db1243fca0f8942bb8f2b0",
+      "source_foreground_boundary_contact_pixels": 36,
+      "source_foreground_boundary_contact_preserved": true,
+      "transparent_pixels": 86195
+    },
+    {
+      "frame": 5,
+      "duration_ms": 160,
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_exact_match": true,
+      "visible_rgb_exact_match": true,
+      "visible_rgb_unchanged_from_gif": true,
+      "sha256_rgba": "8fbd7b6b771cf483159bb6861d6ecefb735772269d1bbaad58f2f9d08b6e88d1",
+      "source_foreground_boundary_contact_pixels": 0,
+      "source_foreground_boundary_contact_preserved": true,
+      "transparent_pixels": 84130
+    },
+    {
+      "frame": 6,
+      "duration_ms": 160,
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_exact_match": true,
+      "visible_rgb_exact_match": true,
+      "visible_rgb_unchanged_from_gif": true,
+      "sha256_rgba": "d9a6a162a6f89994aa5e5b791b91ba7806fcddd7fb908e2cd93098ff3b15693d",
+      "source_foreground_boundary_contact_pixels": 0,
+      "source_foreground_boundary_contact_preserved": true,
+      "transparent_pixels": 83457
+    },
+    {
+      "frame": 7,
+      "duration_ms": 160,
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_exact_match": true,
+      "visible_rgb_exact_match": true,
+      "visible_rgb_unchanged_from_gif": true,
+      "sha256_rgba": "6e5ecd60537dc75b96c45966218460f6087abbb4cb20b80c141f29d453a5f251",
+      "source_foreground_boundary_contact_pixels": 0,
+      "source_foreground_boundary_contact_preserved": true,
+      "transparent_pixels": 84032
+    },
+    {
+      "frame": 8,
+      "duration_ms": 160,
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_exact_match": true,
+      "visible_rgb_exact_match": true,
+      "visible_rgb_unchanged_from_gif": true,
+      "sha256_rgba": "db91a3fceb4e3db68aa5675ab58e166e0c38a83687a7935105adec95268581f7",
+      "source_foreground_boundary_contact_pixels": 0,
+      "source_foreground_boundary_contact_preserved": true,
+      "transparent_pixels": 84823
+    }
+  ],
+  "preview_paper": "docs/交互改版-20261130/素材转换/bird-transparent-final-all-frames-paper.jpg",
+  "preview_teal": "docs/交互改版-20261130/素材转换/bird-transparent-final-all-frames-teal.jpg"
+}

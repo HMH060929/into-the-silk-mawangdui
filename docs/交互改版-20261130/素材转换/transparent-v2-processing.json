@@ -1,0 +1,170 @@
+[
+  {
+    "frame": 0,
+    "artifacts": [
+      {
+        "pixels": 1106,
+        "bbox": [
+          0,
+          304,
+          553,
+          306
+        ]
+      }
+    ],
+    "bbox": [
+      35,
+      32,
+      545,
+      276
+    ],
+    "transparent_pixels": 89210,
+    "duration": 160
+  },
+  {
+    "frame": 1,
+    "artifacts": [],
+    "bbox": [
+      0,
+      0,
+      553,
+      309
+    ],
+    "transparent_pixels": 85606,
+    "duration": 160
+  },
+  {
+    "frame": 2,
+    "artifacts": [
+      {
+        "pixels": 1720,
+        "bbox": [
+          0,
+          0,
+          553,
+          309
+        ]
+      }
+    ],
+    "bbox": [
+      20,
+      15,
+      553,
+      255
+    ],
+    "transparent_pixels": 89290,
+    "duration": 160
+  },
+  {
+    "frame": 3,
+    "artifacts": [
+      {
+        "pixels": 1106,
+        "bbox": [
+          0,
+          300,
+          553,
+          302
+        ]
+      }
+    ],
+    "bbox": [
+      4,
+      14,
+      553,
+      248
+    ],
+    "transparent_pixels": 88035,
+    "duration": 160
+  },
+  {
+    "frame": 4,
+    "artifacts": [
+      {
+        "pixels": 1720,
+        "bbox": [
+          0,
+          0,
+          553,
+          309
+        ]
+      }
+    ],
+    "bbox": [
+      13,
+      0,
+      553,
+      240
+    ],
+    "transparent_pixels": 91135,
+    "duration": 160
+  },
+  {
+    "frame": 5,
+    "artifacts": [],
+    "bbox": [
+      0,
+      0,
+      553,
+      309
+    ],
+    "transparent_pixels": 85315,
+    "duration": 160
+  },
+  {
+    "frame": 6,
+    "artifacts": [],
+    "bbox": [
+      7,
+      21,
+      553,
+      252
+    ],
+    "transparent_pixels": 88473,
+    "duration": 160
+  },
+  {
+    "frame": 7,
+    "artifacts": [
+      {
+        "pixels": 618,
+        "bbox": [
+          3,
+          0,
+          5,
+          309
+        ]
+      }
+    ],
+    "bbox": [
+      15,
+      21,
+      550,
+      259
+    ],
+    "transparent_pixels": 88986,
+    "duration": 160
+  },
+  {
+    "frame": 8,
+    "artifacts": [
+      {
+        "pixels": 618,
+        "bbox": [
+          1,
+          0,
+          3,
+          309
+        ]
+      }
+    ],
+    "bbox": [
+      34,
+      23,
+      553,
+      263
+    ],
+    "transparent_pixels": 89267,
+    "duration": 160
+  }
+]

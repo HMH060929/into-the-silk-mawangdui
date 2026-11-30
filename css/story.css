@@ -1,0 +1,444 @@
+@font-face{font-family:Painting;src:url('../fonts/painting-subset.woff2') format('woff2');font-display:swap}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:60px;background:#071d23}body{margin:0;color:#e9ddc4;font-family:'Songti SC','STSong',serif;font-size:16px;line-height:1.9}a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,a,summary{-webkit-tap-highlight-color:transparent}a:focus-visible,summary:focus-visible{outline:2px solid #d6ad6f;outline-offset:6px}::selection{background:#a85639;color:#fff}h1,h2,p,figure{margin:0}h1,h2{font-weight:400;line-height:1.3}.masthead{position:absolute;inset:0 0 auto;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:26px 4.5%;font-size:13px;letter-spacing:.16em}.brand{display:flex;align-items:center;gap:13px;font-size:18px}.seal{display:inline-grid;place-items:center;border:1px solid #bc624c;background:#80382b;color:#f2dcc2;width:30px;height:34px;font-size:20px;line-height:1}.edition{font-size:11px;opacity:.55;letter-spacing:.35em}.menu{border-bottom:1px solid #a68a5b;padding-bottom:4px}.menu span{margin-left:22px}.waypoints{position:fixed;right:22px;top:50%;translate:0 -50%;z-index:30;display:grid;gap:14px}.waypoints a{display:grid;place-items:center;width:25px;height:25px;font-size:10px;color:#aa9877;background:#10242ac9;border:1px solid #9f8a5733;border-radius:50%;transition:color .2s,border-color .2s}.waypoints a:hover{color:#ffe2a1;border-color:#bd9b63}.skip{position:fixed;top:-100px;left:20px;z-index:100;background:#e9ddc4;color:#112c31;padding:10px}.skip:focus{top:10px}.chapter{height:230vh;position:relative;view-timeline-name:--chapter;view-timeline-axis:block}.scene{height:100svh;min-height:620px;position:sticky;top:0;overflow:hidden;isolation:isolate;background:#0a242a}.scene:after{content:'';position:absolute;inset:0;z-index:10;pointer-events:none;box-shadow:inset 0 0 140px #03141988;background:repeating-linear-gradient(0deg,#d4bb8110 0px,transparent 1px,transparent 4px);opacity:.3}.aura{position:absolute;inset:-10%;background:radial-gradient(ellipse at 35% 45%,#61787335,transparent 55%);z-index:-1}.landscape{position:absolute;inset:-8%;background:linear-gradient(#041c2580,#07252b30 50%,#061c24b0),url('../assets/fh_part1_bg-Db812tz1.webp') 45% 50%/cover;filter:saturate(.58);opacity:.75}.hero-copy{position:absolute;z-index:6;left:50%;top:47%;translate:-50% -50%;text-align:center;width:90%}.eyebrow{font-family:Arial,'PingFang SC',sans-serif;font-size:10px;letter-spacing:.28em;color:#c3a978;line-height:1.7}.hero-copy h1{font-family:Painting,'Songti SC',serif;font-size:clamp(76px,10vw,154px);letter-spacing:.13em;color:#e7d6b4;line-height:1.5;text-shadow:0 4px 35px #0008}.hero-copy h1 span{color:#c9b48b}.hero-subtitle{font-size:17px;letter-spacing:.24em;margin:8px 0 28px}.hero-rule{height:40px;width:1px;background:linear-gradient(#bb935e,transparent);margin:0 auto 20px}.hero-note{font-size:13px;color:#c0c4b6;letter-spacing:.12em}.begin{display:inline-flex;align-items:center;gap:22px;margin-top:34px;font-size:12px;letter-spacing:.2em}.begin span{border:1px solid #ad96674d;width:30px;height:40px;border-radius:20px;padding-top:5px}.mist{position:absolute;pointer-events:none;opacity:.1;width:100%;max-width:none}.mist-left{left:-36%;top:20%;rotate:15deg}.mist-right{right:-25%;bottom:-10%;width:65%;opacity:.23}.reeds{position:absolute;bottom:-12%;width:65%;max-width:none;z-index:7;filter:brightness(.65) saturate(.5);pointer-events:none}.reeds-left{left:-25%;rotate:5deg}.reeds-right{right:-20%;width:55%}.vertical-note{position:absolute;left:4.5%;top:43%;writing-mode:vertical-rl;font-size:10px;letter-spacing:.3em;opacity:.55}.scene-bottom{position:absolute;bottom:28px;left:4.5%;right:6%;display:flex;justify-content:space-between;font-size:10px;letter-spacing:.16em;color:#a8997c;z-index:12}.scene-bottom span{font-family:Arial,'PingFang SC',sans-serif;font-size:9px;letter-spacing:.18em}.interlude{padding:120px 20px;text-align:center;background:#081c22}.interlude>span{font-size:11px;letter-spacing:.3em;color:#a58b61}.interlude p{font-size:clamp(23px,3vw,38px);line-height:1.9;margin:27px 0}.interlude p span{color:#c3a16d}.interlude small{display:block;font-size:12px;color:#8e9e99;letter-spacing:.04em}.chapter-number{position:absolute;right:10%;top:8%;font-size:220px;color:#c4a56b;opacity:.035;font-family:Painting,serif;line-height:1}.composition{position:absolute;left:5%;top:13%;width:53%;height:73%;filter:drop-shadow(0 15px 20px #0005)}.layer{position:absolute;object-fit:contain;animation-duration:1ms}.copy{position:absolute;left:65%;top:50%;translate:0 -50%;width:26%;max-width:385px;z-index:5}.copy h2{font-size:clamp(34px,3.4vw,54px);letter-spacing:.08em;margin:22px 0;color:#e9ddc4}.fine-rule{display:block;background:#ba9460;height:1px;width:42px;margin:28px 0}.copy>p:not(.eyebrow){font-size:14px;line-height:2.1;color:#b8c2b8;margin-top:18px}.copy>p.annotation{font-size:10px;color:#8b9d96;border-left:1px solid #9a815546;padding-left:13px;margin-top:27px}.horizon{position:absolute;left:0;right:0;bottom:11%;height:20%;background:linear-gradient(transparent,#45605a15,transparent);border-bottom:1px solid #a8916230}.art-ground{position:absolute;left:5%;right:4%;bottom:14%;height:1px;background:linear-gradient(90deg,transparent,#a0834e66,transparent)}.canopy{width:70%;left:15%;top:5%}.soul-bird{width:18%;left:42%;top:27%}.people{position:absolute;inset:45% 0 14%}.people figure{bottom:0}.envoys{width:32%;left:5%}.xinzhui{width:51%;right:0}.people img{width:100%}figcaption{text-align:center;margin-top:22px;font-size:12px;letter-spacing:.2em;color:#bd9f6b}.human .scene{background:#252b29}.human .aura{background:radial-gradient(ellipse at 30% 45%,#9e7b4530,transparent 60%)}.roof{width:77%;left:11%;top:10%}.banquet{width:82%;left:9%;top:42%}.human-bird{width:13%;right:7%;top:30%;opacity:.65}.underworld .scene{background:#061b23}.waterlines{position:absolute;inset:0;opacity:.24;background:repeating-radial-gradient(ellipse at 22% 150%,transparent 0 70px,#51747038 71px 72px,transparent 73px 100px)}.earth{width:79%;left:10%;top:17%;z-index:3}.giant{height:42%;width:36%;left:33%;top:22%;z-index:2}.fish{width:52%;left:24%;bottom:2%;z-index:3}.beasts{width:96%;left:2%;top:42%;opacity:.65}.gate .scene{background:#172c2d}.dragons{width:78%;left:11%;top:0%;height:63%;object-fit:contain}.gate-left{width:29%;left:14%;bottom:8%;z-index:3}.gate-right{width:29%;right:14%;bottom:8%;z-index:3}.rider-left{height:34%;width:24%;left:0;top:27%}.rider-right{height:34%;width:24%;right:0;top:27%}.heaven .scene{background:#27342e}.heaven .aura{background:radial-gradient(ellipse at 35% 36%,#b99a4c2b,transparent 65%)}.sun{width:34%;height:65%;right:0;top:5%;object-fit:contain}.moon{width:31%;left:0;top:14%;height:47%}.deity{width:65%;left:16%;bottom:4%}.orbit{position:absolute;border:1px solid #b9a26d12;border-radius:50%;width:65vw;height:65vw;left:-2%;top:-15%}.orbit-two{width:50vw;height:50vw;left:5%;top:0}.ending{padding:145px 25px;text-align:center;background:radial-gradient(ellipse at 50% 0,#56715d22,transparent 70%),#0b2025}.ending h2{font-size:clamp(35px,4vw,61px);line-height:1.6;letter-spacing:.12em;margin:30px 0}.ending>p:not(.eyebrow){font-size:14px;color:#a0afa5;line-height:2.3}.text-link{display:inline-block;font-size:12px;color:#c5a778;border-bottom:1px solid #c5a77866;padding-bottom:8px;margin-top:42px}.atlas{padding:95px 9%;background:#e5ddca;color:#283c3a}.atlas-heading{display:flex;justify-content:space-between;align-items:end;margin-bottom:45px}.atlas-heading h2{font-size:44px;letter-spacing:.12em;margin-top:12px}.atlas .eyebrow{color:#8a6544}.atlas-heading>p{font-size:12px;color:#6b7468}.atlas-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 48px;align-items:start}details{border-top:1px solid #56635140}summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:16px;padding:24px 0;font-size:16px;letter-spacing:.08em}summary::-webkit-details-marker{display:none}summary>span{font-family:Arial,sans-serif;font-size:10px;color:#92734e}summary b{font-weight:400;margin-left:auto;color:#947b50}details[open]>summary b{rotate:45deg}.detail-body{padding:0 0 30px}.detail-body img{width:75%;height:180px;object-fit:contain;margin:5px auto 24px}.detail-body p{font-size:13px;color:#5b685e;line-height:2}.detail-body a{display:inline-block;font-size:11px;margin-top:20px;color:#8c573a}.object-note{display:flex;gap:24px;border-top:1px solid #56635140;margin-top:50px;padding-top:35px;align-items:start}.object-note p{font-size:11px;color:#6a7368;line-height:2}.object-note strong{font-size:14px;color:#384a43;font-weight:400}.sources{border-top:0;margin-top:20px}.sources summary{font-size:11px;padding:12px 0;color:#686e5f}.source-copy{max-width:900px;font-size:11px;color:#667061}.source-copy p{margin:10px 0}.source-copy a{text-decoration:underline;text-underline-offset:4px}footer{padding:35px 9%;display:flex;align-items:center;justify-content:space-between;font-size:10px;color:#9eaa9c}footer .brand{font-size:16px}footer>span{letter-spacing:.15em}
+/* CINEMATIC SCROLL — one camera journey in each full-viewport scene. */
+html{scroll-padding-top:0;background:#061c23}.chapter{height:420svh}.chapter.intro{height:300svh}.scene{height:100svh;min-height:0;background:#061c23!important}.scene:after{opacity:.16;box-shadow:inset 0 0 18vw #00151ba0}.scene:before{content:'';position:absolute;inset:0;z-index:8;pointer-events:none;background:linear-gradient(#061c2366,transparent 22%,transparent 65%,#061c23c9)}.aura{z-index:0;opacity:.65}.world-bg{position:absolute;inset:-15%;z-index:0;background:linear-gradient(#071e2388,#071e2310 50%,#071e23c9),url('../assets/fh_part1_bg-Db812tz1.webp') 50% 55%/cover;filter:saturate(.45) brightness(.7);opacity:.45}.distance-haze{position:absolute;inset:-20%;z-index:1;background:radial-gradient(ellipse at 50% 50%,#d1c4a31c,transparent 55%)}.depth-ring{position:absolute;left:50%;top:45%;width:75vw;aspect-ratio:1;border:1px solid #ceb68513;border-radius:50%;translate:-50% -50%;z-index:1}.composition{inset:0;width:100%;height:100%;z-index:4;filter:drop-shadow(0 18px 25px #0006);transform-origin:50% 47%}.layer{animation:none;max-width:none;object-fit:contain;will-change:transform,opacity}.chapter-number{left:7%;right:auto;top:12%;font-size:clamp(140px,20vw,300px);opacity:.05;z-index:2}.copy{inset:0;width:100%;height:100%;max-width:none;translate:none;z-index:12;pointer-events:none}.chapter-opening{position:absolute;left:12%;top:19%;max-width:75%;z-index:3}.copy .eyebrow{font-size:11px;letter-spacing:.3em}.copy h2{font-family:Painting,'Songti SC',serif;font-size:clamp(40px,5vw,78px);letter-spacing:.12em;color:#e5d2a8;margin:23px 0}.fine-rule{height:60px;width:1px;background:linear-gradient(#c0a06b,transparent);margin:25px 0}.copy>p.story-beat{position:absolute;left:50%;bottom:12%;translate:-50% 0;width:min(680px,75vw);text-align:center;font-size:clamp(16px,1.45vw,23px);line-height:2.1;letter-spacing:.12em;color:#f1e5cf;margin:0;text-shadow:0 2px 12px #001419,0 2px 26px #001419}.story-beat:before{content:'';position:absolute;inset:-22px -45px;background:radial-gradient(ellipse,#03191bd4,transparent 72%);z-index:-1;filter:blur(12px)}.copy>p.beat-note{bottom:auto;top:48%;width:min(580px,72vw);font-size:clamp(13px,1.2vw,17px);letter-spacing:.1em;color:#c7bfa8;line-height:2.4}.scene-bottom{z-index:14;opacity:.7;bottom:25px}.people{inset:0}.people figure{bottom:22%;margin:0}.envoys{width:21%;left:23%;z-index:5}.xinzhui{width:29%;right:20%;z-index:5}.people figcaption{font-size:13px;letter-spacing:.3em;white-space:nowrap;margin-top:24px;color:#d0b077}.canopy{width:40%;height:17%;left:30%;top:5%;z-index:2}.soul-bird{width:11%;height:15%;left:44.5%;top:23%;z-index:3}.art-ground{bottom:21%;left:10%;right:10%}.horizon{z-index:1;bottom:15%;height:30%}.shore{position:absolute;bottom:-28%;left:-20%;width:140%;max-width:none;z-index:3;pointer-events:none;filter:brightness(.35) saturate(.45)}.foreground{position:absolute;bottom:-30%;width:100%;max-width:none;z-index:9;filter:brightness(.55) saturate(.55);pointer-events:none}.foreground-left{left:-45%;transform-origin:20% 80%}.foreground-right{right:-40%;width:80%;transform-origin:80% 80%}.passing-cloud{position:absolute;max-width:none;pointer-events:none}.passing-cloud img{width:100%;max-width:none}.cloud-back{left:-40%;top:3%;width:150%;opacity:.1;z-index:2}.cloud-front{right:-30%;bottom:-40%;width:110%;opacity:.15;z-index:10}.threshold-shadow{position:absolute;inset:0;pointer-events:none;z-index:11;background:radial-gradient(ellipse at 50% 45%,transparent 25%,#041b2366 75%,#041b23);opacity:0}.human .world-bg{filter:sepia(.45) brightness(.55);opacity:.45}.human .composition{transform-origin:50% 57%}.roof{width:86%;height:43%;left:7%;top:-10%;z-index:5}.banquet{width:70%;height:49%;left:15%;top:32%;z-index:4}.human-bird{width:12%;height:15%;left:44%;top:15%;opacity:1;z-index:3}.curtain{position:absolute;top:-5%;height:120%;width:40%;object-fit:fill;max-width:none;z-index:10;filter:brightness(.65) saturate(.7);pointer-events:none}.curtain-left{left:-10%;transform-origin:0 0}.curtain-right{right:-10%;transform-origin:100% 0}.human .chapter-opening{left:auto;right:12%;top:16%;text-align:right}.human .fine-rule{margin-left:auto}.underworld .world-bg{opacity:.16;filter:brightness(.35) saturate(.2)}.waterlines{z-index:1;opacity:.2}.earth{width:65%;height:22%;left:17.5%;top:7%;z-index:4}.giant{height:45%;width:35%;left:32.5%;top:21%;z-index:4}.fish{width:48%;height:35%;left:26%;bottom:-4%;z-index:5}.beasts{width:95%;height:51%;left:2.5%;top:36%;z-index:3;opacity:.85}.underworld .chapter-opening{top:15%;left:9%}.underworld .chapter-opening h2{font-size:clamp(36px,4.5vw,68px)}.gate .composition{transform-origin:50% 56%}.gate .world-bg{background-position:50% 20%;filter:brightness(.6) saturate(.3)}.dragons{width:66%;height:76%;left:17%;top:-21%;z-index:3}.gate-left{width:31%;height:48%;left:12%;bottom:4%;z-index:5;transform-origin:50% 90%}.gate-right{width:31%;height:48%;right:12%;bottom:4%;z-index:5;transform-origin:50% 90%}.rider-left{width:22%;height:50%;left:-2%;top:6%;z-index:4}.rider-right{width:22%;height:50%;right:-2%;top:6%;z-index:4}.gate .chapter-opening{left:50%;top:18%;translate:-50% 0;text-align:center;width:90%}.gate .copy h2{font-size:clamp(40px,4.4vw,67px)}.gate .fine-rule{margin-left:auto;margin-right:auto}.heaven .world-bg{opacity:.2;filter:sepia(.6) brightness(.7)}.heaven .aura{background:radial-gradient(ellipse at 50% 40%,#c5a45738,transparent 65%)}.sun{width:29%;height:71%;right:10%;top:4%;z-index:4}.moon{width:27%;height:55%;left:10%;top:8%;z-index:4}.deity{width:48%;height:40%;left:26%;bottom:5%;z-index:5}.heaven .chapter-opening{left:50%;top:19%;translate:-50% 0;text-align:center;width:90%}.heaven .fine-rule{margin-left:auto;margin-right:auto}.orbit{z-index:1;left:50%;top:45%;translate:-50% -50%;width:75vw;height:75vw}.orbit-two{width:55vw;height:55vw}.interlude{min-height:65svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:100px 10%;background:#061c23}.interlude p{font-family:Painting,serif;letter-spacing:.06em}.hero-copy{z-index:6}.hero-copy h1{font-size:clamp(80px,11vw,175px)}.intro .world-bg,.intro .distance-haze,.intro .depth-ring{display:none}.landscape{opacity:.95;background-position:50% 50%;filter:saturate(.55);inset:-15%;z-index:0}.intro .reeds{bottom:-28%;filter:brightness(.55) saturate(.5)}.intro .reeds-left{width:100%;left:-40%;z-index:8}.intro .reeds-right{width:80%;right:-30%;z-index:9}.intro .mist-left{z-index:3;opacity:.13}.intro .mist-right{z-index:7;opacity:.22}.masthead{z-index:25}.ending{background:radial-gradient(ellipse at 50% 0,#657c641f,transparent 70%),#061c23}.waypoints{gap:17px}.waypoints a{border:none;background:transparent;color:#ad996d}.waypoints a:hover{color:#f6dfb1}.scene-bottom span{font-family:inherit}
+/* Each layer has an individual trajectory; the camera never stays still. */
+@supports(animation-timeline:view()){
+ .world-bg{animation:world-drift linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .distance-haze{animation:haze-cross linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .composition{animation:camera-journey linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%;--camera-start:1.65;--camera-middle:1;--camera-end:1.4;--camera-y:15vh;--camera-exit:-16vh}
+ .layer{animation:depth-travel linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%;--in-x:0vw;--in-y:35vh;--in-scale:.6;--out-x:0vw;--out-y:-25vh;--out-scale:1.3}
+ .chapter-opening{animation:opening-title linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .story-beat{animation:beat-one linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .beat-two{animation-name:beat-two}.beat-note{animation-name:beat-note}
+ .chapter-number{animation:chapter-ghost linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .cloud-back{animation:cloud-back linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .cloud-front{animation:cloud-front linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .threshold-shadow{animation:threshold-dark linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .depth-ring,.orbit{animation:ring-expand linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .foreground,.shore,.curtain{animation:foreground-left linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .foreground-right{animation-name:foreground-right}.shore{animation-name:shore-travel}.curtain-left{animation-name:curtain-left}.curtain-right{animation-name:curtain-right}
+ .intro .hero-copy{animation:hero-journey linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .intro .landscape{animation:intro-dive linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .intro .reeds-left{animation:opening-reeds-left linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .intro .reeds-right{animation:opening-reeds-right linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .intro .mist-left{animation:cloud-back linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .intro .mist-right{animation:cloud-front linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .encounter .composition{--camera-start:.8;--camera-y:12vh;--camera-end:1.9;--camera-exit:8vh}
+ .envoys{--in-x:-65vw;--in-y:10vh;--in-scale:.8;--out-x:-24vw;--out-y:10vh;--out-scale:1.25}
+ .xinzhui{--in-x:60vw;--in-y:3vh;--in-scale:.75;--out-x:28vw;--out-y:12vh;--out-scale:1.3}
+ .canopy{--in-y:-35vh;--in-scale:1.2;--out-y:-35vh}.soul-bird{--in-y:-50vh;--in-scale:.2;--out-x:-40vw;--out-y:-35vh}
+ .human .composition{--camera-start:1.7;--camera-y:28vh;--camera-middle:1;--camera-end:1.7;--camera-exit:-30vh}
+ .roof{--in-y:-50vh;--in-scale:1.5;--out-y:-50vh;--out-scale:2}.banquet{--in-y:40vh;--in-scale:.65;--out-y:20vh;--out-scale:1.2}.human-bird{--in-y:-20vh;--out-y:-70vh;--out-x:15vw}
+ .underworld .composition{--camera-start:1.15;--camera-y:-50vh;--camera-middle:1;--camera-end:1.4;--camera-exit:40vh}
+ .earth{--in-y:-35vh;--in-scale:1.35;--out-y:-40vh;--out-scale:1.65}.giant{--in-y:20vh;--in-scale:.5;--out-y:25vh;--out-scale:1.1}.fish{--in-x:-45vw;--in-y:45vh;--out-x:50vw;--out-y:35vh}.beasts{--in-x:15vw;--in-y:60vh;--in-scale:1.4;--out-x:-20vw;--out-y:50vh;--out-scale:1.6}
+ .gate .composition{--camera-start:.65;--camera-y:40vh;--camera-middle:1;--camera-end:2.7;--camera-exit:28vh}
+ .gate-left{--in-x:-25vw;--in-y:55vh;--out-x:-45vw;--out-y:35vh;--out-scale:1.6}.gate-right{--in-x:25vw;--in-y:55vh;--out-x:45vw;--out-y:35vh;--out-scale:1.6}
+ .dragons{--in-y:25vh;--in-scale:.55;--out-y:-40vh;--out-scale:1.45}.rider-left{--in-x:-60vw;--in-y:10vh;--out-x:-35vw;--out-y:-50vh}.rider-right{--in-x:60vw;--in-y:10vh;--out-x:35vw;--out-y:-50vh}
+ .heaven .composition{--camera-start:1.9;--camera-y:25vh;--camera-middle:1;--camera-end:.6;--camera-exit:-25vh}
+ .sun{--in-x:55vw;--in-y:25vh;--in-scale:1.6;--out-x:22vw;--out-y:-30vh;--out-scale:.6}.moon{--in-x:-55vw;--in-y:-20vh;--in-scale:1.7;--out-x:-22vw;--out-y:-20vh;--out-scale:.7}.deity{--in-y:55vh;--in-scale:.3;--out-y:-20vh;--out-scale:.8}
+/* 逐件读画 · 相迎样章：专属焦点逐个入画，覆盖共用 depth-travel */
+.encounter .focus-1{animation:encounter-focus-1 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+.encounter .focus-2{animation:encounter-focus-2 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+.encounter .canopy,.encounter .soul-bird{animation:encounter-focus-3 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+.encounter .soul-bird img{animation:encounter-bird-sweep linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+.encounter .beat-one{animation:encounter-beat-one linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+.encounter .beat-two{animation:encounter-beat-two linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+.encounter .beat-three{animation:encounter-beat-three linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+.encounter .beat-note{animation:encounter-beat-note linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+}
+@keyframes camera-journey{0%{transform:translateY(var(--camera-y)) scale(var(--camera-start));opacity:0}12%{opacity:1}35%{transform:translateY(0) scale(var(--camera-middle))}62%{transform:translateY(-3vh) scale(calc(var(--camera-middle) * 1.2));opacity:1}88%,100%{transform:translateY(var(--camera-exit)) scale(var(--camera-end));opacity:0}}
+@keyframes depth-travel{0%,5%{transform:translate(var(--in-x),var(--in-y)) scale(var(--in-scale));opacity:0}22%{opacity:1}37%{transform:translate(0,0) scale(1);opacity:1}63%{transform:translate(calc(var(--out-x)*.15),calc(var(--out-y)*.15)) scale(1.06);opacity:1}88%,100%{transform:translate(var(--out-x),var(--out-y)) scale(var(--out-scale));opacity:0}}
+@keyframes opening-title{0%{opacity:0;filter:blur(8px);transform:translateY(50px)}8%,17%{opacity:1;filter:blur(0);transform:translateY(0)}26%,100%{opacity:0;filter:blur(2px);transform:translateY(-60px)}}
+@keyframes beat-one{0%,25%{opacity:0;transform:translateY(35px)}31%,40%{opacity:1;transform:translateY(0)}46%,100%{opacity:0;transform:translateY(-25px)}}
+@keyframes beat-two{0%,45%{opacity:0;transform:translateY(35px)}51%,62%{opacity:1;transform:translateY(0)}69%,100%{opacity:0;transform:translateY(-25px)}}
+@keyframes beat-note{0%,78%{opacity:0;transform:translateY(30px)}85%,94%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(-25px)}}
+/* 逐件读画 · 相迎样章焦点入画 */
+@keyframes encounter-focus-1{0%,7%{opacity:0;transform:translateY(14vh) scale(.85)}13%,27%{opacity:1;transform:none;filter:brightness(1)}28%,67%{opacity:1;transform:none;filter:brightness(.7)}68%,92%{opacity:1;transform:none;filter:brightness(1)}100%{opacity:0;transform:translateY(-8vh) scale(1.05);filter:brightness(1)}}
+@keyframes encounter-focus-2{0%,27%{opacity:0;transform:translateY(12vh) scale(.85)}33%,47%{opacity:1;transform:none;filter:brightness(1)}48%,67%{opacity:1;transform:none;filter:brightness(.8)}68%,92%{opacity:1;transform:none;filter:brightness(1)}100%{opacity:0;transform:translateY(-8vh) scale(1.05);filter:brightness(1)}}
+@keyframes encounter-focus-3{0%,47%{opacity:0;transform:translateY(-10vh) scale(.9)}53%,92%{opacity:1;transform:none}100%{opacity:0;transform:translateY(-10vh) scale(1.05)}}
+@keyframes encounter-bird-sweep{0%,53%{transform:translateX(0) translateY(0)}60%{transform:translateX(8vw) translateY(-3vh)}68%,100%{transform:translateX(0) translateY(0)}}
+/* 逐件读画 · 相迎样章字幕窗口 */
+@keyframes encounter-beat-one{0%,11%{opacity:0;transform:translateY(22px)}15%,26%{opacity:1;transform:none}29%,100%{opacity:0;transform:translateY(-16px)}}
+@keyframes encounter-beat-two{0%,31%{opacity:0;transform:translateY(22px)}35%,46%{opacity:1;transform:none}49%,100%{opacity:0;transform:translateY(-16px)}}
+@keyframes encounter-beat-three{0%,51%{opacity:0;transform:translateY(22px)}55%,66%{opacity:1;transform:none}69%,100%{opacity:0;transform:translateY(-16px)}}
+@keyframes encounter-beat-note{0%,68%{opacity:0;transform:translateY(22px)}72%,89%{opacity:1;transform:none}93%,100%{opacity:0;transform:translateY(-16px)}}
+@keyframes world-drift{0%{transform:scale(1.05) translateY(8%)}100%{transform:scale(1.5) translateY(-10%)}}
+@keyframes haze-cross{0%{transform:translateX(-20%);opacity:.2}50%{opacity:.65}100%{transform:translateX(25%);opacity:.1}}
+@keyframes chapter-ghost{0%{opacity:0;transform:translateY(10vh)}15%{opacity:.08}50%{opacity:.025}85%,100%{opacity:0;transform:translateY(-30vh)}}
+@keyframes cloud-back{0%{transform:translate(-20%,15%) scale(1.1);opacity:0}30%{opacity:.12}70%{opacity:.07}100%{transform:translate(35%,-30%) scale(1.4);opacity:0}}
+@keyframes cloud-front{0%{transform:translate(20%,25%) scale(.8);opacity:0}45%{opacity:.08}75%{opacity:.3}100%{transform:translate(-40%,-45%) scale(1.8);opacity:0}}
+@keyframes shore-travel{0%{transform:translateY(25%) scale(.8);opacity:0}25%,50%{opacity:.6}100%{transform:translateY(50%) scale(1.5);opacity:0}}
+@keyframes curtain-left{0%{transform:translateX(40%) scaleX(1.6);opacity:1}36%{transform:translateX(-40%) scaleX(1);opacity:1}72%,100%{transform:translateX(-115%) scaleX(1.3);opacity:.7}}
+@keyframes curtain-right{0%{transform:translateX(-40%) scaleX(1.6);opacity:1}36%{transform:translateX(40%) scaleX(1);opacity:1}72%,100%{transform:translateX(115%) scaleX(1.3);opacity:.7}}
+@keyframes threshold-dark{0%,48%{opacity:0}75%{opacity:.8}90%,100%{opacity:1}}
+@keyframes ring-expand{0%{transform:scale(.4);opacity:0}35%{opacity:.8}100%{transform:scale(2);opacity:0}}
+@keyframes hero-journey{0%,12%{opacity:1;transform:translateY(0) scale(1);filter:blur(0)}48%{opacity:0;transform:translateY(-15vh) scale(1.4);filter:blur(6px)}100%{opacity:0;transform:translateY(-35vh) scale(2);filter:blur(10px)}}
+@keyframes intro-dive{0%{transform:scale(1);filter:saturate(.5) brightness(.75)}100%{transform:scale(1.8) translateY(-8%);filter:saturate(.6) brightness(.45)}}
+@keyframes opening-reeds-left{0%{transform:translate(0,0) scale(1)}50%{transform:translate(-15%,20%) scale(1.6)}100%{transform:translate(-70%,50%) scale(2.3)}}
+@keyframes opening-reeds-right{0%{transform:translate(0,0) scale(1)}50%{transform:translate(20%,20%) scale(1.6)}100%{transform:translate(80%,50%) scale(2.4)}}
+@media(max-width:760px){
+ .masthead{padding:22px 7%}.masthead .edition{display:none}.brand{font-size:16px}.menu{font-size:10px}.seal{width:25px;height:29px}.waypoints{right:9px;gap:13px}.waypoints a{width:17px;height:17px;font-size:9px}.chapter{height:390svh}.chapter.intro{height:280svh}.scene{height:100svh;min-height:0}.hero-copy{top:43%;width:85%}.hero-copy h1{font-size:82px;letter-spacing:.08em}.hero-subtitle{font-size:12px;line-height:2;letter-spacing:.1em}.hero-note{font-size:11px;line-height:2.1}.hero-copy>.eyebrow{font-size:7px}.hero-rule{height:25px;margin-bottom:18px}.begin{font-size:11px;margin-top:25px}.vertical-note{left:6%;font-size:8px;top:57%}.intro .reeds-left{width:180%;left:-85%;bottom:-8%}.intro .reeds-right{width:150%;right:-75%;bottom:-8%}.scene-bottom{left:7%;right:8%;font-size:8px;bottom:23px}.scene-bottom span{font-size:8px;max-width:43%;text-align:right;letter-spacing:.06em}.chapter-number{left:7%;top:9%;font-size:150px}.copy .chapter-opening{top:17%;left:9%;right:auto;max-width:80%}.copy h2,.underworld .copy h2,.gate .copy h2{font-size:40px;line-height:1.45;letter-spacing:.08em}.copy .eyebrow{font-size:9px}.fine-rule{height:40px}.copy>p.story-beat{width:80%;font-size:14px;line-height:2.2;letter-spacing:.09em;bottom:12%}.copy>p.beat-note{font-size:12px;top:44%;bottom:auto;width:76%;line-height:2.3}.composition{inset:0;width:100%;height:100%}.envoys{width:29%;left:10%;bottom:32%}.xinzhui{width:43%;right:9%;bottom:32%}.people figcaption{font-size:10px;letter-spacing:.12em;margin-top:16px}.canopy{width:68%;height:14%;left:16%;top:17%}.soul-bird{width:18%;height:12%;left:41%;top:30%}.art-ground{bottom:31%}.foreground-left{width:170%;left:-95%;bottom:-8%}.foreground-right{width:150%;right:-90%;bottom:-8%}.shore{bottom:0;width:180%;left:-40%}.roof{width:140%;height:30%;left:-20%;top:2%}.banquet{width:110%;height:37%;left:-5%;top:35%}.human-bird{width:17%;left:41.5%;top:24%;height:12%}.curtain{width:55%;height:110%;top:0}.curtain-left{left:-12%}.curtain-right{right:-12%}.human .chapter-opening{text-align:left}.human .fine-rule{margin-left:0}.earth{width:94%;left:3%;top:18%;height:15%}.giant{width:53%;left:23.5%;height:32%;top:29%}.fish{width:70%;left:15%;height:24%;bottom:15%}.beasts{width:145%;left:-22.5%;height:40%;top:39%}.dragons{width:105%;left:-2.5%;top:0;height:51%}.gate-left{width:41%;left:4%;height:36%;bottom:21%}.gate-right{width:41%;right:4%;height:36%;bottom:21%}.rider-left{width:30%;height:32%;left:-6%;top:16%}.rider-right{width:30%;height:32%;right:-6%;top:16%}.gate .chapter-opening,.heaven .chapter-opening{left:50%;translate:-50% 0;text-align:center;width:90%;top:21%}.sun{width:40%;right:3%;height:46%;top:14%}.moon{width:38%;left:3%;height:38%;top:17%}.deity{width:80%;left:10%;height:28%;bottom:18%}.orbit{width:140vw;height:140vw;top:42%}.orbit-two{width:110vw;height:110vw}.interlude{min-height:65svh;padding:80px 9%}.interlude p{font-size:26px}.interlude small{font-size:10px}.ending{padding:110px 9%}.ending h2{font-size:34px}.ending>p:not(.eyebrow){font-size:12px}.atlas{padding:65px 8%}.atlas-heading{display:block}.atlas-heading h2{font-size:36px}.atlas-heading>p{margin-top:20px;font-size:11px}.atlas-grid{grid-template-columns:1fr}.detail-body img{height:160px}.object-note{gap:15px}.object-note p{font-size:10px}footer{padding:27px 8%;gap:20px}footer>span{display:none}
+}
+@media(max-height:560px) and (min-width:761px){.copy h2{font-size:38px}.copy>p.story-beat{font-size:15px;bottom:13%}.hero-copy h1{font-size:72px}.hero-note,.hero-rule{display:none}.hero-subtitle{margin-bottom:10px}.hero-copy .begin{margin-top:12px}}
+/* A complete linear reading mode when the visitor requests less movement. */
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.chapter{height:auto}.scene{position:relative;height:auto;min-height:100svh;padding-top:65svh}.scene *{animation:none!important}.composition{height:65svh;top:0;bottom:auto;transform:none;opacity:1}.copy{position:relative;height:auto;padding:20px 9% 100px;inset:auto}.copy .chapter-opening{position:relative;inset:auto;translate:none;width:auto;max-width:none;text-align:left}.copy h2{font-size:32px}.copy h2 br{display:none}.copy .fine-rule{height:1px;width:40px;margin:20px 0}.copy>p.story-beat{position:relative;inset:auto;translate:none;width:auto;text-align:left;font-size:14px;margin:20px 0;opacity:1}.story-beat:before{display:none}.copy>p.beat-note{font-size:11px}.foreground,.curtain,.shore,.threshold-shadow,.passing-cloud{display:none}.intro .scene{height:100svh;padding-top:0}.hero-copy{opacity:1;transform:none}.chapter-number{display:none}.interlude{min-height:0;padding:80px 9%}}
+@supports not(animation-timeline:view()){
+ .chapter{height:auto}.scene{position:relative;height:auto;min-height:100svh;padding-top:65svh}.composition{height:65svh}.copy{position:relative;height:auto;padding:20px 9% 100px;inset:auto}.copy .chapter-opening{position:relative;inset:auto;translate:none;width:auto;max-width:none;text-align:left}.copy h2{font-size:32px}.copy h2 br{display:none}.copy>p.story-beat{position:relative;inset:auto;translate:none;width:auto;text-align:left;font-size:14px;margin:20px 0;opacity:1}.copy>p.beat-note{font-size:11px}.foreground,.curtain,.shore,.threshold-shadow,.passing-cloud{display:none}.intro .scene{height:100svh;padding-top:0}
+.fullframe{position:relative;inset:auto;display:block;padding:24px 9% 0}.ff-stage{height:auto;max-width:none;width:min(360px,78%);margin:0 auto;opacity:1}.ff-ring{opacity:.95}.ff-tag{opacity:1;transform:translate(-50%,0)}
+}
+/* Keep the opening title legible while reeds pass close to the lens. */
+.intro .hero-copy{z-index:11}
+@keyframes foreground-left{0%{transform:translate(12%,0) scale(1.3);opacity:1}30%{transform:translate(-40%,18%) scale(1.6);opacity:.5}60%,100%{transform:translate(-90%,40%) scale(2.2);opacity:0}}
+@keyframes foreground-right{0%{transform:translate(-15%,0) scale(1.4);opacity:1}30%{transform:translate(45%,20%) scale(1.7);opacity:.5}60%,100%{transform:translate(95%,45%) scale(2.3);opacity:0}}
+
+/* Keep the complete dragon silhouettes in view before the camera passes the gate. */
+.dragons{height:57%;top:-1%}
+@media(max-width:760px){.dragons{height:49%;top:4%}.deity{bottom:26%}.copy>p.story-beat{letter-spacing:.05em}}
+/* PHONE FIRST: a portrait camera, protected subtitle area and thumb navigation. */
+@media(max-width:760px){
+ .masthead{padding-top:max(20px,env(safe-area-inset-top));padding-left:7%;padding-right:7%}.masthead .menu{min-height:36px;display:flex;align-items:center}.waypoints{inset:auto auto max(10px,env(safe-area-inset-bottom)) 50%;translate:-50% 0;display:flex;gap:0;align-items:center;padding:0 8px;border:1px solid #b59a5e24;border-radius:28px;background:#061c23d9;backdrop-filter:blur(12px)}.waypoints a{width:38px;height:42px;font-size:11px;border-radius:50%;display:grid;place-items:center}.waypoints a:active{background:#ba996c30;color:#f4dfb6}
+ .scene-bottom{bottom:calc(65px + env(safe-area-inset-bottom));font-size:8px;left:7%;right:7%;opacity:.6}.scene-bottom span{font-size:8px}.hero-copy{top:43%;width:88%}.hero-copy h1{font-size:clamp(62px,18vw,86px);white-space:nowrap;letter-spacing:.04em}.hero-subtitle{font-size:13px;letter-spacing:.06em;margin:12px 0 24px}.hero-note{font-size:12px;letter-spacing:.07em;line-height:2}.begin{font-size:12px;min-height:44px;margin-top:22px}.vertical-note{font-size:8px;left:5%;top:62%}.copy>p.story-beat{width:84%;bottom:calc(109px + env(safe-area-inset-bottom));font-size:15px;line-height:2;letter-spacing:.025em;text-wrap:pretty}.story-beat:before{inset:-20px -16px;background:radial-gradient(ellipse,#03191bef,transparent 75%);filter:blur(8px)}.copy>p.beat-note{font-size:13px;top:43%;bottom:auto;width:80%;line-height:2.2}.copy .chapter-opening{top:19%;left:9%}.copy h2,.underworld .copy h2,.gate .copy h2{font-size:clamp(32px,9.5vw,42px)}.gate .chapter-opening,.heaven .chapter-opening{left:50%;top:21%}.copy .eyebrow{font-size:10px}
+ /* Settle the complete silhouettes above captions; entry/exit may pass the lens. */
+ .envoys{width:30%;left:10%;bottom:36%}.xinzhui{width:45%;right:8%;bottom:36%}.people figcaption{display:none}.canopy{width:64%;left:18%;height:13%;top:14%}.soul-bird{width:17%;left:41.5%;top:27%;height:11%}.art-ground{bottom:35%}.roof{width:126%;left:-13%;height:29%;top:4%}.human-bird{top:25%;height:10%}.banquet{width:96%;left:2%;height:34%;top:34%}.earth{width:90%;left:5%;height:14%;top:15%}.giant{width:54.9%;left:22.6%;height:37.7%;top:12%}.fish{width:52%;left:24%;height:15%;bottom:28%}.beasts{width:90%;left:5%;height:24%;top:44%}.dragons{width:93%;left:3.5%;height:43%;top:5%}.gate-left{width:37%;left:7%;height:31%;bottom:32%}.gate-right{width:37%;right:7%;height:31%;bottom:32%}.rider-left{width:22%;left:3.2%;height:27%;top:18%}.rider-right{width:22%;right:3.2%;height:27%;top:18%}.sun{width:36%;right:5%;height:42%;top:13%}.moon{width:35%;left:5%;height:34%;top:16%}.deity{width:76%;left:12%;height:25%;bottom:33%}.cloud-front{opacity:.1}.scene:before{background:linear-gradient(#061c2344,transparent 17%,transparent 56%,#061c23e8 84%)}
+ .interlude{min-height:55svh;padding:70px 8%}.interlude p{font-size:25px;line-height:1.9}.interlude small{font-size:12px;line-height:2}.ending{padding:95px 8%}.ending>p:not(.eyebrow){font-size:14px}.atlas-heading>p{font-size:13px}.detail-body p{font-size:14px}.detail-body a{min-height:44px;display:flex;align-items:center;font-size:12px}.atlas summary{min-height:58px;font-size:15px}.object-note p{font-size:12px}.source-copy{font-size:12px}.sources summary{font-size:12px}footer{padding-bottom:calc(90px + env(safe-area-inset-bottom))}
+}
+@supports(animation-timeline:view()){
+ @media(max-width:760px){
+ .encounter .composition{--camera-start:.85;--camera-middle:.9;--camera-end:1.5;--camera-y:12vh;--camera-exit:5vh}.human .composition{--camera-start:1.4;--camera-middle:.9;--camera-end:1.5;--camera-y:28vh;--camera-exit:-30vh}.underworld .composition{--camera-start:.96;--camera-middle:1;--camera-end:1.04;--camera-y:0;--camera-exit:6vh}.gate .composition{--camera-start:.6;--camera-middle:.9;--camera-end:2.3;--camera-y:35vh;--camera-exit:28vh}.heaven .composition{--camera-start:1.5;--camera-middle:.88;--camera-end:.6;--camera-y:25vh;--camera-exit:-25vh}
+ .envoys{--in-x:-44vw;--out-x:-16vw}.xinzhui{--in-x:44vw;--out-x:20vw}.sun{--in-x:33vw;--in-y:16vh;--in-scale:1.3;--out-x:18vw}.moon{--in-x:-33vw;--in-y:-12vh;--in-scale:1.3;--out-x:-18vw}
+ .beat-one{animation-name:phone-beat-one}.beat-two{animation-name:phone-beat-two}.beat-note{animation-name:phone-beat-note}
+ }
+}
+@keyframes phone-beat-one{0%,20%{opacity:0;transform:translateY(24px)}25%,42%{opacity:1;transform:translateY(0)}46%,100%{opacity:0;transform:translateY(-20px)}}
+@keyframes phone-beat-two{0%,47%{opacity:0;transform:translateY(24px)}52%,70%{opacity:1;transform:translateY(0)}75%,100%{opacity:0;transform:translateY(-20px)}}
+@keyframes phone-beat-note{0%,76%{opacity:0;transform:translateY(24px)}80%,93%{opacity:1;transform:translateY(0)}98%,100%{opacity:0;transform:translateY(-20px)}}
+@media(max-width:760px) and (max-height:720px){.hero-copy{top:40%}.hero-rule{height:16px;margin-bottom:12px}.hero-subtitle{margin-bottom:16px}.hero-note{font-size:11px}.begin{margin-top:10px}.copy>p.story-beat{font-size:14px;line-height:1.95;bottom:100px}.copy>p.beat-note{top:40%;bottom:auto}.canopy{top:10%}.soul-bird{top:24%}.envoys,.xinzhui{bottom:38%}.scene-bottom{font-size:7px}.scene-bottom span{font-size:7px}}
+/* Keep linear accessibility reading independent of the cinematic absolute positions. */
+@media(max-width:760px) and (prefers-reduced-motion:reduce){.copy>p.story-beat{position:relative;inset:auto;translate:none;opacity:1;font-size:15px;width:auto;text-align:left}.copy .chapter-opening{inset:auto;translate:none;width:auto;max-width:none}.scene-bottom{display:none}}
+@supports not(animation-timeline:view()){@media(max-width:760px){.copy>p.story-beat{position:relative;inset:auto;translate:none;opacity:1;font-size:15px;width:auto;text-align:left}.copy .chapter-opening{inset:auto;translate:none;width:auto;max-width:none}.scene-bottom{display:none}}}
+@media(max-width:760px){.envoys{width:36%;left:3%}.xinzhui{width:58%;right:1%}.canopy{width:76%;left:12%}}
+@media(max-width:760px) and (max-height:720px){.copy>p.story-beat{font-size:15px}}
+/* Selected portrait scenery: fixed full-screen backgrounds crossfade as chapters enter. */
+body{timeline-scope:--scenery-0,--scenery-1,--scenery-2,--scenery-3,--scenery-4,--scenery-5}
+.story-backdrops{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;background:#071e23}
+.story-backdrop{position:absolute;inset:0;overflow:hidden;opacity:0}.backdrop-0{opacity:1}
+.backdrop-image{position:absolute;inset:-2%;background-image:var(--scenery);background-size:cover;background-position:50% 50%;background-repeat:no-repeat}
+.backdrop-shade{position:absolute;inset:0;background:linear-gradient(#02161b26,transparent 22%,#031b2012 55%,#03191e99 100%)}
+main{position:relative;z-index:1}.chapter .scene{background:transparent!important}.chapter .world-bg,.intro .landscape{display:none!important}.scene:before{background:linear-gradient(#02181d22,transparent 25%,transparent 60%,#031b2055)}.scene:after{opacity:.06;box-shadow:inset 0 0 13vw #00151b60}.chapter .aura{opacity:.2}.distance-haze{opacity:.25}.depth-ring{opacity:.35}.threshold-shadow{background:radial-gradient(ellipse at 50% 45%,transparent 30%,#041b2333 80%,#041b2377)}
+.interlude{background:linear-gradient(#061c231a,#061c2366,#061c231a);text-shadow:0 2px 18px #001419}.interlude p{color:#f0dfbc}.interlude small{color:#c2c9bb}.interlude>span{color:#d0b180}.ending{background:linear-gradient(#061c2333,#061c23)}
+.intro{view-timeline-name:--chapter,--scenery-0;view-timeline-axis:block,block}.encounter{view-timeline-name:--chapter,--scenery-1;view-timeline-axis:block,block}.human{view-timeline-name:--chapter,--scenery-2;view-timeline-axis:block,block}.underworld{view-timeline-name:--chapter,--scenery-3;view-timeline-axis:block,block}.gate{view-timeline-name:--chapter,--scenery-4;view-timeline-axis:block,block}.heaven{view-timeline-name:--chapter,--scenery-5;view-timeline-axis:block,block}
+@supports(animation-timeline:view()) and (timeline-scope:--scenery-1){
+ .story-backdrop:not(.backdrop-0){animation:scenery-arrive linear both;animation-range:entry 0% entry 100%}
+ .backdrop-1{animation-timeline:--scenery-1!important}.backdrop-2{animation-timeline:--scenery-2!important}.backdrop-3{animation-timeline:--scenery-3!important}.backdrop-4{animation-timeline:--scenery-4!important}.backdrop-5{animation-timeline:--scenery-5!important}
+ .backdrop-image{animation:scenery-parallax linear both;animation-range:entry 0% exit 100%}
+ .backdrop-0 .backdrop-image{animation-timeline:--scenery-0}.backdrop-1 .backdrop-image{animation-timeline:--scenery-1}.backdrop-2 .backdrop-image{animation-timeline:--scenery-2}.backdrop-3 .backdrop-image{animation-timeline:--scenery-3}.backdrop-4 .backdrop-image{animation-timeline:--scenery-4}.backdrop-5 .backdrop-image{animation-timeline:--scenery-5}
+}
+@keyframes scenery-arrive{0%{opacity:0}100%{opacity:1}}
+@keyframes scenery-parallax{0%{transform:translateY(1.5%) scale(1.03)}100%{transform:translateY(-2%) scale(1.12)}}
+@media(max-width:760px){.backdrop-image{background-position:50% 45%}.copy>p.story-beat{text-shadow:0 2px 10px #001419,0 2px 22px #001419}.chapter-opening h2{text-shadow:0 2px 24px #001419aa}.intro .hero-copy{text-shadow:0 2px 20px #001419aa}.scene:before{background:linear-gradient(#061c231a,transparent 22%,transparent 55%,#03191e66 90%)}.intro .reeds{opacity:.7}}
+/* Static reading also keeps a distinct environment for every chapter. */
+@media(prefers-reduced-motion:reduce){.story-backdrops{display:none}.intro{--static-scenery:url(../assets/backgrounds/intro.webp)}.encounter{--static-scenery:url(../assets/backgrounds/encounter-lakeshore.webp)}.human{--static-scenery:url(../assets/backgrounds/human.webp)}.underworld{--static-scenery:url(../assets/backgrounds/underworld.webp)}.gate{--static-scenery:url(../assets/backgrounds/gate.webp)}.heaven{--static-scenery:url(../assets/backgrounds/heaven.webp)}.chapter .scene{background:linear-gradient(#061c2333,#061c2388),var(--static-scenery) center/cover!important}}
+@supports not((animation-timeline:view()) and (timeline-scope:--scenery-1)){.story-backdrops{display:none}.intro{--static-scenery:url(../assets/backgrounds/intro.webp)}.encounter{--static-scenery:url(../assets/backgrounds/encounter-lakeshore.webp)}.human{--static-scenery:url(../assets/backgrounds/human.webp)}.underworld{--static-scenery:url(../assets/backgrounds/underworld.webp)}.gate{--static-scenery:url(../assets/backgrounds/gate.webp)}.heaven{--static-scenery:url(../assets/backgrounds/heaven.webp)}.chapter .scene{background:linear-gradient(#061c2333,#061c2388),var(--static-scenery) center/cover!important}}
+/* Responsive picture layers: positioning classes stay on the outer picture, inner images fill the layer. */
+picture.layer>img{display:block;width:100%;height:100%;object-fit:contain}
+.passing-cloud picture{display:block;width:100%}
+.passing-cloud picture img{width:100%;max-width:none}
+picture.mist>img,picture.shore>img{display:block;width:100%;max-width:none}
+/* ===== 三幕逐件入画：手机端专属焦点，覆盖共用 depth-travel；桌面端保持原 depth-travel ===== */
+@supports(animation-timeline:view()){@media(max-width:760px){
+ .underworld .composition{animation:uw-camera linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .underworld .chapter-opening{animation:uw-opening linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .underworld .focus-1{animation:uw-focus-1 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .underworld .focus-2{animation:uw-focus-2 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .underworld .focus-3{animation:uw-focus-3 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .underworld .focus-4{animation:uw-focus-4 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .underworld .beat-one{animation:uw-beat-1 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .underworld .beat-two{animation:uw-beat-2 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .underworld .beat-three{animation:uw-beat-3 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .underworld .beat-four{animation:uw-beat-4 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .underworld .beat-note{animation:uw-beat-note linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+.underworld .copy p.beat-note{top:auto;bottom:calc(109px + env(safe-area-inset-bottom));width:84%}
+}}
+@keyframes uw-opening{0%,3%{opacity:1;transform:none}7%,100%{opacity:0;transform:translateY(-4vh)}}
+@keyframes uw-camera{0%{opacity:0;transform:scale(var(--camera-start)) translateY(var(--camera-y))}7%,94%{opacity:1;transform:scale(var(--camera-middle)) translateY(0)}100%{opacity:0;transform:scale(var(--camera-end)) translateY(var(--camera-exit))}}
+@keyframes uw-focus-1{0%,4%{opacity:0;transform:translateY(8vh) scale(.92)}8%,18%{opacity:1;transform:none;filter:brightness(1)}20%,78%{opacity:1;transform:none;filter:brightness(.72)}80%,94%{opacity:1;transform:none;filter:brightness(1)}96%,100%{opacity:0;transform:translateY(-6vh) scale(1.04)}}
+@keyframes uw-focus-2{0%,24%{opacity:0;transform:translateY(-7vh)}28%,38%{opacity:1;transform:none;filter:brightness(1)}40%,78%{opacity:1;transform:none;filter:brightness(.78)}80%,94%{opacity:1;transform:none;filter:brightness(1)}96%,100%{opacity:0;transform:translateY(-6vh)}}
+@keyframes uw-focus-3{0%,44%{opacity:0;transform:translateY(10vh) scale(.92)}48%,58%{opacity:1;transform:none;filter:brightness(1)}60%,78%{opacity:1;transform:none;filter:brightness(.78)}80%,94%{opacity:1;transform:none;filter:brightness(1)}96%,100%{opacity:0;transform:translateY(-6vh)}}
+@keyframes uw-focus-4{0%,64%{opacity:0;transform:translateY(8vh) scale(.94)}68%,78%{opacity:1;transform:none;filter:brightness(1)}80%,94%{opacity:1;transform:none;filter:brightness(1)}96%,100%{opacity:0;transform:translateY(-6vh)}}
+@keyframes uw-beat-1{0%,8%{opacity:0;transform:translateY(20px)}12%,20%{opacity:1;transform:none}24%,100%{opacity:0;transform:translateY(-16px)}}
+@keyframes uw-beat-2{0%,28%{opacity:0;transform:translateY(20px)}32%,40%{opacity:1;transform:none}44%,100%{opacity:0;transform:translateY(-16px)}}
+@keyframes uw-beat-3{0%,48%{opacity:0;transform:translateY(20px)}52%,60%{opacity:1;transform:none}64%,100%{opacity:0;transform:translateY(-16px)}}
+@keyframes uw-beat-4{0%,68%{opacity:0;transform:translateY(20px)}72%,80%{opacity:1;transform:none}84%,100%{opacity:0;transform:translateY(-16px)}}
+@keyframes uw-beat-note{0%,78%{opacity:0;transform:translateY(20px)}82%,93%{opacity:1;transform:none}97%,100%{opacity:0;transform:translateY(-16px)}}
+
+@supports(animation-timeline:view()){@media(max-width:760px){
+ .gate .composition{animation:gate-camera linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .gate .chapter-opening{animation:gate-opening linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .gate .focus-1{animation:gate-focus-1 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .gate .focus-2{animation:gate-focus-2 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .gate .focus-3{animation:gate-focus-3 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .gate .beat-one{animation:gate-beat-1 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .gate .beat-two{animation:gate-beat-2 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .gate .beat-three{animation:gate-beat-3 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .gate .beat-four{animation:gate-beat-4 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .gate .beat-note{animation:gate-beat-note linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .gate .copy p.beat-note{top:auto;bottom:calc(109px + env(safe-area-inset-bottom));width:84%}
+}}
+@keyframes gate-opening{0%,3%{opacity:1;transform:none}7%,100%{opacity:0;transform:translateY(-4vh)}}
+@keyframes gate-camera{0%{opacity:0;transform:scale(.96)}7%,94%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(1.04) translateY(6vh)}}
+@keyframes gate-focus-1{0%,4%{opacity:0;transform:translateY(8vh) scale(.94)}8%,38%{opacity:1;transform:none;filter:brightness(1)}40%,78%{opacity:1;transform:none;filter:brightness(.72)}80%,94%{opacity:1;transform:none;filter:brightness(1)}96%,100%{opacity:0;transform:translateY(-6vh)}}
+@keyframes gate-focus-2{0%,44%{opacity:0;transform:translateY(-7vh)}48%,58%{opacity:1;transform:none;filter:brightness(1)}60%,78%{opacity:1;transform:none;filter:brightness(.78)}80%,94%{opacity:1;transform:none;filter:brightness(1)}96%,100%{opacity:0;transform:translateY(-6vh)}}
+@keyframes gate-focus-3{0%,64%{opacity:0;transform:translateY(8vh) scale(.94)}68%,78%{opacity:1;transform:none;filter:brightness(1)}80%,94%{opacity:1;transform:none;filter:brightness(1)}96%,100%{opacity:0;transform:translateY(-6vh)}}
+@keyframes gate-beat-1{0%,8%{opacity:0;transform:translateY(20px)}12%,20%{opacity:1;transform:none}24%,100%{opacity:0;transform:translateY(-16px)}}
+@keyframes gate-beat-2{0%,28%{opacity:0;transform:translateY(20px)}32%,40%{opacity:1;transform:none}44%,100%{opacity:0;transform:translateY(-16px)}}
+@keyframes gate-beat-3{0%,48%{opacity:0;transform:translateY(20px)}52%,60%{opacity:1;transform:none}64%,100%{opacity:0;transform:translateY(-16px)}}
+@keyframes gate-beat-4{0%,68%{opacity:0;transform:translateY(20px)}72%,80%{opacity:1;transform:none}84%,100%{opacity:0;transform:translateY(-16px)}}
+@keyframes gate-beat-note{0%,78%{opacity:0;transform:translateY(20px)}82%,93%{opacity:1;transform:none}97%,100%{opacity:0;transform:translateY(-16px)}}
+
+/* 全幅定位 · 日月章基础样式 */
+.fullframe{position:absolute;inset:0;z-index:6;display:flex;align-items:center;justify-content:center;pointer-events:none}
+.ff-stage{position:relative;aspect-ratio:1080/1681;height:80%;max-width:94%;opacity:0;will-change:transform,opacity}
+.ff-map{width:100%;height:100%;object-fit:fill}
+.ff-svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.ff-ring{fill:none;stroke:#ffd27a;stroke-width:3.5;opacity:0;filter:drop-shadow(0 0 5px #ffcf6e)}
+.ff-tag{position:absolute;white-space:nowrap;font-family:Arial,'PingFang SC',sans-serif;font-size:11px;letter-spacing:.16em;color:#ffe3ac;opacity:0;background:#0a2228bd;padding:3px 10px;border:1px solid #d8b46e77;border-radius:2px;transform:translate(-50%,8px)}
+.ff-tag-sun{left:75%;top:13.5%}.ff-tag-moon{left:26%;top:14.5%}.ff-tag-deity{left:50.5%;top:1.5%}.ff-tag-bl{left:39.5%;top:8%}.ff-tag-br{left:62.5%;top:9%}
+@supports(animation-timeline:view()){@media(max-width:760px){
+ .heaven .composition{animation:heaven-camera linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .heaven .chapter-opening{animation:heaven-opening linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .heaven .focus-1{animation:heaven-focus-1 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .heaven .focus-2{animation:heaven-focus-2 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .heaven .focus-3{animation:heaven-focus-3 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .heaven .beat-one{animation:heaven-beat-1 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .heaven .beat-two{animation:heaven-beat-2 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .heaven .beat-three{animation:heaven-beat-3 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .heaven .beat-four{animation:heaven-beat-4 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .heaven .beat-note{animation:heaven-beat-note linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .heaven .copy p.beat-note{top:auto;bottom:calc(109px + env(safe-area-inset-bottom));width:84%}
+ .heaven .ff-stage{animation:ff-stage linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .heaven .ff-r-sun{animation:ff-r-sun linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .heaven .ff-r-moon{animation:ff-r-moon linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .heaven .ff-r-deity{animation:ff-r-deity linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .heaven .ff-r-bl{animation:ff-r-bl linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .heaven .ff-r-br{animation:ff-r-br linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .heaven .ff-tag-sun{animation:ff-tag-sun linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .heaven .ff-tag-moon{animation:ff-tag-moon linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .heaven .ff-tag-deity{animation:ff-tag-deity linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .heaven .ff-tag-bl{animation:ff-tag-bl linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .heaven .ff-tag-br{animation:ff-tag-br linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+}}
+@keyframes heaven-opening{0%,3%{opacity:1;transform:none}7%,100%{opacity:0;transform:translateY(-4vh)}}
+@keyframes heaven-camera{0%{opacity:0;transform:scale(.96)}7%,94%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(1.04) translateY(6vh)}}
+@keyframes heaven-focus-1{0%,9%{opacity:0}10%,22%{opacity:1;transform:none;filter:brightness(1)}23%,82%{opacity:1;transform:none;filter:brightness(.7)}86%,100%{opacity:0}}
+@keyframes heaven-focus-2{0%,27%{opacity:0}28%,40%{opacity:1;transform:none;filter:brightness(1)}41%,82%{opacity:1;transform:none;filter:brightness(.78)}86%,100%{opacity:0}}
+@keyframes heaven-focus-3{0%,45%{opacity:0}46%,72%{opacity:1;transform:none;filter:brightness(1)}73%,82%{opacity:1;transform:none;filter:brightness(.85)}86%,100%{opacity:0}}
+@keyframes heaven-beat-1{0%,10%{opacity:0;transform:translateY(20px)}13%,21%{opacity:1;transform:none}24%,100%{opacity:0;transform:translateY(-16px)}}
+@keyframes heaven-beat-2{0%,28%{opacity:0;transform:translateY(20px)}31%,39%{opacity:1;transform:none}42%,100%{opacity:0;transform:translateY(-16px)}}
+@keyframes heaven-beat-3{0%,46%{opacity:0;transform:translateY(20px)}49%,55%{opacity:1;transform:none}58%,100%{opacity:0;transform:translateY(-16px)}}
+@keyframes heaven-beat-4{0%,58%{opacity:0;transform:translateY(20px)}61%,70%{opacity:1;transform:none}73%,100%{opacity:0;transform:translateY(-16px)}}
+@keyframes heaven-beat-note{0%,77%{opacity:0;transform:translateY(20px)}80%,92%{opacity:1;transform:none}95%,100%{opacity:0;transform:translateY(-16px)}}
+/* 全幅定位 · 日月章关键帧：大=定位镜头，小=停留缩略图 */
+@keyframes ff-stage{
+0%,4%{opacity:0;transform:scale(.92)}
+6%,9%{opacity:1;transform:scale(1)}
+10%,82%{opacity:1;transform:translate(-132px,-292px) scale(.235)}
+86%,94%{opacity:1;transform:scale(1)}
+96%,100%{opacity:0;transform:scale(.96)}}
+@keyframes ff-r-sun{0%,4%{opacity:0}7%,9%{opacity:1}11%,80%{opacity:0}82%,93%{opacity:1}96%,100%{opacity:0}}
+@keyframes ff-r-moon{0%,80%{opacity:0}82%,93%{opacity:1}96%,100%{opacity:0}}
+@keyframes ff-r-deity{0%,80%{opacity:0}82%,93%{opacity:1}96%,100%{opacity:0}}
+@keyframes ff-r-bl{0%,80%{opacity:0}82%,93%{opacity:1}96%,100%{opacity:0}}
+@keyframes ff-r-br{0%,80%{opacity:0}82%,93%{opacity:1}96%,100%{opacity:0}}
+@keyframes ff-tag-sun{0%,4%{opacity:0;transform:translate(-50%,12px)}7%,9%{opacity:1;transform:translate(-50%,0)}11%,80%{opacity:0}82%,93%{opacity:1;transform:translate(-50%,0)}96%,100%{opacity:0}}
+@keyframes ff-tag-moon{0%,80%{opacity:0}82%,93%{opacity:1;transform:translate(-50%,0)}96%,100%{opacity:0}}
+@keyframes ff-tag-deity{0%,80%{opacity:0}82%,93%{opacity:1;transform:translate(-50%,0)}96%,100%{opacity:0}}
+@keyframes ff-tag-bl{0%,80%{opacity:0}82%,93%{opacity:1;transform:translate(-50%,0)}96%,100%{opacity:0}}
+@keyframes ff-tag-br{0%,80%{opacity:0}82%,93%{opacity:1;transform:translate(-50%,0)}96%,100%{opacity:0}}
+
+/* Give each silhouette its own space through the mobile reveal and final tableau. */
+@media (max-width: 760px) {
+  .underworld .earth {
+    left: 22%; top: 8%; width: 56%; height: 12%;
+  }
+  .underworld .earth > img { object-position: center bottom; }
+  .underworld .giant {
+    left: 33%; top: calc(20% - min(11vw, 8svh)); width: 34%; height: 25%;
+  }
+  .underworld .giant > img { object-position: center top; }
+  .underworld .beasts {
+    left: 10%; top: 41%; width: 80%; height: 13%;
+  }
+  .underworld .fish {
+    left: 30%; top: 57%; bottom: auto; width: 40%; height: 12%;
+  }
+
+  .gate .dragons { left: 28%; top: 10%; width: 44%; height: 30%; }
+  .gate .rider-left, .gate .rider-right { top: 17%; width: 18%; height: 24%; }
+  .gate .rider-left { left: 4%; }
+  .gate .rider-right { right: 4%; }
+  .gate .gate-left, .gate .gate-right { bottom: 34%; width: 30%; height: 23%; }
+
+  .heaven .sun { right: 8%; top: 9%; width: 31%; height: 30%; }
+  .heaven .moon { left: 8%; top: 12%; width: 30%; height: 27%; }
+  .heaven .deity { left: 18%; top: 45%; bottom: auto; width: 64%; height: 21%; }
+}
+
+/* ===== 全幅定位推广：四章手机端绑定 ===== */
+@supports(animation-timeline:view()){@media(max-width:760px){
+ .encounter .ff-stage{animation:ff-stage linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .encounter .ff-en-r1{animation:en-r1 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .encounter .ff-en-r2{animation:en-r2 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .encounter .ff-en-r3{animation:en-r3 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .encounter .ff-tag.ff-en-r1{animation:en-t1 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .encounter .ff-tag.ff-en-r2{animation:en-t2 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .encounter .ff-tag.ff-en-r3{animation:en-t3 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .human .ff-stage{animation:ff-stage linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .human .ff-hu-r1{animation:hu-r1 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .human .ff-hu-r2{animation:hu-r2 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .human .ff-hu-r3{animation:hu-r3 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .human .ff-tag.ff-hu-r1{animation:hu-t1 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .human .ff-tag.ff-hu-r2{animation:hu-t2 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .human .ff-tag.ff-hu-r3{animation:hu-t3 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .human .beat-one{animation:hu-beat-one linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .human .beat-two{animation:hu-beat-two linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .human .beat-note{animation:hu-beat-note linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .underworld .ff-stage{animation:ff-stage-4 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .underworld .ff-un-r1{animation:un-r1 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .underworld .ff-un-r2{animation:un-r2 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .underworld .ff-un-r3{animation:un-r3 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .underworld .ff-un-r4{animation:un-r4 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .underworld .ff-un-r5{animation:un-r5 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .underworld .ff-tag.ff-un-r1{animation:un-t1 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .underworld .ff-tag.ff-un-r2{animation:un-t2 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .underworld .ff-tag.ff-un-r3{animation:un-t3 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .underworld .ff-tag.ff-un-r4{animation:un-t4 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .underworld .ff-tag.ff-un-r5{animation:un-t5 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .gate .ff-stage{animation:ff-stage linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .gate .ff-ga-r1{animation:ga-r1 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .gate .ff-ga-r2{animation:ga-r2 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .gate .ff-ga-r3{animation:ga-r3 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .gate .ff-ga-r4{animation:ga-r4 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .gate .ff-ga-r5{animation:ga-r5 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .gate .ff-ga-r6{animation:ga-r6 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .gate .ff-tag.ff-ga-r1{animation:ga-t1 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .gate .ff-tag.ff-ga-r2{animation:ga-t2 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .gate .ff-tag.ff-ga-r3{animation:ga-t3 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .gate .ff-tag.ff-ga-r4{animation:ga-t4 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .gate .ff-tag.ff-ga-r5{animation:ga-t5 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .gate .ff-tag.ff-ga-r6{animation:ga-t6 linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+}}
+
+@keyframes ff-stage-4{
+0%,80%{opacity:0;transform:scale(.96)}
+82%,93%{opacity:1;transform:scale(1)}
+96%,100%{opacity:0;transform:scale(.96)}}
+
+/* 相迎 ring/tag */
+@keyframes en-r1{0%,4%{opacity:0}7%,9%{opacity:1}11%,80%{opacity:0}82%,93%{opacity:1}96%,100%{opacity:0}}
+@keyframes en-r2{0%,80%{opacity:0}82%,93%{opacity:1}96%,100%{opacity:0}}
+@keyframes en-r3{0%,80%{opacity:0}82%,93%{opacity:1}96%,100%{opacity:0}}
+@keyframes en-t1{0%,4%{opacity:0;transform:translate(-50%,12px)}7%,9%{opacity:1;transform:translate(-50%,0)}11%,80%{opacity:0}82%,93%{opacity:1;transform:translate(-50%,0)}96%,100%{opacity:0}}
+@keyframes en-t2{0%,80%{opacity:0}82%,93%{opacity:1;transform:translate(-50%,0)}96%,100%{opacity:0}}
+@keyframes en-t3{0%,80%{opacity:0}82%,93%{opacity:1;transform:translate(-50%,0)}96%,100%{opacity:0}}
+
+/* 祭祀 ring/tag */
+@keyframes hu-r1{0%,4%{opacity:0}7%,9%{opacity:1}11%,80%{opacity:0}82%,93%{opacity:1}96%,100%{opacity:0}}
+@keyframes hu-r2{0%,80%{opacity:0}82%,93%{opacity:1}96%,100%{opacity:0}}
+@keyframes hu-r3{0%,80%{opacity:0}82%,93%{opacity:1}96%,100%{opacity:0}}
+@keyframes hu-t1{0%,4%{opacity:0;transform:translate(-50%,12px)}7%,9%{opacity:1;transform:translate(-50%,0)}11%,80%{opacity:0}82%,93%{opacity:1;transform:translate(-50%,0)}96%,100%{opacity:0}}
+@keyframes hu-t2{0%,80%{opacity:0}82%,93%{opacity:1;transform:translate(-50%,0)}96%,100%{opacity:0}}
+@keyframes hu-t3{0%,80%{opacity:0}82%,93%{opacity:1;transform:translate(-50%,0)}96%,100%{opacity:0}}
+
+/* 天门 ring/tag */
+@keyframes ga-r1{0%,4%{opacity:0}7%,9%{opacity:1}11%,80%{opacity:0}82%,93%{opacity:1}96%,100%{opacity:0}}
+@keyframes ga-r2{0%,4%{opacity:0}7%,9%{opacity:1}11%,80%{opacity:0}82%,93%{opacity:1}96%,100%{opacity:0}}
+@keyframes ga-r3{0%,80%{opacity:0}82%,93%{opacity:1}96%,100%{opacity:0}}
+@keyframes ga-r4{0%,80%{opacity:0}82%,93%{opacity:1}96%,100%{opacity:0}}
+@keyframes ga-r5{0%,80%{opacity:0}82%,93%{opacity:1}96%,100%{opacity:0}}
+@keyframes ga-r6{0%,80%{opacity:0}82%,93%{opacity:1}96%,100%{opacity:0}}
+@keyframes ga-t1{0%,4%{opacity:0;transform:translate(-50%,12px)}7%,9%{opacity:1;transform:translate(-50%,0)}11%,80%{opacity:0}82%,93%{opacity:1;transform:translate(-50%,0)}96%,100%{opacity:0}}
+@keyframes ga-t2{0%,4%{opacity:0;transform:translate(-50%,12px)}7%,9%{opacity:1;transform:translate(-50%,0)}11%,80%{opacity:0}82%,93%{opacity:1;transform:translate(-50%,0)}96%,100%{opacity:0}}
+@keyframes ga-t3{0%,80%{opacity:0}82%,93%{opacity:1;transform:translate(-50%,0)}96%,100%{opacity:0}}
+@keyframes ga-t4{0%,80%{opacity:0}82%,93%{opacity:1;transform:translate(-50%,0)}96%,100%{opacity:0}}
+@keyframes ga-t5{0%,80%{opacity:0}82%,93%{opacity:1;transform:translate(-50%,0)}96%,100%{opacity:0}}
+@keyframes ga-t6{0%,80%{opacity:0}82%,93%{opacity:1;transform:translate(-50%,0)}96%,100%{opacity:0}}
+/* 地下 ring/tag */
+@keyframes un-r2{0%,80%{opacity:0}82%,93%{opacity:1}96%,100%{opacity:0}}
+@keyframes un-r1{0%,80%{opacity:0}82%,93%{opacity:1}96%,100%{opacity:0}}
+@keyframes un-r3{0%,80%{opacity:0}82%,93%{opacity:1}96%,100%{opacity:0}}
+@keyframes un-r4{0%,80%{opacity:0}82%,93%{opacity:1}96%,100%{opacity:0}}
+@keyframes un-r5{0%,80%{opacity:0}82%,93%{opacity:1}96%,100%{opacity:0}}
+@keyframes un-t2{0%,80%{opacity:0}82%,93%{opacity:1;transform:translate(-50%,0)}96%,100%{opacity:0}}
+@keyframes un-t1{0%,80%{opacity:0}82%,93%{opacity:1;transform:translate(-50%,0)}96%,100%{opacity:0}}
+@keyframes un-t3{0%,80%{opacity:0}82%,93%{opacity:1;transform:translate(-50%,0)}96%,100%{opacity:0}}
+@keyframes un-t4{0%,80%{opacity:0}82%,93%{opacity:1;transform:translate(-50%,0)}96%,100%{opacity:0}}
+@keyframes un-t5{0%,80%{opacity:0}82%,93%{opacity:1;transform:translate(-50%,0)}96%,100%{opacity:0}}
+@keyframes encounter-focus-1{0%,9%{opacity:0}10%,22%{opacity:1;transform:none;filter:brightness(1)}23%,82%{opacity:1;filter:brightness(.7)}86%,100%{opacity:0}}
+@keyframes encounter-focus-2{0%,27%{opacity:0}28%,40%{opacity:1;transform:none;filter:brightness(1)}41%,82%{opacity:1;filter:brightness(.78)}86%,100%{opacity:0}}
+@keyframes encounter-focus-3{0%,45%{opacity:0}46%,92%{opacity:1;transform:none}96%,100%{opacity:0;transform:translateY(-8vh)}}
+@keyframes encounter-beat-one{0%,10%{opacity:0;transform:translateY(20px)}13%,21%{opacity:1;transform:none}24%,100%{opacity:0;transform:translateY(-16px)}}
+@keyframes encounter-beat-two{0%,28%{opacity:0;transform:translateY(20px)}31%,39%{opacity:1;transform:none}42%,100%{opacity:0;transform:translateY(-16px)}}
+@keyframes encounter-beat-three{0%,46%{opacity:0;transform:translateY(20px)}49%,55%{opacity:1;transform:none}58%,100%{opacity:0;transform:translateY(-16px)}}
+@keyframes encounter-beat-note{0%,77%{opacity:0;transform:translateY(20px)}80%,92%{opacity:1;transform:none}95%,100%{opacity:0;transform:translateY(-16px)}}
+
+@keyframes hu-beat-one{0%,10%{opacity:0;transform:translateY(20px)}13%,21%{opacity:1;transform:none}24%,100%{opacity:0;transform:translateY(-16px)}}
+@keyframes hu-beat-two{0%,28%{opacity:0;transform:translateY(20px)}31%,39%{opacity:1;transform:none}42%,100%{opacity:0;transform:translateY(-16px)}}
+@keyframes hu-beat-note{0%,77%{opacity:0;transform:translateY(20px)}80%,92%{opacity:1;transform:none}95%,100%{opacity:0;transform:translateY(-16px)}}
+
+@keyframes uw-focus-1{0%,8%{opacity:0;transform:translateY(8vh)}9%,18%{opacity:1;transform:none;filter:brightness(1)}19%,82%{opacity:1;filter:brightness(.72)}86%,100%{opacity:0}}
+@keyframes uw-focus-2{0%,23%{opacity:0;transform:translateY(-7vh)}24%,33%{opacity:1;transform:none;filter:brightness(1)}34%,82%{opacity:1;filter:brightness(.78)}86%,100%{opacity:0}}
+@keyframes uw-focus-3{0%,38%{opacity:0;transform:translateY(10vh)}39%,48%{opacity:1;transform:none;filter:brightness(1)}49%,82%{opacity:1;filter:brightness(.8)}86%,100%{opacity:0}}
+@keyframes uw-focus-4{0%,53%{opacity:0;transform:translateY(8vh)}54%,72%{opacity:1;transform:none;filter:brightness(1)}73%,82%{opacity:1;filter:brightness(.85)}86%,100%{opacity:0}}
+@keyframes uw-beat-1{0%,9%{opacity:0;transform:translateY(20px)}12%,17%{opacity:1;transform:none}20%,100%{opacity:0;transform:translateY(-16px)}}
+@keyframes uw-beat-2{0%,24%{opacity:0;transform:translateY(20px)}27%,32%{opacity:1;transform:none}35%,100%{opacity:0;transform:translateY(-16px)}}
+@keyframes uw-beat-3{0%,38%{opacity:0;transform:translateY(20px)}41%,47%{opacity:1;transform:none}50%,100%{opacity:0;transform:translateY(-16px)}}
+@keyframes uw-beat-4{0%,54%{opacity:0;transform:translateY(20px)}57%,64%{opacity:1;transform:none}67%,100%{opacity:0;transform:translateY(-16px)}}
+@keyframes uw-beat-note{0%,77%{opacity:0;transform:translateY(20px)}80%,92%{opacity:1;transform:none}95%,100%{opacity:0;transform:translateY(-16px)}}
+
+@keyframes gate-focus-1{0%,9%{opacity:0;transform:translateY(8vh)}10%,40%{opacity:1;transform:none;filter:brightness(1)}41%,82%{opacity:1;filter:brightness(.72)}86%,100%{opacity:0}}
+@keyframes gate-focus-2{0%,45%{opacity:0;transform:translateY(-7vh)}46%,72%{opacity:1;transform:none;filter:brightness(1)}73%,82%{opacity:1;filter:brightness(.78)}86%,100%{opacity:0}}
+@keyframes gate-focus-3{0%,56%{opacity:0;transform:translateY(8vh)}58%,92%{opacity:1;transform:none}96%,100%{opacity:0;transform:translateY(-6vh)}}
+@keyframes gate-beat-1{0%,10%{opacity:0;transform:translateY(20px)}13%,21%{opacity:1;transform:none}24%,100%{opacity:0;transform:translateY(-16px)}}
+@keyframes gate-beat-2{0%,28%{opacity:0;transform:translateY(20px)}31%,39%{opacity:1;transform:none}42%,100%{opacity:0;transform:translateY(-16px)}}
+@keyframes gate-beat-3{0%,46%{opacity:0;transform:translateY(20px)}49%,55%{opacity:1;transform:none}58%,100%{opacity:0;transform:translateY(-16px)}}
+@keyframes gate-beat-4{0%,58%{opacity:0;transform:translateY(20px)}61%,70%{opacity:1;transform:none}73%,100%{opacity:0;transform:translateY(-16px)}}
+@keyframes gate-beat-note{0%,77%{opacity:0;transform:translateY(20px)}80%,92%{opacity:1;transform:none}95%,100%{opacity:0;transform:translateY(-16px)}}
+/* ===== 相迎/祭祀 opening 提前淡出，与全幅定位对齐 ===== */
+@supports(animation-timeline:view()){@media(max-width:760px){
+ .encounter .chapter-opening{animation:enc-opening linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .human .chapter-opening{animation:hum-opening linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+}}
+@keyframes enc-opening{0%,3%{opacity:1;transform:none}7%,100%{opacity:0;transform:translateY(-4vh)}}
+@keyframes hum-opening{0%,3%{opacity:1;transform:none}7%,100%{opacity:0;transform:translateY(-4vh)}}
+
+/* ===== 相迎前景芦苇在全幅定位前淡出，避免遮挡定位图 ===== */
+@supports(animation-timeline:view()){@media(max-width:760px){
+ .encounter .foreground-left{animation:enc-fg-left linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+ .encounter .foreground-right{animation:enc-fg-right linear both;animation-timeline:--chapter;animation-range:contain 0% contain 100%}
+}}
+@keyframes enc-fg-left{0%,3%{opacity:1;transform:translate(12%,0) scale(1.3)}5%,100%{opacity:0;transform:translate(-90%,40%) scale(2.2)}}
+@keyframes enc-fg-right{0%,3%{opacity:1;transform:translate(-15%,0) scale(1.4)}5%,100%{opacity:0;transform:translate(95%,45%) scale(2.3)}}
+
+[data-art-position="art-position-1"] { --scenery:url(../assets/backgrounds/intro.webp); }
+[data-art-position="art-position-2"] { --scenery:url(../assets/backgrounds/encounter-lakeshore.webp); }
+[data-art-position="art-position-3"] { --scenery:url(../assets/backgrounds/human.webp); }
+[data-art-position="art-position-4"] { --scenery:url(../assets/backgrounds/underworld.webp); }
+[data-art-position="art-position-5"] { --scenery:url(../assets/backgrounds/gate.webp); }
+[data-art-position="art-position-6"] { --scenery:url(../assets/backgrounds/heaven.webp); }
+[data-art-position="art-position-7"] { left:52.0%;top:47.0%; }
+[data-art-position="art-position-8"] { left:41.2%;top:59.0%; }
+[data-art-position="art-position-9"] { left:50.0%;top:35.0%; }
+[data-art-position="art-position-10"] { left:50.0%;top:68.0%; }
+[data-art-position="art-position-11"] { left:36.0%;top:78.0%; }
+[data-art-position="art-position-12"] { left:64.0%;top:85.0%; }
+[data-art-position="art-position-13"] { left:50.7%;top:80.0%; }
+[data-art-position="art-position-14"] { left:50.0%;top:90.0%; }
+[data-art-position="art-position-15"] { left:50.9%;top:97.5%; }
+[data-art-position="art-position-16"] { left:27.0%;top:94.0%; }
+[data-art-position="art-position-17"] { left:73.0%;top:94.0%; }
+[data-art-position="art-position-18"] { left:28.0%;top:30.0%; }
+[data-art-position="art-position-19"] { left:72.0%;top:30.0%; }
+[data-art-position="art-position-20"] { left:44.9%;top:34.5%; }
+[data-art-position="art-position-21"] { left:53.2%;top:39.5%; }
+[data-art-position="art-position-22"] { left:36.1%;top:15.0%; }
+[data-art-position="art-position-23"] { left:61.1%;top:15.0%; }

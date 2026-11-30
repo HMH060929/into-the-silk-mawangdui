@@ -1,0 +1,98 @@
+[
+  {
+    "check": "mobile chapter navigation",
+    "pass": true
+  },
+  {
+    "check": "native audio entry",
+    "pass": true
+  },
+  {
+    "check": "decode round trip q4",
+    "pass": true
+  },
+  {
+    "check": "decode round trip q5",
+    "pass": true
+  },
+  {
+    "check": "decode round trip q2",
+    "pass": true
+  },
+  {
+    "check": "decode round trip q3",
+    "pass": true
+  },
+  {
+    "check": "decode round trip q1",
+    "pass": true
+  },
+  {
+    "check": "native mobile touch swipe",
+    "pass": true
+  },
+  {
+    "check": "all five puzzle pieces and reset",
+    "pass": true
+  },
+  {
+    "check": "encounter repair completion and reset",
+    "pass": true
+  },
+  {
+    "check": "human repair completion and reset",
+    "pass": true
+  },
+  {
+    "check": "underworld repair completion and reset",
+    "pass": true
+  },
+  {
+    "check": "gate repair completion and reset",
+    "pass": true
+  },
+  {
+    "check": "heaven repair completion and reset",
+    "pass": true
+  },
+  {
+    "check": "wrong color feedback and retry",
+    "pass": true
+  },
+  {
+    "check": "wheel scene 1",
+    "pass": true
+  },
+  {
+    "check": "wheel scene 2",
+    "pass": true
+  },
+  {
+    "check": "wheel scene 3",
+    "pass": true
+  },
+  {
+    "check": "wheel scene 4",
+    "pass": true
+  },
+  {
+    "check": "wheel scene 5",
+    "pass": true
+  },
+  {
+    "check": "desktop native horizontal wheel",
+    "pass": true
+  },
+  {
+    "check": "keyboard horizontal gallery",
+    "pass": true
+  },
+  {
+    "check": "reduced-motion all five scenes and prologue readable",
+    "pass": true
+  },
+  {
+    "check": "no-scroll-timeline all five scenes and prologue readable",
+    "pass": true
+  }
+]

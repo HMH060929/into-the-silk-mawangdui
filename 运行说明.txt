@@ -1,0 +1,28 @@
+《一帛入梦》正式网站
+
+唯一根目录：本文件所在的外层「马王堆网站最终版 - 修改」目录。
+正式入口：index.html
+便捷入口：打开网站.html（自动转到同目录 index.html）
+
+推荐运行方式：
+双击本目录的「启动网站.cmd」。它会启动后台 Live Server 并打开浏览器。
+如果当前服务已经正常运行，会直接复用；不会重复启动。
+电脑重启或本地服务停止后，再双击一次即可。
+后台服务只监听本机 127.0.0.1:8766，不依赖 Codex 任务窗口保持打开。
+启动日志：docs/local-preview/server.log。
+
+也可以通过 VS Code 运行：
+1. 在 VS Code 打开此外层目录。
+2. 打开根目录 index.html。
+3. 执行「Live Server: Open with Live Server」或点击右下角 Go Live。
+4. 访问 http://127.0.0.1:8766/ 。
+需要保持 VS Code 和 Live Server 运行；关闭后按上述方式重启。
+
+正式源码：index.html、css/、html/、assets/、fonts/。
+backups/：完整快照、原压缩包、两套原始项目及 macOS 元数据，仅供恢复。
+docs/：历史交付检查和本次目录整理报告。
+reference/：参考视频和截图，不参与正式网站加载。
+
+详细记录：docs/目录整理/整理报告.txt
+完整文件树：docs/目录整理/完整文件树.txt
+后续只修改根目录中的正式源码，请勿修改或运行 backups/ 内的项目。

@@ -1,0 +1,109 @@
+{
+  "file": "assets/file_0000000026848212a4ac1a156edd9145.gif",
+  "format": "GIF",
+  "size": [
+    553,
+    309
+  ],
+  "frames": 9,
+  "initial_info": {
+    "version": "b'GIF89a'",
+    "background": 255,
+    "loop": 0,
+    "duration": 160
+  },
+  "frame_details": [
+    {
+      "index": 0,
+      "duration": 160,
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "sha256": "8f74383b367cec5d2fb6f8ae48f3c8bc5ae91509eaf4990817498fd8e5c7bc36",
+      "disposal": 2
+    },
+    {
+      "index": 1,
+      "duration": 160,
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "sha256": "56ff7f17a43bdee386a3a541f7097918edc04fa9b8100ce37895f893961bff4c",
+      "disposal": 2
+    },
+    {
+      "index": 2,
+      "duration": 160,
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "sha256": "e363b1dc67d0b7de21f76302e85ecfc7741306a2e689d081348072fe869e58f7",
+      "disposal": 2
+    },
+    {
+      "index": 3,
+      "duration": 160,
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "sha256": "50a6fa762e29064d1ff52d682823f6f14020339b4f4c987a66f4d9774518dd30",
+      "disposal": 2
+    },
+    {
+      "index": 4,
+      "duration": 160,
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "sha256": "be0893bbc4e38ee0f8278b3d2236b0c7f11c6c8078f3e26b2df9ff610e05a1fd",
+      "disposal": 2
+    },
+    {
+      "index": 5,
+      "duration": 160,
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "sha256": "41e9e974e3e6d851769533bd10fd48824c69ffe3ab3dc448ac2f3c0371514f4c",
+      "disposal": 2
+    },
+    {
+      "index": 6,
+      "duration": 160,
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "sha256": "e9da876a5a62ace27e49fea779a394fa2e1da6db3fb3502750c9afd3bcdb4d49",
+      "disposal": 2
+    },
+    {
+      "index": 7,
+      "duration": 160,
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "sha256": "5295d245f51dd205e482d2bca24360ffb569b86808a8835b872d71acb5a50ddd",
+      "disposal": 2
+    },
+    {
+      "index": 8,
+      "duration": 160,
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "sha256": "7986394cd819fbca6711a2bdc9de68f1faabc85b9da8e16daf4586143ffd1263",
+      "disposal": 2
+    }
+  ],
+  "duration_ms": 1440,
+  "distinct_rgba_frames": 9
+}

@@ -1,0 +1,13 @@
+{
+  "liveServer.settings.root": "/",
+  "liveServer.settings.port": 8766,
+  "liveServer.settings.host": "127.0.0.1",
+  "liveServer.settings.useLocalIp": false,
+  "liveServer.settings.NoBrowser": true,
+  "liveServer.settings.ignoreFiles": [
+    ".vscode/**",
+    "backups/**",
+    "docs/**",
+    "reference/**"
+  ]
+}

@@ -1,0 +1,658 @@
+D:\桌面C\交互课程\汉梦\马王堆网站最终版 - 修改
+（包含隐藏文件及全部归档子目录；ZIP 内部内容以各压缩包清单为准。）
+
+├── .vscode/
+│   └── settings.json
+├── assets/
+│   ├── act2-corridor/
+│   │   ├── curtain-left.webp
+│   │   ├── curtain-right.webp
+│   │   └── offerings.webp
+│   ├── audio/
+│   │   └── silk-loop.m4a
+│   ├── backgrounds/
+│   │   ├── encounter-lakeshore.webp
+│   │   ├── gate.webp
+│   │   ├── heaven.webp
+│   │   ├── human.webp
+│   │   ├── intro.webp
+│   │   ├── paper-texture-cropped.webp
+│   │   └── underworld.webp
+│   ├── encounter/
+│   │   ├── envoys.webp
+│   │   └── xinzhui-maids.webp
+│   ├── fullframe/
+│   │   ├── crop-encounter.webp
+│   │   ├── crop-gate.webp
+│   │   ├── crop-heaven.webp
+│   │   ├── crop-human.webp
+│   │   ├── crop-underworld.webp
+│   │   ├── puzzle-encounter.webp
+│   │   ├── puzzle-gate.webp
+│   │   ├── puzzle-heaven.webp
+│   │   ├── puzzle-human.webp
+│   │   ├── puzzle-underworld.webp
+│   │   ├── silk-linework.webp
+│   │   └── silk-map.webp
+│   ├── mobile/
+│   │   ├── bird.webp
+│   │   ├── cloud-back.webp
+│   │   ├── earth.webp
+│   │   ├── gate-left.webp
+│   │   ├── gate-right.webp
+│   │   ├── giant.webp
+│   │   ├── rider-left.webp
+│   │   ├── rider-right.webp
+│   │   └── shore.webp
+│   ├── painting/
+│   │   ├── banquet.webp
+│   │   ├── beasts.webp
+│   │   ├── bird.webp
+│   │   ├── canopy.webp
+│   │   ├── deity.webp
+│   │   ├── dragons.webp
+│   │   ├── earth.webp
+│   │   ├── fish.webp
+│   │   ├── gate-left.webp
+│   │   ├── gate-right.webp
+│   │   ├── giant.webp
+│   │   ├── moon.webp
+│   │   ├── rider-left.webp
+│   │   ├── rider-right.webp
+│   │   ├── roof.webp
+│   │   ├── sun.webp
+│   │   └── underworld.webp
+│   ├── wheel/
+│   │   └── cloud-rim.svg
+│   ├── fh_part1_bg-Db812tz1.webp
+│   ├── fh_part1_bg1-DZKVHInC.webp
+│   ├── fh_part1_lw3-BDqJUJ3Z.webp
+│   ├── fh_part1_lw4-BFxUKgky.webp
+│   ├── fh_part8_yun01-D78p76SP.webp
+│   └── fh_part8_yun02-BQu_L6bM.webp
+├── backups/
+│   ├── macos-metadata/
+│   │   └── __MACOSX/
+│   │       ├── 椹帇鍫嗙綉绔欐渶缁堢増/
+│   │       │   ├── assets/
+│   │       │   │   ├── act2-corridor/
+│   │       │   │   │   ├── ._curtain-left.webp
+│   │       │   │   │   ├── ._curtain-right.webp
+│   │       │   │   │   └── ._offerings.webp
+│   │       │   │   ├── audio/
+│   │       │   │   │   └── ._silk-loop.m4a
+│   │       │   │   ├── backgrounds/
+│   │       │   │   │   ├── ._encounter-lakeshore.webp
+│   │       │   │   │   ├── ._gate.webp
+│   │       │   │   │   ├── ._heaven.webp
+│   │       │   │   │   ├── ._human.webp
+│   │       │   │   │   ├── ._intro.webp
+│   │       │   │   │   ├── ._paper-texture-cropped.webp
+│   │       │   │   │   └── ._underworld.webp
+│   │       │   │   ├── encounter/
+│   │       │   │   │   ├── ._envoys.webp
+│   │       │   │   │   └── ._xinzhui-maids.webp
+│   │       │   │   ├── fullframe/
+│   │       │   │   │   ├── ._crop-encounter.webp
+│   │       │   │   │   ├── ._crop-gate.webp
+│   │       │   │   │   ├── ._crop-heaven.webp
+│   │       │   │   │   ├── ._crop-human.webp
+│   │       │   │   │   ├── ._crop-underworld.webp
+│   │       │   │   │   ├── ._puzzle-encounter.webp
+│   │       │   │   │   ├── ._puzzle-gate.webp
+│   │       │   │   │   ├── ._puzzle-heaven.webp
+│   │       │   │   │   ├── ._puzzle-human.webp
+│   │       │   │   │   ├── ._puzzle-underworld.webp
+│   │       │   │   │   ├── ._silk-linework.webp
+│   │       │   │   │   └── ._silk-map.webp
+│   │       │   │   ├── mobile/
+│   │       │   │   │   ├── ._bird.webp
+│   │       │   │   │   ├── ._cloud-back.webp
+│   │       │   │   │   ├── ._earth.webp
+│   │       │   │   │   ├── ._gate-left.webp
+│   │       │   │   │   ├── ._gate-right.webp
+│   │       │   │   │   ├── ._giant.webp
+│   │       │   │   │   ├── ._rider-left.webp
+│   │       │   │   │   ├── ._rider-right.webp
+│   │       │   │   │   └── ._shore.webp
+│   │       │   │   ├── painting/
+│   │       │   │   │   ├── ._banquet.webp
+│   │       │   │   │   ├── ._beasts.webp
+│   │       │   │   │   ├── ._bird.webp
+│   │       │   │   │   ├── ._canopy.webp
+│   │       │   │   │   ├── ._deity.webp
+│   │       │   │   │   ├── ._dragons.webp
+│   │       │   │   │   ├── ._earth.webp
+│   │       │   │   │   ├── ._fish.webp
+│   │       │   │   │   ├── ._gate-left.webp
+│   │       │   │   │   ├── ._gate-right.webp
+│   │       │   │   │   ├── ._giant.webp
+│   │       │   │   │   ├── ._moon.webp
+│   │       │   │   │   ├── ._rider-left.webp
+│   │       │   │   │   ├── ._rider-right.webp
+│   │       │   │   │   ├── ._roof.webp
+│   │       │   │   │   ├── ._sun.webp
+│   │       │   │   │   └── ._underworld.webp
+│   │       │   │   ├── wheel/
+│   │       │   │   │   └── ._cloud-rim.svg
+│   │       │   │   ├── ._.DS_Store
+│   │       │   │   ├── ._act2-corridor
+│   │       │   │   ├── ._audio
+│   │       │   │   ├── ._backgrounds
+│   │       │   │   ├── ._encounter
+│   │       │   │   ├── ._fh_part1_bg-Db812tz1.webp
+│   │       │   │   ├── ._fh_part1_bg1-DZKVHInC.webp
+│   │       │   │   ├── ._fh_part1_lw3-BDqJUJ3Z.webp
+│   │       │   │   ├── ._fh_part1_lw4-BFxUKgky.webp
+│   │       │   │   ├── ._fh_part8_yun01-D78p76SP.webp
+│   │       │   │   ├── ._fh_part8_yun02-BQu_L6bM.webp
+│   │       │   │   ├── ._fullframe
+│   │       │   │   ├── ._mobile
+│   │       │   │   ├── ._painting
+│   │       │   │   └── ._wheel
+│   │       │   ├── css/
+│   │       │   │   ├── ._decode-scenery.css
+│   │       │   │   ├── ._decode.css
+│   │       │   │   ├── ._focus-intro.css
+│   │       │   │   ├── ._home.css
+│   │       │   │   ├── ._ink-navigation.css
+│   │       │   │   ├── ._journey.css
+│   │       │   │   ├── ._motion-polish.css
+│   │       │   │   ├── ._paper-surface.css
+│   │       │   │   ├── ._prologue-light.css
+│   │       │   │   ├── ._realm-coda.css
+│   │       │   │   ├── ._realm-depth.css
+│   │       │   │   ├── ._realm-exploration.css
+│   │       │   │   ├── ._realm-ink-entry.css
+│   │       │   │   ├── ._realm-inspection.css
+│   │       │   │   ├── ._realm-repair.css
+│   │       │   │   ├── ._silk-puzzle.css
+│   │       │   │   ├── ._silk-reveal.css
+│   │       │   │   ├── ._soundscape.css
+│   │       │   │   ├── ._standalone.css
+│   │       │   │   ├── ._story.css
+│   │       │   │   └── ._wheel.css
+│   │       │   ├── fonts/
+│   │       │   │   └── ._painting-subset.woff2
+│   │       │   ├── html/
+│   │       │   │   ├── decode/
+│   │       │   │   │   ├── ._giant-hands.html
+│   │       │   │   │   ├── ._identify-xinzhui.html
+│   │       │   │   │   ├── ._sun-bird.html
+│   │       │   │   │   ├── ._twin-gates.html
+│   │       │   │   │   └── ._vessels.html
+│   │       │   │   ├── realms/
+│   │       │   │   │   ├── ._encounter.html
+│   │       │   │   │   ├── ._gate.html
+│   │       │   │   │   ├── ._heaven.html
+│   │       │   │   │   ├── ._human.html
+│   │       │   │   │   └── ._underworld.html
+│   │       │   │   ├── ._decode
+│   │       │   │   └── ._realms
+│   │       │   ├── ._.DS_Store
+│   │       │   ├── ._assets
+│   │       │   ├── ._css
+│   │       │   ├── ._fonts
+│   │       │   ├── ._html
+│   │       │   └── ._index.html
+│   │       └── ._椹帇鍫嗙綉绔欐渶缁堢増
+│   ├── source-history/
+│   │   ├── 原运行项目/
+│   │   │   ├── assets/
+│   │   │   │   ├── act2-corridor/
+│   │   │   │   │   ├── curtain-left.webp
+│   │   │   │   │   ├── curtain-right.webp
+│   │   │   │   │   └── offerings.webp
+│   │   │   │   ├── audio/
+│   │   │   │   │   └── silk-loop.m4a
+│   │   │   │   ├── backgrounds/
+│   │   │   │   │   ├── encounter-lakeshore.webp
+│   │   │   │   │   ├── gate.webp
+│   │   │   │   │   ├── heaven.webp
+│   │   │   │   │   ├── human.webp
+│   │   │   │   │   ├── intro.webp
+│   │   │   │   │   ├── paper-texture-cropped.webp
+│   │   │   │   │   └── underworld.webp
+│   │   │   │   ├── encounter/
+│   │   │   │   │   ├── envoys.webp
+│   │   │   │   │   └── xinzhui-maids.webp
+│   │   │   │   ├── fullframe/
+│   │   │   │   │   ├── crop-encounter.webp
+│   │   │   │   │   ├── crop-gate.webp
+│   │   │   │   │   ├── crop-heaven.webp
+│   │   │   │   │   ├── crop-human.webp
+│   │   │   │   │   ├── crop-underworld.webp
+│   │   │   │   │   ├── puzzle-encounter.webp
+│   │   │   │   │   ├── puzzle-gate.webp
+│   │   │   │   │   ├── puzzle-heaven.webp
+│   │   │   │   │   ├── puzzle-human.webp
+│   │   │   │   │   ├── puzzle-underworld.webp
+│   │   │   │   │   ├── silk-linework.webp
+│   │   │   │   │   └── silk-map.webp
+│   │   │   │   ├── mobile/
+│   │   │   │   │   ├── bird.webp
+│   │   │   │   │   ├── cloud-back.webp
+│   │   │   │   │   ├── earth.webp
+│   │   │   │   │   ├── gate-left.webp
+│   │   │   │   │   ├── gate-right.webp
+│   │   │   │   │   ├── giant.webp
+│   │   │   │   │   ├── rider-left.webp
+│   │   │   │   │   ├── rider-right.webp
+│   │   │   │   │   └── shore.webp
+│   │   │   │   ├── painting/
+│   │   │   │   │   ├── banquet.webp
+│   │   │   │   │   ├── beasts.webp
+│   │   │   │   │   ├── bird.webp
+│   │   │   │   │   ├── canopy.webp
+│   │   │   │   │   ├── deity.webp
+│   │   │   │   │   ├── dragons.webp
+│   │   │   │   │   ├── earth.webp
+│   │   │   │   │   ├── fish.webp
+│   │   │   │   │   ├── gate-left.webp
+│   │   │   │   │   ├── gate-right.webp
+│   │   │   │   │   ├── giant.webp
+│   │   │   │   │   ├── moon.webp
+│   │   │   │   │   ├── rider-left.webp
+│   │   │   │   │   ├── rider-right.webp
+│   │   │   │   │   ├── roof.webp
+│   │   │   │   │   ├── sun.webp
+│   │   │   │   │   └── underworld.webp
+│   │   │   │   ├── wheel/
+│   │   │   │   │   └── cloud-rim.svg
+│   │   │   │   ├── .DS_Store
+│   │   │   │   ├── fh_part1_bg-Db812tz1.webp
+│   │   │   │   ├── fh_part1_bg1-DZKVHInC.webp
+│   │   │   │   ├── fh_part1_lw3-BDqJUJ3Z.webp
+│   │   │   │   ├── fh_part1_lw4-BFxUKgky.webp
+│   │   │   │   ├── fh_part8_yun01-D78p76SP.webp
+│   │   │   │   └── fh_part8_yun02-BQu_L6bM.webp
+│   │   │   ├── css/
+│   │   │   │   ├── decode-gallery.css
+│   │   │   │   ├── decode-scenery.css
+│   │   │   │   ├── decode.css
+│   │   │   │   ├── exhibition-polish.css
+│   │   │   │   ├── focus-intro.css
+│   │   │   │   ├── home.css
+│   │   │   │   ├── ink-navigation.css
+│   │   │   │   ├── journey.css
+│   │   │   │   ├── motion-polish.css
+│   │   │   │   ├── paper-surface.css
+│   │   │   │   ├── prologue-light.css
+│   │   │   │   ├── realm-coda.css
+│   │   │   │   ├── realm-depth.css
+│   │   │   │   ├── realm-exploration.css
+│   │   │   │   ├── realm-ink-entry.css
+│   │   │   │   ├── realm-inspection.css
+│   │   │   │   ├── realm-repair.css
+│   │   │   │   ├── silk-puzzle.css
+│   │   │   │   ├── silk-reveal.css
+│   │   │   │   ├── soundscape.css
+│   │   │   │   ├── standalone.css
+│   │   │   │   ├── story.css
+│   │   │   │   ├── three-realms.css
+│   │   │   │   └── wheel.css
+│   │   │   ├── fonts/
+│   │   │   │   └── painting-subset.woff2
+│   │   │   ├── html/
+│   │   │   │   ├── decode/
+│   │   │   │   │   ├── giant-hands.html
+│   │   │   │   │   ├── identify-xinzhui.html
+│   │   │   │   │   ├── sun-bird.html
+│   │   │   │   │   ├── twin-gates.html
+│   │   │   │   │   └── vessels.html
+│   │   │   │   └── realms/
+│   │   │   │       ├── encounter.html
+│   │   │   │       ├── gate.html
+│   │   │   │       ├── heaven.html
+│   │   │   │       ├── human.html
+│   │   │   │       └── underworld.html
+│   │   │   ├── .DS_Store
+│   │   │   └── index.html
+│   │   └── 嵌套交付项目/
+│   │       ├── 一帛入梦/
+│   │       │   ├── assets/
+│   │       │   │   ├── act2-corridor/
+│   │       │   │   │   ├── curtain-left.webp
+│   │       │   │   │   ├── curtain-right.webp
+│   │       │   │   │   └── offerings.webp
+│   │       │   │   ├── audio/
+│   │       │   │   │   └── silk-loop.m4a
+│   │       │   │   ├── backgrounds/
+│   │       │   │   │   ├── encounter-lakeshore.webp
+│   │       │   │   │   ├── gate.webp
+│   │       │   │   │   ├── heaven.webp
+│   │       │   │   │   ├── human.webp
+│   │       │   │   │   ├── intro.webp
+│   │       │   │   │   ├── paper-texture-cropped.webp
+│   │       │   │   │   └── underworld.webp
+│   │       │   │   ├── encounter/
+│   │       │   │   │   ├── envoys.webp
+│   │       │   │   │   └── xinzhui-maids.webp
+│   │       │   │   ├── fullframe/
+│   │       │   │   │   ├── crop-encounter.webp
+│   │       │   │   │   ├── crop-gate.webp
+│   │       │   │   │   ├── crop-heaven.webp
+│   │       │   │   │   ├── crop-human.webp
+│   │       │   │   │   ├── crop-underworld.webp
+│   │       │   │   │   ├── puzzle-encounter.webp
+│   │       │   │   │   ├── puzzle-gate.webp
+│   │       │   │   │   ├── puzzle-heaven.webp
+│   │       │   │   │   ├── puzzle-human.webp
+│   │       │   │   │   ├── puzzle-underworld.webp
+│   │       │   │   │   ├── silk-linework.webp
+│   │       │   │   │   └── silk-map.webp
+│   │       │   │   ├── mobile/
+│   │       │   │   │   ├── bird.webp
+│   │       │   │   │   ├── cloud-back.webp
+│   │       │   │   │   ├── earth.webp
+│   │       │   │   │   ├── fh_part8_yun01-D78p76SP.webp
+│   │       │   │   │   ├── gate-left.webp
+│   │       │   │   │   ├── gate-right.webp
+│   │       │   │   │   ├── giant.webp
+│   │       │   │   │   ├── rider-left.webp
+│   │       │   │   │   ├── rider-right.webp
+│   │       │   │   │   └── shore.webp
+│   │       │   │   ├── painting/
+│   │       │   │   │   ├── banquet.webp
+│   │       │   │   │   ├── beasts.webp
+│   │       │   │   │   ├── bird.webp
+│   │       │   │   │   ├── canopy.webp
+│   │       │   │   │   ├── deity.webp
+│   │       │   │   │   ├── dragons.webp
+│   │       │   │   │   ├── earth.webp
+│   │       │   │   │   ├── fish.webp
+│   │       │   │   │   ├── gate-left.webp
+│   │       │   │   │   ├── gate-right.webp
+│   │       │   │   │   ├── giant.webp
+│   │       │   │   │   ├── moon.webp
+│   │       │   │   │   ├── rider-left.webp
+│   │       │   │   │   ├── rider-right.webp
+│   │       │   │   │   ├── roof.webp
+│   │       │   │   │   ├── sun.webp
+│   │       │   │   │   └── underworld.webp
+│   │       │   │   ├── reference/
+│   │       │   │   ├── wheel/
+│   │       │   │   │   └── cloud-rim.svg
+│   │       │   │   ├── fh_part1_bg-Db812tz1.webp
+│   │       │   │   ├── fh_part1_bg1-DZKVHInC.webp
+│   │       │   │   ├── fh_part1_lw3-BDqJUJ3Z.webp
+│   │       │   │   ├── fh_part1_lw4-BFxUKgky.webp
+│   │       │   │   └── fh_part8_yun02-BQu_L6bM.webp
+│   │       │   ├── css/
+│   │       │   │   ├── decode-gallery.css
+│   │       │   │   ├── decode-scenery.css
+│   │       │   │   ├── decode.css
+│   │       │   │   ├── exhibition-polish.css
+│   │       │   │   ├── focus-intro.css
+│   │       │   │   ├── home.css
+│   │       │   │   ├── ink-navigation.css
+│   │       │   │   ├── journey.css
+│   │       │   │   ├── motion-polish.css
+│   │       │   │   ├── paper-surface.css
+│   │       │   │   ├── prologue-light.css
+│   │       │   │   ├── realm-coda.css
+│   │       │   │   ├── realm-depth.css
+│   │       │   │   ├── realm-exploration.css
+│   │       │   │   ├── realm-ink-entry.css
+│   │       │   │   ├── realm-inspection.css
+│   │       │   │   ├── realm-repair.css
+│   │       │   │   ├── silk-puzzle.css
+│   │       │   │   ├── silk-reveal.css
+│   │       │   │   ├── soundscape.css
+│   │       │   │   ├── standalone.css
+│   │       │   │   ├── story.css
+│   │       │   │   ├── three-realms.css
+│   │       │   │   └── wheel.css
+│   │       │   ├── fonts/
+│   │       │   │   └── painting-subset.woff2
+│   │       │   ├── html/
+│   │       │   │   ├── decode/
+│   │       │   │   │   ├── giant-hands.html
+│   │       │   │   │   ├── identify-xinzhui.html
+│   │       │   │   │   ├── sun-bird.html
+│   │       │   │   │   ├── twin-gates.html
+│   │       │   │   │   └── vessels.html
+│   │       │   │   └── realms/
+│   │       │   │       ├── encounter.html
+│   │       │   │       ├── gate.html
+│   │       │   │       ├── heaven.html
+│   │       │   │       ├── human.html
+│   │       │   │       └── underworld.html
+│   │       │   └── index.html
+│   │       └── 交付说明.txt
+│   ├── 一帛入梦-改版完成.zip
+│   ├── 交付检查-截图与测试.zip
+│   ├── 原打开网站.html
+│   ├── 原版完整备份-20261128.zip
+│   ├── 归档说明.txt
+│   ├── 整理前完整快照-20261129.zip
+│   └── 新增五境视频原始备份-20261129.zip
+├── css/
+│   ├── decode-gallery.css
+│   ├── decode-scenery.css
+│   ├── decode.css
+│   ├── exhibition-polish.css
+│   ├── focus-intro.css
+│   ├── home.css
+│   ├── ink-navigation.css
+│   ├── journey.css
+│   ├── motion-polish.css
+│   ├── paper-surface.css
+│   ├── prologue-light.css
+│   ├── realm-coda.css
+│   ├── realm-depth.css
+│   ├── realm-exploration.css
+│   ├── realm-ink-entry.css
+│   ├── realm-inspection.css
+│   ├── realm-repair.css
+│   ├── silk-puzzle.css
+│   ├── silk-reveal.css
+│   ├── soundscape.css
+│   ├── standalone.css
+│   ├── story.css
+│   ├── three-realms.css
+│   └── wheel.css
+├── docs/
+│   ├── 交付检查/
+│   │   ├── 截图/
+│   │   │   ├── 1440-color-repair.webp
+│   │   │   ├── 1440-decode-centered-final.webp
+│   │   │   ├── 1440-decode-final.webp
+│   │   │   ├── 1440-decode-last.webp
+│   │   │   ├── 1440-decode.webp
+│   │   │   ├── 1440-home.webp
+│   │   │   ├── 1440-repair-final.webp
+│   │   │   ├── 1440-silk-puzzle.webp
+│   │   │   ├── 1440-sun-bird.webp
+│   │   │   ├── 1440-three-depth.webp
+│   │   │   ├── 1440-three-final.webp
+│   │   │   ├── 1440-three-life.webp
+│   │   │   ├── 1440-three-sky.webp
+│   │   │   ├── 390-color-repair.webp
+│   │   │   ├── 390-decode-centered-final.webp
+│   │   │   ├── 390-decode-final.webp
+│   │   │   ├── 390-decode-last.webp
+│   │   │   ├── 390-decode.webp
+│   │   │   ├── 390-encounter-completed.webp
+│   │   │   ├── 390-gate-completed.webp
+│   │   │   ├── 390-heaven-completed.webp
+│   │   │   ├── 390-home.webp
+│   │   │   ├── 390-human-completed.webp
+│   │   │   ├── 390-no-scroll-timeline.webp
+│   │   │   ├── 390-puzzle-completed.webp
+│   │   │   ├── 390-reduced-motion.webp
+│   │   │   ├── 390-repair-final.webp
+│   │   │   ├── 390-silk-puzzle.webp
+│   │   │   ├── 390-sun-bird.webp
+│   │   │   ├── 390-three-depth.webp
+│   │   │   ├── 390-three-final.webp
+│   │   │   ├── 390-three-life.webp
+│   │   │   ├── 390-three-sky.webp
+│   │   │   ├── 390-underworld-completed.webp
+│   │   │   ├── 768-color-repair.webp
+│   │   │   ├── 768-decode-centered-final.webp
+│   │   │   ├── 768-decode-final.webp
+│   │   │   ├── 768-decode-last.webp
+│   │   │   ├── 768-decode.webp
+│   │   │   ├── 768-home.webp
+│   │   │   ├── 768-repair-final.webp
+│   │   │   ├── 768-silk-puzzle.webp
+│   │   │   ├── 768-sun-bird.webp
+│   │   │   ├── 768-three-depth.webp
+│   │   │   ├── 768-three-final.webp
+│   │   │   ├── 768-three-life.webp
+│   │   │   ├── 768-three-sky.webp
+│   │   │   ├── wheel-0.webp
+│   │   │   ├── wheel-1.webp
+│   │   │   ├── wheel-2.webp
+│   │   │   ├── wheel-3.webp
+│   │   │   └── wheel-4.webp
+│   │   ├── browser-results.json
+│   │   ├── browser_check.py
+│   │   ├── check_preservation.py
+│   │   ├── check_static.py
+│   │   ├── debug_wheel.py
+│   │   ├── extract_frames.py
+│   │   ├── final-layout-results.json
+│   │   ├── final_layout_check.py
+│   │   ├── finalize_evidence.py
+│   │   ├── inspect_assets.py
+│   │   ├── interaction-results.json
+│   │   ├── interaction_check.py
+│   │   ├── package_delivery.py
+│   │   ├── polish.py
+│   │   ├── preservation-results.json
+│   │   ├── progress-results.json
+│   │   ├── progress_check.py
+│   │   ├── puzzle_recheck.py
+│   │   ├── static-check.json
+│   │   ├── upgrade.py
+│   │   ├── 历史资料说明.txt
+│   │   ├── 文件变更清单.json
+│   │   └── 素材预览.webp
+│   ├── 目录整理/
+│   │   ├── check_project.py
+│   │   ├── LiveServer资源检查.json
+│   │   ├── organize-once.ps1
+│   │   ├── 原文件保全检查.json
+│   │   ├── 完整文件树.txt
+│   │   ├── 引用关系.txt
+│   │   ├── 整理前嵌套版本检查.json
+│   │   ├── 整理前正式版本检查.json
+│   │   ├── 整理后路径检查.json
+│   │   ├── 整理报告.txt
+│   │   ├── 文件移动和复制记录.json
+│   │   ├── 文件移动记录.txt
+│   │   ├── 新增五境视频核对.json
+│   │   ├── 浏览器验收记录.json
+│   │   ├── 版本比较.json
+│   │   ├── 端口5500初始检查.json
+│   │   ├── 素材解码检查.json
+│   │   └── 视频核对.json
+│   └── 交付说明.txt
+├── fonts/
+│   └── painting-subset.woff2
+├── html/
+│   ├── decode/
+│   │   ├── giant-hands.html
+│   │   ├── identify-xinzhui.html
+│   │   ├── sun-bird.html
+│   │   ├── twin-gates.html
+│   │   └── vessels.html
+│   └── realms/
+│       ├── encounter.html
+│       ├── gate.html
+│       ├── heaven.html
+│       ├── human.html
+│       └── underworld.html
+├── reference/
+│   ├── screenshots/
+│   │   ├── 旧版视频关键帧/
+│   │   │   ├── ref-24.webp
+│   │   │   ├── ref-27.webp
+│   │   │   ├── ref-33.5.webp
+│   │   │   ├── ref-35.webp
+│   │   │   ├── video1-00.webp
+│   │   │   ├── video1-01.webp
+│   │   │   ├── video1-02.webp
+│   │   │   ├── video1-03.webp
+│   │   │   ├── video1-04.webp
+│   │   │   ├── video1-05.webp
+│   │   │   ├── video1-06.webp
+│   │   │   ├── video1-07.webp
+│   │   │   ├── video1-08.webp
+│   │   │   ├── video1-09.webp
+│   │   │   ├── video1-10.webp
+│   │   │   ├── video1-11.webp
+│   │   │   ├── video1-12.webp
+│   │   │   ├── video1-13.webp
+│   │   │   ├── video1-14.webp
+│   │   │   ├── video1-15.webp
+│   │   │   ├── video1-16.webp
+│   │   │   ├── video1-17.webp
+│   │   │   ├── video1-18.webp
+│   │   │   ├── video1-19.webp
+│   │   │   ├── video1-contact.webp
+│   │   │   ├── video2-00.webp
+│   │   │   ├── video2-01.webp
+│   │   │   ├── video2-02.webp
+│   │   │   ├── video2-03.webp
+│   │   │   ├── video2-04.webp
+│   │   │   ├── video2-05.webp
+│   │   │   ├── video2-06.webp
+│   │   │   ├── video2-07.webp
+│   │   │   ├── video2-08.webp
+│   │   │   ├── video2-09.webp
+│   │   │   ├── video2-10.webp
+│   │   │   ├── video2-11.webp
+│   │   │   ├── video2-12.webp
+│   │   │   ├── video2-13.webp
+│   │   │   ├── video2-14.webp
+│   │   │   ├── video2-15.webp
+│   │   │   ├── video2-16.webp
+│   │   │   ├── video2-17.webp
+│   │   │   ├── video2-18.webp
+│   │   │   ├── video2-19.webp
+│   │   │   └── video2-contact.webp
+│   │   └── 视频内容核对/
+│   │       ├── 一帛入梦｜27-1.jpg
+│   │       ├── 一帛入梦｜27-2.jpg
+│   │       ├── 一帛入梦｜27-3.jpg
+│   │       ├── 一帛入梦｜27-接触表.jpg
+│   │       ├── 五境内容-1.jpg
+│   │       ├── 五境内容-2.jpg
+│   │       ├── 五境内容-3.jpg
+│   │       ├── 五境内容-接触表.jpg
+│   │       ├── 汉梦 · 马王堆｜27号-1.jpg
+│   │       ├── 汉梦 · 马王堆｜27号-2.jpg
+│   │       ├── 汉梦 · 马王堆｜27号-3.jpg
+│   │       ├── 汉梦 · 马王堆｜27号-接触表.jpg
+│   │       ├── 示范111-29 14-27-40-1.jpg
+│   │       ├── 示范111-29 14-27-40-2.jpg
+│   │       ├── 示范111-29 14-27-40-3.jpg
+│   │       ├── 示范111-29 14-27-40-接触表.jpg
+│   │       ├── 示范2 2026-11-29 14-29-03-1.jpg
+│   │       ├── 示范2 2026-11-29 14-29-03-2.jpg
+│   │       ├── 示范2 2026-11-29 14-29-03-3.jpg
+│   │       ├── 示范2 2026-11-29 14-29-03-接触表.jpg
+│   │       ├── 问题1 2026-11-29 14-22-22-1.jpg
+│   │       ├── 问题1 2026-11-29 14-22-22-2.jpg
+│   │       ├── 问题1 2026-11-29 14-22-22-3.jpg
+│   │       ├── 问题1 2026-11-29 14-22-22-接触表.jpg
+│   │       ├── 问题2 2026-11-29 14-25-31-1.jpg
+│   │       ├── 问题2 2026-11-29 14-25-31-2.jpg
+│   │       ├── 问题2 2026-11-29 14-25-31-3.jpg
+│   │       └── 问题2 2026-11-29 14-25-31-接触表.jpg
+│   └── videos/
+│       ├── 01-问题1.mp4
+│       ├── 02-示范1.mp4
+│       ├── 03-问题2.mp4
+│       ├── 04-示范2.mp4
+│       ├── 05-五境内容.mp4
+│       ├── 06-原版一帛入梦.mp4
+│       ├── 07-汉梦交互参考.mp4
+│       └── 视频清单.txt
+├── AGENTS.md
+├── index.html
+├── 打开网站.html
+└── 运行说明.txt

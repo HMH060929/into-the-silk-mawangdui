@@ -1,0 +1,54 @@
+{
+  "identical_files": 93,
+  "only_original": [
+    "assets/fh_part8_yun01-D78p76SP.webp"
+  ],
+  "only_nested": [
+    "assets/mobile/fh_part8_yun01-D78p76SP.webp"
+  ],
+  "content_conflicts": [],
+  "nested_missing_references": [
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "img:src",
+      "ref": "../../assets/fh_part8_yun01-D78p76SP.webp",
+      "target": "assets/fh_part8_yun01-D78p76SP.webp",
+      "error": "missing file"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "img:src",
+      "ref": "../../assets/fh_part8_yun01-D78p76SP.webp",
+      "target": "assets/fh_part8_yun01-D78p76SP.webp",
+      "error": "missing file"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "img:src",
+      "ref": "../../assets/fh_part8_yun01-D78p76SP.webp",
+      "target": "assets/fh_part8_yun01-D78p76SP.webp",
+      "error": "missing file"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "img:src",
+      "ref": "../../assets/fh_part8_yun01-D78p76SP.webp",
+      "target": "assets/fh_part8_yun01-D78p76SP.webp",
+      "error": "missing file"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "img:src",
+      "ref": "../../assets/fh_part8_yun01-D78p76SP.webp",
+      "target": "assets/fh_part8_yun01-D78p76SP.webp",
+      "error": "missing file"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "img:src",
+      "ref": "../../assets/fh_part8_yun01-D78p76SP.webp",
+      "target": "assets/fh_part8_yun01-D78p76SP.webp",
+      "error": "missing file"
+    }
+  ]
+}

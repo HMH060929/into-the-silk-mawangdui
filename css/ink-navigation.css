@@ -1,0 +1,34 @@
+/* 跨页面纯 CSS 转场：旧画面先被黑墨吞没，再显露目标境。 */
+@view-transition { navigation: auto; }
+@property --ink-density { syntax: "<number>"; inherits: false; initial-value: 0; }
+@property --ink-spread { syntax: "<length>"; inherits: false; initial-value: 0px; }
+::view-transition-group(root) { animation-duration: .68s; background: #0e1a1b; }
+::view-transition-image-pair(root) { isolation: isolate; background: #0e1a1b; }
+::view-transition-old(root) {
+ mix-blend-mode: normal;
+ mask-image:
+  radial-gradient(circle at 24% 35%, rgb(0 0 0 / calc(1 - var(--ink-density))) var(--ink-spread), #000 calc(var(--ink-spread) + 24px)),
+  radial-gradient(circle at 69% 54%, rgb(0 0 0 / calc(1 - var(--ink-density))) calc(var(--ink-spread) * .9), #000 calc(var(--ink-spread) * .9 + 30px)),
+  radial-gradient(circle at 43% 78%, rgb(0 0 0 / calc(1 - var(--ink-density))) calc(var(--ink-spread) * .8), #000 calc(var(--ink-spread) * .8 + 20px)),
+  radial-gradient(circle at 82% 18%, rgb(0 0 0 / calc(1 - var(--ink-density))) calc(var(--ink-spread) * .7), #000 calc(var(--ink-spread) * .7 + 28px));
+ mask-composite: intersect;
+ animation: ink-cover .4s cubic-bezier(.25,.1,.4,1) both;
+}
+::view-transition-new(root) {
+ mix-blend-mode: normal;
+ animation: ink-destination .28s ease-out .4s both;
+}
+@keyframes ink-cover {
+ 0% { --ink-spread: 0px; --ink-density: 0; }
+ 22% { --ink-spread: 12vmax; --ink-density: .22; }
+ 50% { --ink-spread: 35vmax; --ink-density: .5; }
+ 78% { --ink-spread: 75vmax; --ink-density: .88; }
+ 100% { --ink-spread: 115vmax; --ink-density: 1; }
+}
+@keyframes ink-destination { from { opacity: 0; } to { opacity: 1; } }
+/* 支持跨文档转场的浏览器取消旧的到达页纸色遮罩。 */
+@supports selector(::view-transition-old(root)) { .realm-ink-entry { display: none !important; } }
+@media (prefers-reduced-motion: reduce) {
+ ::view-transition-group(root), ::view-transition-old(root), ::view-transition-new(root) { animation: none !important; }
+ ::view-transition-old(root) { display: none; }
+}

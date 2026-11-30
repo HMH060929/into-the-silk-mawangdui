@@ -1,0 +1,3152 @@
+[
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/index.html",
+    "to": "index.html",
+    "sha256": "71d3bc0f997b16aeb96e66c601133abcccd3a34a17e06f6b218a306b4b1d8d95"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fh_part1_bg-Db812tz1.webp",
+    "to": "assets/fh_part1_bg-Db812tz1.webp",
+    "sha256": "2fd3793671852c0076b2b4eef4870af92487b81009bbbea7617273c292c81fa5"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fh_part1_bg1-DZKVHInC.webp",
+    "to": "assets/fh_part1_bg1-DZKVHInC.webp",
+    "sha256": "273b451c95c6548014ad70ec36b229154ba3e9c1199487ebcef711424908ab37"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fh_part1_lw3-BDqJUJ3Z.webp",
+    "to": "assets/fh_part1_lw3-BDqJUJ3Z.webp",
+    "sha256": "d05d7b86a1702afa8e049bad1c51a4e136ceac101776bb7cccdc973f9281a5db"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fh_part1_lw4-BFxUKgky.webp",
+    "to": "assets/fh_part1_lw4-BFxUKgky.webp",
+    "sha256": "9266b130ad05f6828d944542bb2c85889a52e1baa40f6afed31b1ffc01b73614"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fh_part8_yun01-D78p76SP.webp",
+    "to": "assets/fh_part8_yun01-D78p76SP.webp",
+    "sha256": "a6f4d3543a9843891c04a7186ead772cb6fc5ad0e426dc1726edb64e23d9e3a4"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fh_part8_yun02-BQu_L6bM.webp",
+    "to": "assets/fh_part8_yun02-BQu_L6bM.webp",
+    "sha256": "ca1f898e07b074666d0efd3366a13641abdbab5d69387fb930c3b6347ca3f27a"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/act2-corridor/curtain-left.webp",
+    "to": "assets/act2-corridor/curtain-left.webp",
+    "sha256": "023df237aeaf1d07cb95ee4a940724b65195d2ec7a7d211595abd60db315b452"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/act2-corridor/curtain-right.webp",
+    "to": "assets/act2-corridor/curtain-right.webp",
+    "sha256": "412b254c9d7b3b8444806a2bd0b753edadfdf53264c0218031cc59be05bbb0d9"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/act2-corridor/offerings.webp",
+    "to": "assets/act2-corridor/offerings.webp",
+    "sha256": "6a85ccfd2496b0af0a66c8afb7a353fed1f344a053b586612047aaee8a771e89"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/audio/silk-loop.m4a",
+    "to": "assets/audio/silk-loop.m4a",
+    "sha256": "87bea976d70cceeb8029d7540521ef8f2d855e44affc621a6286530be3d902ec"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/backgrounds/encounter-lakeshore.webp",
+    "to": "assets/backgrounds/encounter-lakeshore.webp",
+    "sha256": "c15870ba2599193ec6612d5489024b1e41a2956ed07e1848b0ce85ccacb20ed4"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/backgrounds/gate.webp",
+    "to": "assets/backgrounds/gate.webp",
+    "sha256": "57b9b68a961b0ed59ba5a9adad6f1a9839b82067b0a2ad40f7f9010eb2a85518"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/backgrounds/heaven.webp",
+    "to": "assets/backgrounds/heaven.webp",
+    "sha256": "db550bf2e398871ca6c66cebc09c13a5c95664fc30853fee8f9174de19aa56ea"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/backgrounds/human.webp",
+    "to": "assets/backgrounds/human.webp",
+    "sha256": "913250ea1fa72a72db740bead354844810f2afda09a76e5babb1c0be5436c576"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/backgrounds/intro.webp",
+    "to": "assets/backgrounds/intro.webp",
+    "sha256": "d259da43123fe3c36b6c182ebeba341257558c5f6ebf34f166d46fda740286b8"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/backgrounds/paper-texture-cropped.webp",
+    "to": "assets/backgrounds/paper-texture-cropped.webp",
+    "sha256": "dfb1813f6938090651e4e85654e46d3cbb1b739aa8928dae4417f63ae18e2123"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/backgrounds/underworld.webp",
+    "to": "assets/backgrounds/underworld.webp",
+    "sha256": "9fc052eb2e73312ad8e88daeea19fb0c9633e5de8ec46b28a238bdd3a45b7c1d"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/encounter/envoys.webp",
+    "to": "assets/encounter/envoys.webp",
+    "sha256": "9345ac5f7deddd2e05fc60d5236560f03d4940d1258fbed0b08f56bf330c71d0"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/encounter/xinzhui-maids.webp",
+    "to": "assets/encounter/xinzhui-maids.webp",
+    "sha256": "16205c37cc3f1f2f100340fba74c811b52b90d927e26fbf8c0a4ec06d1d54af9"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/crop-encounter.webp",
+    "to": "assets/fullframe/crop-encounter.webp",
+    "sha256": "1bbcef9cf601d11ccc23ca2b47b757fbe2eb2b62d70f88e760735dd82e4112c7"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/crop-gate.webp",
+    "to": "assets/fullframe/crop-gate.webp",
+    "sha256": "4337f3b614f5354b7a02e87af5ae55d392af8166742cdee2a96757d7d2b9ee52"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/crop-heaven.webp",
+    "to": "assets/fullframe/crop-heaven.webp",
+    "sha256": "767d796c3e59f5f21b6d984fcf958b4f13be5a706cc9e7383faf976e8bbee1de"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/crop-human.webp",
+    "to": "assets/fullframe/crop-human.webp",
+    "sha256": "81897a20a9e4873617f61f03ac059e48da2684f74c3f157dd0d1c14e3e921918"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/crop-underworld.webp",
+    "to": "assets/fullframe/crop-underworld.webp",
+    "sha256": "cd8a47a891f07980dfbc3982bdb58d6cd9005b0989c327e1bad640ad6b3cd61e"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/puzzle-encounter.webp",
+    "to": "assets/fullframe/puzzle-encounter.webp",
+    "sha256": "fef03177ad1a1bd0125ae4536312f050a02633e7a89f2855d2c0e3300202157e"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/puzzle-gate.webp",
+    "to": "assets/fullframe/puzzle-gate.webp",
+    "sha256": "227461b6ee0f438826ccbea412f58440f2ce08cf6e46108ec3b536a58b860a47"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/puzzle-heaven.webp",
+    "to": "assets/fullframe/puzzle-heaven.webp",
+    "sha256": "356319e00e8451978c6fb048d58674fa68171c17745b2c2c4fa56c0659cb17bf"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/puzzle-human.webp",
+    "to": "assets/fullframe/puzzle-human.webp",
+    "sha256": "f3ddd5fe63ad1067fe8d223f1d356c216b84fc7e9cda52020306e5e1dd1c84f9"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/puzzle-underworld.webp",
+    "to": "assets/fullframe/puzzle-underworld.webp",
+    "sha256": "b98a6ee6d5bac8d6ff854aa7ef00885f2226d13abf01a780f11a56dc48c23fa5"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/silk-linework.webp",
+    "to": "assets/fullframe/silk-linework.webp",
+    "sha256": "90e47216f3599da18559c5ea076aa361dba89a10642fcd7b0b84218837fbcd59"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/silk-map.webp",
+    "to": "assets/fullframe/silk-map.webp",
+    "sha256": "6e002aaf1fd7927118f38eae838cd7ac14eb8f476f9a9eacf784fba4636e795f"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/bird.webp",
+    "to": "assets/mobile/bird.webp",
+    "sha256": "73748fcdf709d477f7f03dd061785e22ac1f5a71ad1c77aae4e83eff164f1a0b"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/cloud-back.webp",
+    "to": "assets/mobile/cloud-back.webp",
+    "sha256": "f4b4ff2996d43cb0eadde169642d2b510821407c5d9b66f81147f8be423d3957"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/earth.webp",
+    "to": "assets/mobile/earth.webp",
+    "sha256": "28dc92129c776aca5d928a13b79cfc9df08ed4c4f3d8c8a199f1542f2737852d"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/gate-left.webp",
+    "to": "assets/mobile/gate-left.webp",
+    "sha256": "ac4472801d60d0d6f50326492dff41d89dba61f48235c6e99351b780ca6681f2"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/gate-right.webp",
+    "to": "assets/mobile/gate-right.webp",
+    "sha256": "d3ecef6cf480696b816048519c3b0d50e259f1e8bccd9b8f8f4594186d7e72ef"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/giant.webp",
+    "to": "assets/mobile/giant.webp",
+    "sha256": "7801d14993f3011377af8774bf4224edf42116195fc8baa25904ae4f9ef6cdf3"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/rider-left.webp",
+    "to": "assets/mobile/rider-left.webp",
+    "sha256": "8df12260e77b7b166398e53453f396c599a45562cacb5cc6aa1583c494b8300a"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/rider-right.webp",
+    "to": "assets/mobile/rider-right.webp",
+    "sha256": "edbaa6e7ba71d3875d2109e92af944e8ddfebabaeac3e6491b44f577b408a682"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/shore.webp",
+    "to": "assets/mobile/shore.webp",
+    "sha256": "b9a960eaa47df35bf7c78ec40cbe8df76bc66de43383a57986b2003d793de1d2"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/banquet.webp",
+    "to": "assets/painting/banquet.webp",
+    "sha256": "0ec0e87bec799713cb3964a56ce47592cc7b732cb6a73dd8e2815d357af550e6"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/beasts.webp",
+    "to": "assets/painting/beasts.webp",
+    "sha256": "0f29fea2e3f42d36872abdd79b2aec3f628b482bbbc002d2c9b5bdf26b0a2245"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/bird.webp",
+    "to": "assets/painting/bird.webp",
+    "sha256": "3958d68a17e252360d9e9ccd1cfa994ad914a07ddc8cce0174e80bd8bd9a8dd7"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/canopy.webp",
+    "to": "assets/painting/canopy.webp",
+    "sha256": "4d5a71b71efbdf4ef3b292f9d7693dc251131360d5eb8dab1567879abbcdc4ef"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/deity.webp",
+    "to": "assets/painting/deity.webp",
+    "sha256": "87130f6ee6dade8eb149a2e434e744f344ed8937c7fa12566312548db1be727e"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/dragons.webp",
+    "to": "assets/painting/dragons.webp",
+    "sha256": "11897d63a81314821ba853cca4a996ea0ba0c852bcb70724172f9d024177bb60"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/earth.webp",
+    "to": "assets/painting/earth.webp",
+    "sha256": "8240f7282212a5b6195d973ba12f9878711d32b0841faf3ee2a55cda706c0df8"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/fish.webp",
+    "to": "assets/painting/fish.webp",
+    "sha256": "8819bb27bfe222af4755f17c37565963f14cc2096fb66a37de2ced6fe1360af8"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/gate-left.webp",
+    "to": "assets/painting/gate-left.webp",
+    "sha256": "dd80be366e0ae8467cfe4059ce36245f0551aa09872818e82ed3f75429fdcad1"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/gate-right.webp",
+    "to": "assets/painting/gate-right.webp",
+    "sha256": "c87ea23eae75056baf2309598e547c339b3d6f6566bd20e7ac258a3e019c92f2"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/giant.webp",
+    "to": "assets/painting/giant.webp",
+    "sha256": "d8502571dd4128d8f93cc8e14465a758d4ebccaa15b1783a749a9fe4a992b0a9"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/moon.webp",
+    "to": "assets/painting/moon.webp",
+    "sha256": "64f8df7b05d35cd62e7fa6b208849040b70839815ffb89d3933b9827fd9d83b5"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/rider-left.webp",
+    "to": "assets/painting/rider-left.webp",
+    "sha256": "d2467184144a7eee1e31b47161f7a41444cda700ee5dc80998c6f14e407a1f19"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/rider-right.webp",
+    "to": "assets/painting/rider-right.webp",
+    "sha256": "a75f15360123a8c54febb2f1cd08cbc146575b41c5a2211ef3e3af92f1b6632d"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/roof.webp",
+    "to": "assets/painting/roof.webp",
+    "sha256": "80a7a76ca14e5eac8332abcefd0d971cfa4f4517546a808558aacee188e42a58"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/sun.webp",
+    "to": "assets/painting/sun.webp",
+    "sha256": "aea68bfd575c9ecf7f5995de8794e5d3e299e222a973a78d13ae1b60b60d70ac"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/underworld.webp",
+    "to": "assets/painting/underworld.webp",
+    "sha256": "b9b0f5c7e002bf4e80131d7db5b068ab484517a6f0de09da8d354d17a1c183e2"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/wheel/cloud-rim.svg",
+    "to": "assets/wheel/cloud-rim.svg",
+    "sha256": "5482dae206dc6848e4fc0384eedd2741432612cc7c02ad3d2b82ef7b6d97e4cf"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/css/decode-gallery.css",
+    "to": "css/decode-gallery.css",
+    "sha256": "9a14836fd5852bc6f0cef853aa544f2ed630a1244c8b390f78d8054529e5d33e"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/css/decode-scenery.css",
+    "to": "css/decode-scenery.css",
+    "sha256": "471d122f5d7f9ead98cecc7b5cf24e5161288a8cc07d1fe38b8fb39560629300"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/css/decode.css",
+    "to": "css/decode.css",
+    "sha256": "472ec03af3a7a71863f21362520ae44b0366ff396984e45e2d2e02424d5e4ab8"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/css/exhibition-polish.css",
+    "to": "css/exhibition-polish.css",
+    "sha256": "33e6637e20665a9e57bcdff7a2febb99c4919445171ef3cde0e5fa69741e19cd"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/css/focus-intro.css",
+    "to": "css/focus-intro.css",
+    "sha256": "06379f5914629ce51c63f8a3ea473a88c4f2a021e526485e2464a462669ee8cf"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/css/home.css",
+    "to": "css/home.css",
+    "sha256": "dc29e221bc8c89106ad020cf40c11bba0b5160ee3690c8746ddb693d6ea5c5d3"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/css/ink-navigation.css",
+    "to": "css/ink-navigation.css",
+    "sha256": "9ecb7b86e5f70d5fef793485ca38bf826c025ef29aab47c76a10a711f2a5eab9"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/css/journey.css",
+    "to": "css/journey.css",
+    "sha256": "53adcac4410e3ba21776439c1598b9d7942d807ca6ebcaed01399ab6c8260fbc"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/css/motion-polish.css",
+    "to": "css/motion-polish.css",
+    "sha256": "5b3caf51e703113b59ceea5f2b798bb99f14806de9226e361cffe83f61e6bb24"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/css/paper-surface.css",
+    "to": "css/paper-surface.css",
+    "sha256": "0841543401855cc4ee25771cfd3592c4e9d79cca4ecbd07604308a4a46c77c62"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/css/prologue-light.css",
+    "to": "css/prologue-light.css",
+    "sha256": "237f490ccb7372d95bfa1dbfc8ad9c6509af1f80a4987f028b7a8b7a77cefaf0"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/css/realm-coda.css",
+    "to": "css/realm-coda.css",
+    "sha256": "71b30e36e0ef00aa9aacba0acdbba31f8069fe72818ba879d84b7110f48da41a"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/css/realm-depth.css",
+    "to": "css/realm-depth.css",
+    "sha256": "c9817da5cceb7bc6ba2775ad1a95dcc6e6e875c5d951987d188bdf28ffab7db0"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/css/realm-exploration.css",
+    "to": "css/realm-exploration.css",
+    "sha256": "2a6d66ee29c4ddb81288de181a48e57406b51a4a2fd54a018ef4af1feeacd80e"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/css/realm-ink-entry.css",
+    "to": "css/realm-ink-entry.css",
+    "sha256": "092e42b824c2ace134fa865fed26ca31f823fc0c8e9332bc9c21e3bf2fe02557"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/css/realm-inspection.css",
+    "to": "css/realm-inspection.css",
+    "sha256": "c0894f28e8d82f7fcd52b14c5fa39ca5a1bf783c029f4ec7949011136c0c6d61"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/css/realm-repair.css",
+    "to": "css/realm-repair.css",
+    "sha256": "14601d44c1d5631dcf4a690f47afb11e78ce7d5897bc58d640789c8100d611be"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/css/silk-puzzle.css",
+    "to": "css/silk-puzzle.css",
+    "sha256": "8a4a3e5a162559abe5bda76ad05db4a342cbee4bb5a3ab0502e2b3b761954567"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/css/silk-reveal.css",
+    "to": "css/silk-reveal.css",
+    "sha256": "b6f8d541624d73896ed84df36a24c0e57890b19be0ac0114e2b14b13796e72d8"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/css/soundscape.css",
+    "to": "css/soundscape.css",
+    "sha256": "da0d0e6fb3b8b4d1a031e8c57b5d0788e42dbf4323156daeb02f9e343bef0e24"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/css/standalone.css",
+    "to": "css/standalone.css",
+    "sha256": "cca720eac8e9495ac0b8d2c30956ca1ff3fdc89aa169827d28c6a31235eaaa32"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/css/story.css",
+    "to": "css/story.css",
+    "sha256": "6352399fa667ca6d010e13b64f5fc068cb74d64227dce23bb9ebe896a36aae89"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/css/three-realms.css",
+    "to": "css/three-realms.css",
+    "sha256": "23c0371580e386042995b72ad8f828a437e40cb424f721da4ae2fbc64f811c5e"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/css/wheel.css",
+    "to": "css/wheel.css",
+    "sha256": "bc135d9d5a064d916d876fe5d6bc5358775f7e4017759e4da50e6f51b8f2b1a8"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/fonts/painting-subset.woff2",
+    "to": "fonts/painting-subset.woff2",
+    "sha256": "50e53d5826fdaf0b1e64e7b7d84cbfe36d9fb158efbfd385fc9d1a5c24a9dd59"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/html/decode/giant-hands.html",
+    "to": "html/decode/giant-hands.html",
+    "sha256": "d9d44c57b54d76ad95a0bdcca66c37b45ffde3268c4c4c5d7dbbc8e90da5d966"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/html/decode/identify-xinzhui.html",
+    "to": "html/decode/identify-xinzhui.html",
+    "sha256": "d1085237694d1c97d9fd78027e91d30d3bc254ac85727d905d9f86c070fbf980"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/html/decode/sun-bird.html",
+    "to": "html/decode/sun-bird.html",
+    "sha256": "a6901d0bf7113194e1e04e59cfc7e4d1d123b5c6ac413d656ea0cb75033071b0"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/html/decode/twin-gates.html",
+    "to": "html/decode/twin-gates.html",
+    "sha256": "f524b1d6b3112cfc107f8eccba24708eb2df7de9737c6e43d1c5982dd730157c"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/html/decode/vessels.html",
+    "to": "html/decode/vessels.html",
+    "sha256": "211ae513d0b1ef17bd95f07f500bca4016b21201ce1ae256912f7de6dfbbaaaf"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/html/realms/encounter.html",
+    "to": "html/realms/encounter.html",
+    "sha256": "d84666611d8625136e5824ff5e19e206930a417f00f51a7e768b348bb3acd39e"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/html/realms/gate.html",
+    "to": "html/realms/gate.html",
+    "sha256": "4aa7992bae39cfb2156bef8868dcf9b3413b39a919866a28d5ba7a02a07a672a"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/html/realms/heaven.html",
+    "to": "html/realms/heaven.html",
+    "sha256": "00929e9381f978e6e0b1f65bdca2e50e8387cdb1ee31223505663b98fd529eed"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/html/realms/human.html",
+    "to": "html/realms/human.html",
+    "sha256": "360d71b20aedd7b0adf96861ebd455adaf0f535d12cb7f5a4b76c7775b93b696"
+  },
+  {
+    "action": "copy-to-production",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/html/realms/underworld.html",
+    "to": "html/realms/underworld.html",
+    "sha256": "5700aeb7ab37ec315323146ab64ea288574b879e6db0c9d573cc342da7e1d0b5"
+  },
+  {
+    "action": "preserve-before-entry-update",
+    "from": "打开网站.html",
+    "to": "backups/原打开网站.html",
+    "sha256": "120914c6b923390755dcbb9100902ab16545c03103c91859e1cb5dc85bd02dd6"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/.DS_Store",
+    "to": "backups/source-history/原运行项目/.DS_Store",
+    "sha256": "ad8ef2a6189b5af2a578ffd7dc1a7ecac7b2e99b61a8d5471203a8a63452ae06"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/index.html",
+    "to": "backups/source-history/原运行项目/index.html",
+    "sha256": "71d3bc0f997b16aeb96e66c601133abcccd3a34a17e06f6b218a306b4b1d8d95"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/.DS_Store",
+    "to": "backups/source-history/原运行项目/assets/.DS_Store",
+    "sha256": "184e0e477daac0ae140c8c778a1c492e77229a736ad92611237221db0fe4967f"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fh_part1_bg-Db812tz1.webp",
+    "to": "backups/source-history/原运行项目/assets/fh_part1_bg-Db812tz1.webp",
+    "sha256": "2fd3793671852c0076b2b4eef4870af92487b81009bbbea7617273c292c81fa5"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fh_part1_bg1-DZKVHInC.webp",
+    "to": "backups/source-history/原运行项目/assets/fh_part1_bg1-DZKVHInC.webp",
+    "sha256": "273b451c95c6548014ad70ec36b229154ba3e9c1199487ebcef711424908ab37"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fh_part1_lw3-BDqJUJ3Z.webp",
+    "to": "backups/source-history/原运行项目/assets/fh_part1_lw3-BDqJUJ3Z.webp",
+    "sha256": "d05d7b86a1702afa8e049bad1c51a4e136ceac101776bb7cccdc973f9281a5db"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fh_part1_lw4-BFxUKgky.webp",
+    "to": "backups/source-history/原运行项目/assets/fh_part1_lw4-BFxUKgky.webp",
+    "sha256": "9266b130ad05f6828d944542bb2c85889a52e1baa40f6afed31b1ffc01b73614"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fh_part8_yun01-D78p76SP.webp",
+    "to": "backups/source-history/原运行项目/assets/fh_part8_yun01-D78p76SP.webp",
+    "sha256": "a6f4d3543a9843891c04a7186ead772cb6fc5ad0e426dc1726edb64e23d9e3a4"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fh_part8_yun02-BQu_L6bM.webp",
+    "to": "backups/source-history/原运行项目/assets/fh_part8_yun02-BQu_L6bM.webp",
+    "sha256": "ca1f898e07b074666d0efd3366a13641abdbab5d69387fb930c3b6347ca3f27a"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/act2-corridor/curtain-left.webp",
+    "to": "backups/source-history/原运行项目/assets/act2-corridor/curtain-left.webp",
+    "sha256": "023df237aeaf1d07cb95ee4a940724b65195d2ec7a7d211595abd60db315b452"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/act2-corridor/curtain-right.webp",
+    "to": "backups/source-history/原运行项目/assets/act2-corridor/curtain-right.webp",
+    "sha256": "412b254c9d7b3b8444806a2bd0b753edadfdf53264c0218031cc59be05bbb0d9"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/act2-corridor/offerings.webp",
+    "to": "backups/source-history/原运行项目/assets/act2-corridor/offerings.webp",
+    "sha256": "6a85ccfd2496b0af0a66c8afb7a353fed1f344a053b586612047aaee8a771e89"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/audio/silk-loop.m4a",
+    "to": "backups/source-history/原运行项目/assets/audio/silk-loop.m4a",
+    "sha256": "87bea976d70cceeb8029d7540521ef8f2d855e44affc621a6286530be3d902ec"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/backgrounds/encounter-lakeshore.webp",
+    "to": "backups/source-history/原运行项目/assets/backgrounds/encounter-lakeshore.webp",
+    "sha256": "c15870ba2599193ec6612d5489024b1e41a2956ed07e1848b0ce85ccacb20ed4"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/backgrounds/gate.webp",
+    "to": "backups/source-history/原运行项目/assets/backgrounds/gate.webp",
+    "sha256": "57b9b68a961b0ed59ba5a9adad6f1a9839b82067b0a2ad40f7f9010eb2a85518"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/backgrounds/heaven.webp",
+    "to": "backups/source-history/原运行项目/assets/backgrounds/heaven.webp",
+    "sha256": "db550bf2e398871ca6c66cebc09c13a5c95664fc30853fee8f9174de19aa56ea"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/backgrounds/human.webp",
+    "to": "backups/source-history/原运行项目/assets/backgrounds/human.webp",
+    "sha256": "913250ea1fa72a72db740bead354844810f2afda09a76e5babb1c0be5436c576"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/backgrounds/intro.webp",
+    "to": "backups/source-history/原运行项目/assets/backgrounds/intro.webp",
+    "sha256": "d259da43123fe3c36b6c182ebeba341257558c5f6ebf34f166d46fda740286b8"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/backgrounds/paper-texture-cropped.webp",
+    "to": "backups/source-history/原运行项目/assets/backgrounds/paper-texture-cropped.webp",
+    "sha256": "dfb1813f6938090651e4e85654e46d3cbb1b739aa8928dae4417f63ae18e2123"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/backgrounds/underworld.webp",
+    "to": "backups/source-history/原运行项目/assets/backgrounds/underworld.webp",
+    "sha256": "9fc052eb2e73312ad8e88daeea19fb0c9633e5de8ec46b28a238bdd3a45b7c1d"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/encounter/envoys.webp",
+    "to": "backups/source-history/原运行项目/assets/encounter/envoys.webp",
+    "sha256": "9345ac5f7deddd2e05fc60d5236560f03d4940d1258fbed0b08f56bf330c71d0"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/encounter/xinzhui-maids.webp",
+    "to": "backups/source-history/原运行项目/assets/encounter/xinzhui-maids.webp",
+    "sha256": "16205c37cc3f1f2f100340fba74c811b52b90d927e26fbf8c0a4ec06d1d54af9"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/crop-encounter.webp",
+    "to": "backups/source-history/原运行项目/assets/fullframe/crop-encounter.webp",
+    "sha256": "1bbcef9cf601d11ccc23ca2b47b757fbe2eb2b62d70f88e760735dd82e4112c7"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/crop-gate.webp",
+    "to": "backups/source-history/原运行项目/assets/fullframe/crop-gate.webp",
+    "sha256": "4337f3b614f5354b7a02e87af5ae55d392af8166742cdee2a96757d7d2b9ee52"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/crop-heaven.webp",
+    "to": "backups/source-history/原运行项目/assets/fullframe/crop-heaven.webp",
+    "sha256": "767d796c3e59f5f21b6d984fcf958b4f13be5a706cc9e7383faf976e8bbee1de"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/crop-human.webp",
+    "to": "backups/source-history/原运行项目/assets/fullframe/crop-human.webp",
+    "sha256": "81897a20a9e4873617f61f03ac059e48da2684f74c3f157dd0d1c14e3e921918"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/crop-underworld.webp",
+    "to": "backups/source-history/原运行项目/assets/fullframe/crop-underworld.webp",
+    "sha256": "cd8a47a891f07980dfbc3982bdb58d6cd9005b0989c327e1bad640ad6b3cd61e"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/puzzle-encounter.webp",
+    "to": "backups/source-history/原运行项目/assets/fullframe/puzzle-encounter.webp",
+    "sha256": "fef03177ad1a1bd0125ae4536312f050a02633e7a89f2855d2c0e3300202157e"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/puzzle-gate.webp",
+    "to": "backups/source-history/原运行项目/assets/fullframe/puzzle-gate.webp",
+    "sha256": "227461b6ee0f438826ccbea412f58440f2ce08cf6e46108ec3b536a58b860a47"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/puzzle-heaven.webp",
+    "to": "backups/source-history/原运行项目/assets/fullframe/puzzle-heaven.webp",
+    "sha256": "356319e00e8451978c6fb048d58674fa68171c17745b2c2c4fa56c0659cb17bf"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/puzzle-human.webp",
+    "to": "backups/source-history/原运行项目/assets/fullframe/puzzle-human.webp",
+    "sha256": "f3ddd5fe63ad1067fe8d223f1d356c216b84fc7e9cda52020306e5e1dd1c84f9"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/puzzle-underworld.webp",
+    "to": "backups/source-history/原运行项目/assets/fullframe/puzzle-underworld.webp",
+    "sha256": "b98a6ee6d5bac8d6ff854aa7ef00885f2226d13abf01a780f11a56dc48c23fa5"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/silk-linework.webp",
+    "to": "backups/source-history/原运行项目/assets/fullframe/silk-linework.webp",
+    "sha256": "90e47216f3599da18559c5ea076aa361dba89a10642fcd7b0b84218837fbcd59"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/silk-map.webp",
+    "to": "backups/source-history/原运行项目/assets/fullframe/silk-map.webp",
+    "sha256": "6e002aaf1fd7927118f38eae838cd7ac14eb8f476f9a9eacf784fba4636e795f"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/bird.webp",
+    "to": "backups/source-history/原运行项目/assets/mobile/bird.webp",
+    "sha256": "73748fcdf709d477f7f03dd061785e22ac1f5a71ad1c77aae4e83eff164f1a0b"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/cloud-back.webp",
+    "to": "backups/source-history/原运行项目/assets/mobile/cloud-back.webp",
+    "sha256": "f4b4ff2996d43cb0eadde169642d2b510821407c5d9b66f81147f8be423d3957"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/earth.webp",
+    "to": "backups/source-history/原运行项目/assets/mobile/earth.webp",
+    "sha256": "28dc92129c776aca5d928a13b79cfc9df08ed4c4f3d8c8a199f1542f2737852d"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/gate-left.webp",
+    "to": "backups/source-history/原运行项目/assets/mobile/gate-left.webp",
+    "sha256": "ac4472801d60d0d6f50326492dff41d89dba61f48235c6e99351b780ca6681f2"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/gate-right.webp",
+    "to": "backups/source-history/原运行项目/assets/mobile/gate-right.webp",
+    "sha256": "d3ecef6cf480696b816048519c3b0d50e259f1e8bccd9b8f8f4594186d7e72ef"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/giant.webp",
+    "to": "backups/source-history/原运行项目/assets/mobile/giant.webp",
+    "sha256": "7801d14993f3011377af8774bf4224edf42116195fc8baa25904ae4f9ef6cdf3"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/rider-left.webp",
+    "to": "backups/source-history/原运行项目/assets/mobile/rider-left.webp",
+    "sha256": "8df12260e77b7b166398e53453f396c599a45562cacb5cc6aa1583c494b8300a"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/rider-right.webp",
+    "to": "backups/source-history/原运行项目/assets/mobile/rider-right.webp",
+    "sha256": "edbaa6e7ba71d3875d2109e92af944e8ddfebabaeac3e6491b44f577b408a682"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/shore.webp",
+    "to": "backups/source-history/原运行项目/assets/mobile/shore.webp",
+    "sha256": "b9a960eaa47df35bf7c78ec40cbe8df76bc66de43383a57986b2003d793de1d2"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/banquet.webp",
+    "to": "backups/source-history/原运行项目/assets/painting/banquet.webp",
+    "sha256": "0ec0e87bec799713cb3964a56ce47592cc7b732cb6a73dd8e2815d357af550e6"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/beasts.webp",
+    "to": "backups/source-history/原运行项目/assets/painting/beasts.webp",
+    "sha256": "0f29fea2e3f42d36872abdd79b2aec3f628b482bbbc002d2c9b5bdf26b0a2245"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/bird.webp",
+    "to": "backups/source-history/原运行项目/assets/painting/bird.webp",
+    "sha256": "3958d68a17e252360d9e9ccd1cfa994ad914a07ddc8cce0174e80bd8bd9a8dd7"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/canopy.webp",
+    "to": "backups/source-history/原运行项目/assets/painting/canopy.webp",
+    "sha256": "4d5a71b71efbdf4ef3b292f9d7693dc251131360d5eb8dab1567879abbcdc4ef"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/deity.webp",
+    "to": "backups/source-history/原运行项目/assets/painting/deity.webp",
+    "sha256": "87130f6ee6dade8eb149a2e434e744f344ed8937c7fa12566312548db1be727e"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/dragons.webp",
+    "to": "backups/source-history/原运行项目/assets/painting/dragons.webp",
+    "sha256": "11897d63a81314821ba853cca4a996ea0ba0c852bcb70724172f9d024177bb60"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/earth.webp",
+    "to": "backups/source-history/原运行项目/assets/painting/earth.webp",
+    "sha256": "8240f7282212a5b6195d973ba12f9878711d32b0841faf3ee2a55cda706c0df8"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/fish.webp",
+    "to": "backups/source-history/原运行项目/assets/painting/fish.webp",
+    "sha256": "8819bb27bfe222af4755f17c37565963f14cc2096fb66a37de2ced6fe1360af8"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/gate-left.webp",
+    "to": "backups/source-history/原运行项目/assets/painting/gate-left.webp",
+    "sha256": "dd80be366e0ae8467cfe4059ce36245f0551aa09872818e82ed3f75429fdcad1"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/gate-right.webp",
+    "to": "backups/source-history/原运行项目/assets/painting/gate-right.webp",
+    "sha256": "c87ea23eae75056baf2309598e547c339b3d6f6566bd20e7ac258a3e019c92f2"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/giant.webp",
+    "to": "backups/source-history/原运行项目/assets/painting/giant.webp",
+    "sha256": "d8502571dd4128d8f93cc8e14465a758d4ebccaa15b1783a749a9fe4a992b0a9"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/moon.webp",
+    "to": "backups/source-history/原运行项目/assets/painting/moon.webp",
+    "sha256": "64f8df7b05d35cd62e7fa6b208849040b70839815ffb89d3933b9827fd9d83b5"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/rider-left.webp",
+    "to": "backups/source-history/原运行项目/assets/painting/rider-left.webp",
+    "sha256": "d2467184144a7eee1e31b47161f7a41444cda700ee5dc80998c6f14e407a1f19"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/rider-right.webp",
+    "to": "backups/source-history/原运行项目/assets/painting/rider-right.webp",
+    "sha256": "a75f15360123a8c54febb2f1cd08cbc146575b41c5a2211ef3e3af92f1b6632d"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/roof.webp",
+    "to": "backups/source-history/原运行项目/assets/painting/roof.webp",
+    "sha256": "80a7a76ca14e5eac8332abcefd0d971cfa4f4517546a808558aacee188e42a58"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/sun.webp",
+    "to": "backups/source-history/原运行项目/assets/painting/sun.webp",
+    "sha256": "aea68bfd575c9ecf7f5995de8794e5d3e299e222a973a78d13ae1b60b60d70ac"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/underworld.webp",
+    "to": "backups/source-history/原运行项目/assets/painting/underworld.webp",
+    "sha256": "b9b0f5c7e002bf4e80131d7db5b068ab484517a6f0de09da8d354d17a1c183e2"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/assets/wheel/cloud-rim.svg",
+    "to": "backups/source-history/原运行项目/assets/wheel/cloud-rim.svg",
+    "sha256": "5482dae206dc6848e4fc0384eedd2741432612cc7c02ad3d2b82ef7b6d97e4cf"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/css/decode-gallery.css",
+    "to": "backups/source-history/原运行项目/css/decode-gallery.css",
+    "sha256": "9a14836fd5852bc6f0cef853aa544f2ed630a1244c8b390f78d8054529e5d33e"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/css/decode-scenery.css",
+    "to": "backups/source-history/原运行项目/css/decode-scenery.css",
+    "sha256": "471d122f5d7f9ead98cecc7b5cf24e5161288a8cc07d1fe38b8fb39560629300"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/css/decode.css",
+    "to": "backups/source-history/原运行项目/css/decode.css",
+    "sha256": "472ec03af3a7a71863f21362520ae44b0366ff396984e45e2d2e02424d5e4ab8"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/css/exhibition-polish.css",
+    "to": "backups/source-history/原运行项目/css/exhibition-polish.css",
+    "sha256": "33e6637e20665a9e57bcdff7a2febb99c4919445171ef3cde0e5fa69741e19cd"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/css/focus-intro.css",
+    "to": "backups/source-history/原运行项目/css/focus-intro.css",
+    "sha256": "06379f5914629ce51c63f8a3ea473a88c4f2a021e526485e2464a462669ee8cf"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/css/home.css",
+    "to": "backups/source-history/原运行项目/css/home.css",
+    "sha256": "dc29e221bc8c89106ad020cf40c11bba0b5160ee3690c8746ddb693d6ea5c5d3"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/css/ink-navigation.css",
+    "to": "backups/source-history/原运行项目/css/ink-navigation.css",
+    "sha256": "9ecb7b86e5f70d5fef793485ca38bf826c025ef29aab47c76a10a711f2a5eab9"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/css/journey.css",
+    "to": "backups/source-history/原运行项目/css/journey.css",
+    "sha256": "53adcac4410e3ba21776439c1598b9d7942d807ca6ebcaed01399ab6c8260fbc"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/css/motion-polish.css",
+    "to": "backups/source-history/原运行项目/css/motion-polish.css",
+    "sha256": "5b3caf51e703113b59ceea5f2b798bb99f14806de9226e361cffe83f61e6bb24"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/css/paper-surface.css",
+    "to": "backups/source-history/原运行项目/css/paper-surface.css",
+    "sha256": "0841543401855cc4ee25771cfd3592c4e9d79cca4ecbd07604308a4a46c77c62"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/css/prologue-light.css",
+    "to": "backups/source-history/原运行项目/css/prologue-light.css",
+    "sha256": "237f490ccb7372d95bfa1dbfc8ad9c6509af1f80a4987f028b7a8b7a77cefaf0"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/css/realm-coda.css",
+    "to": "backups/source-history/原运行项目/css/realm-coda.css",
+    "sha256": "71b30e36e0ef00aa9aacba0acdbba31f8069fe72818ba879d84b7110f48da41a"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/css/realm-depth.css",
+    "to": "backups/source-history/原运行项目/css/realm-depth.css",
+    "sha256": "c9817da5cceb7bc6ba2775ad1a95dcc6e6e875c5d951987d188bdf28ffab7db0"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/css/realm-exploration.css",
+    "to": "backups/source-history/原运行项目/css/realm-exploration.css",
+    "sha256": "2a6d66ee29c4ddb81288de181a48e57406b51a4a2fd54a018ef4af1feeacd80e"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/css/realm-ink-entry.css",
+    "to": "backups/source-history/原运行项目/css/realm-ink-entry.css",
+    "sha256": "092e42b824c2ace134fa865fed26ca31f823fc0c8e9332bc9c21e3bf2fe02557"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/css/realm-inspection.css",
+    "to": "backups/source-history/原运行项目/css/realm-inspection.css",
+    "sha256": "c0894f28e8d82f7fcd52b14c5fa39ca5a1bf783c029f4ec7949011136c0c6d61"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/css/realm-repair.css",
+    "to": "backups/source-history/原运行项目/css/realm-repair.css",
+    "sha256": "14601d44c1d5631dcf4a690f47afb11e78ce7d5897bc58d640789c8100d611be"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/css/silk-puzzle.css",
+    "to": "backups/source-history/原运行项目/css/silk-puzzle.css",
+    "sha256": "8a4a3e5a162559abe5bda76ad05db4a342cbee4bb5a3ab0502e2b3b761954567"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/css/silk-reveal.css",
+    "to": "backups/source-history/原运行项目/css/silk-reveal.css",
+    "sha256": "b6f8d541624d73896ed84df36a24c0e57890b19be0ac0114e2b14b13796e72d8"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/css/soundscape.css",
+    "to": "backups/source-history/原运行项目/css/soundscape.css",
+    "sha256": "da0d0e6fb3b8b4d1a031e8c57b5d0788e42dbf4323156daeb02f9e343bef0e24"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/css/standalone.css",
+    "to": "backups/source-history/原运行项目/css/standalone.css",
+    "sha256": "cca720eac8e9495ac0b8d2c30956ca1ff3fdc89aa169827d28c6a31235eaaa32"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/css/story.css",
+    "to": "backups/source-history/原运行项目/css/story.css",
+    "sha256": "6352399fa667ca6d010e13b64f5fc068cb74d64227dce23bb9ebe896a36aae89"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/css/three-realms.css",
+    "to": "backups/source-history/原运行项目/css/three-realms.css",
+    "sha256": "23c0371580e386042995b72ad8f828a437e40cb424f721da4ae2fbc64f811c5e"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/css/wheel.css",
+    "to": "backups/source-history/原运行项目/css/wheel.css",
+    "sha256": "bc135d9d5a064d916d876fe5d6bc5358775f7e4017759e4da50e6f51b8f2b1a8"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/fonts/painting-subset.woff2",
+    "to": "backups/source-history/原运行项目/fonts/painting-subset.woff2",
+    "sha256": "50e53d5826fdaf0b1e64e7b7d84cbfe36d9fb158efbfd385fc9d1a5c24a9dd59"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/html/decode/giant-hands.html",
+    "to": "backups/source-history/原运行项目/html/decode/giant-hands.html",
+    "sha256": "d9d44c57b54d76ad95a0bdcca66c37b45ffde3268c4c4c5d7dbbc8e90da5d966"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/html/decode/identify-xinzhui.html",
+    "to": "backups/source-history/原运行项目/html/decode/identify-xinzhui.html",
+    "sha256": "d1085237694d1c97d9fd78027e91d30d3bc254ac85727d905d9f86c070fbf980"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/html/decode/sun-bird.html",
+    "to": "backups/source-history/原运行项目/html/decode/sun-bird.html",
+    "sha256": "a6901d0bf7113194e1e04e59cfc7e4d1d123b5c6ac413d656ea0cb75033071b0"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/html/decode/twin-gates.html",
+    "to": "backups/source-history/原运行项目/html/decode/twin-gates.html",
+    "sha256": "f524b1d6b3112cfc107f8eccba24708eb2df7de9737c6e43d1c5982dd730157c"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/html/decode/vessels.html",
+    "to": "backups/source-history/原运行项目/html/decode/vessels.html",
+    "sha256": "211ae513d0b1ef17bd95f07f500bca4016b21201ce1ae256912f7de6dfbbaaaf"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/html/realms/encounter.html",
+    "to": "backups/source-history/原运行项目/html/realms/encounter.html",
+    "sha256": "d84666611d8625136e5824ff5e19e206930a417f00f51a7e768b348bb3acd39e"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/html/realms/gate.html",
+    "to": "backups/source-history/原运行项目/html/realms/gate.html",
+    "sha256": "4aa7992bae39cfb2156bef8868dcf9b3413b39a919866a28d5ba7a02a07a672a"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/html/realms/heaven.html",
+    "to": "backups/source-history/原运行项目/html/realms/heaven.html",
+    "sha256": "00929e9381f978e6e0b1f65bdca2e50e8387cdb1ee31223505663b98fd529eed"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/html/realms/human.html",
+    "to": "backups/source-history/原运行项目/html/realms/human.html",
+    "sha256": "360d71b20aedd7b0adf96861ebd455adaf0f535d12cb7f5a4b76c7775b93b696"
+  },
+  {
+    "action": "move",
+    "from": "椹帇鍫嗙綉绔欐渶缁堢増/html/realms/underworld.html",
+    "to": "backups/source-history/原运行项目/html/realms/underworld.html",
+    "sha256": "5700aeb7ab37ec315323146ab64ea288574b879e6db0c9d573cc342da7e1d0b5"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/交付说明.txt",
+    "to": "backups/source-history/嵌套交付项目/交付说明.txt",
+    "sha256": "573b4de30910c499db1ccd4fe834a362d315aac9707db4ed92eb8ffe88949257"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/index.html",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/index.html",
+    "sha256": "71d3bc0f997b16aeb96e66c601133abcccd3a34a17e06f6b218a306b4b1d8d95"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/fh_part1_bg-Db812tz1.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/fh_part1_bg-Db812tz1.webp",
+    "sha256": "2fd3793671852c0076b2b4eef4870af92487b81009bbbea7617273c292c81fa5"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/fh_part1_bg1-DZKVHInC.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/fh_part1_bg1-DZKVHInC.webp",
+    "sha256": "273b451c95c6548014ad70ec36b229154ba3e9c1199487ebcef711424908ab37"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/fh_part1_lw3-BDqJUJ3Z.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/fh_part1_lw3-BDqJUJ3Z.webp",
+    "sha256": "d05d7b86a1702afa8e049bad1c51a4e136ceac101776bb7cccdc973f9281a5db"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/fh_part1_lw4-BFxUKgky.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/fh_part1_lw4-BFxUKgky.webp",
+    "sha256": "9266b130ad05f6828d944542bb2c85889a52e1baa40f6afed31b1ffc01b73614"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/fh_part8_yun02-BQu_L6bM.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/fh_part8_yun02-BQu_L6bM.webp",
+    "sha256": "ca1f898e07b074666d0efd3366a13641abdbab5d69387fb930c3b6347ca3f27a"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/act2-corridor/curtain-left.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/act2-corridor/curtain-left.webp",
+    "sha256": "023df237aeaf1d07cb95ee4a940724b65195d2ec7a7d211595abd60db315b452"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/act2-corridor/curtain-right.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/act2-corridor/curtain-right.webp",
+    "sha256": "412b254c9d7b3b8444806a2bd0b753edadfdf53264c0218031cc59be05bbb0d9"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/act2-corridor/offerings.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/act2-corridor/offerings.webp",
+    "sha256": "6a85ccfd2496b0af0a66c8afb7a353fed1f344a053b586612047aaee8a771e89"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/audio/silk-loop.m4a",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/audio/silk-loop.m4a",
+    "sha256": "87bea976d70cceeb8029d7540521ef8f2d855e44affc621a6286530be3d902ec"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/backgrounds/encounter-lakeshore.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/backgrounds/encounter-lakeshore.webp",
+    "sha256": "c15870ba2599193ec6612d5489024b1e41a2956ed07e1848b0ce85ccacb20ed4"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/backgrounds/gate.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/backgrounds/gate.webp",
+    "sha256": "57b9b68a961b0ed59ba5a9adad6f1a9839b82067b0a2ad40f7f9010eb2a85518"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/backgrounds/heaven.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/backgrounds/heaven.webp",
+    "sha256": "db550bf2e398871ca6c66cebc09c13a5c95664fc30853fee8f9174de19aa56ea"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/backgrounds/human.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/backgrounds/human.webp",
+    "sha256": "913250ea1fa72a72db740bead354844810f2afda09a76e5babb1c0be5436c576"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/backgrounds/intro.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/backgrounds/intro.webp",
+    "sha256": "d259da43123fe3c36b6c182ebeba341257558c5f6ebf34f166d46fda740286b8"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/backgrounds/paper-texture-cropped.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/backgrounds/paper-texture-cropped.webp",
+    "sha256": "dfb1813f6938090651e4e85654e46d3cbb1b739aa8928dae4417f63ae18e2123"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/backgrounds/underworld.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/backgrounds/underworld.webp",
+    "sha256": "9fc052eb2e73312ad8e88daeea19fb0c9633e5de8ec46b28a238bdd3a45b7c1d"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/encounter/envoys.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/encounter/envoys.webp",
+    "sha256": "9345ac5f7deddd2e05fc60d5236560f03d4940d1258fbed0b08f56bf330c71d0"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/encounter/xinzhui-maids.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/encounter/xinzhui-maids.webp",
+    "sha256": "16205c37cc3f1f2f100340fba74c811b52b90d927e26fbf8c0a4ec06d1d54af9"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/fullframe/crop-encounter.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/fullframe/crop-encounter.webp",
+    "sha256": "1bbcef9cf601d11ccc23ca2b47b757fbe2eb2b62d70f88e760735dd82e4112c7"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/fullframe/crop-gate.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/fullframe/crop-gate.webp",
+    "sha256": "4337f3b614f5354b7a02e87af5ae55d392af8166742cdee2a96757d7d2b9ee52"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/fullframe/crop-heaven.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/fullframe/crop-heaven.webp",
+    "sha256": "767d796c3e59f5f21b6d984fcf958b4f13be5a706cc9e7383faf976e8bbee1de"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/fullframe/crop-human.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/fullframe/crop-human.webp",
+    "sha256": "81897a20a9e4873617f61f03ac059e48da2684f74c3f157dd0d1c14e3e921918"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/fullframe/crop-underworld.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/fullframe/crop-underworld.webp",
+    "sha256": "cd8a47a891f07980dfbc3982bdb58d6cd9005b0989c327e1bad640ad6b3cd61e"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/fullframe/puzzle-encounter.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/fullframe/puzzle-encounter.webp",
+    "sha256": "fef03177ad1a1bd0125ae4536312f050a02633e7a89f2855d2c0e3300202157e"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/fullframe/puzzle-gate.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/fullframe/puzzle-gate.webp",
+    "sha256": "227461b6ee0f438826ccbea412f58440f2ce08cf6e46108ec3b536a58b860a47"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/fullframe/puzzle-heaven.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/fullframe/puzzle-heaven.webp",
+    "sha256": "356319e00e8451978c6fb048d58674fa68171c17745b2c2c4fa56c0659cb17bf"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/fullframe/puzzle-human.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/fullframe/puzzle-human.webp",
+    "sha256": "f3ddd5fe63ad1067fe8d223f1d356c216b84fc7e9cda52020306e5e1dd1c84f9"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/fullframe/puzzle-underworld.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/fullframe/puzzle-underworld.webp",
+    "sha256": "b98a6ee6d5bac8d6ff854aa7ef00885f2226d13abf01a780f11a56dc48c23fa5"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/fullframe/silk-linework.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/fullframe/silk-linework.webp",
+    "sha256": "90e47216f3599da18559c5ea076aa361dba89a10642fcd7b0b84218837fbcd59"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/fullframe/silk-map.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/fullframe/silk-map.webp",
+    "sha256": "6e002aaf1fd7927118f38eae838cd7ac14eb8f476f9a9eacf784fba4636e795f"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/mobile/bird.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/mobile/bird.webp",
+    "sha256": "73748fcdf709d477f7f03dd061785e22ac1f5a71ad1c77aae4e83eff164f1a0b"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/mobile/cloud-back.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/mobile/cloud-back.webp",
+    "sha256": "f4b4ff2996d43cb0eadde169642d2b510821407c5d9b66f81147f8be423d3957"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/mobile/earth.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/mobile/earth.webp",
+    "sha256": "28dc92129c776aca5d928a13b79cfc9df08ed4c4f3d8c8a199f1542f2737852d"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/mobile/fh_part8_yun01-D78p76SP.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/mobile/fh_part8_yun01-D78p76SP.webp",
+    "sha256": "a6f4d3543a9843891c04a7186ead772cb6fc5ad0e426dc1726edb64e23d9e3a4"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/mobile/gate-left.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/mobile/gate-left.webp",
+    "sha256": "ac4472801d60d0d6f50326492dff41d89dba61f48235c6e99351b780ca6681f2"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/mobile/gate-right.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/mobile/gate-right.webp",
+    "sha256": "d3ecef6cf480696b816048519c3b0d50e259f1e8bccd9b8f8f4594186d7e72ef"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/mobile/giant.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/mobile/giant.webp",
+    "sha256": "7801d14993f3011377af8774bf4224edf42116195fc8baa25904ae4f9ef6cdf3"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/mobile/rider-left.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/mobile/rider-left.webp",
+    "sha256": "8df12260e77b7b166398e53453f396c599a45562cacb5cc6aa1583c494b8300a"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/mobile/rider-right.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/mobile/rider-right.webp",
+    "sha256": "edbaa6e7ba71d3875d2109e92af944e8ddfebabaeac3e6491b44f577b408a682"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/mobile/shore.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/mobile/shore.webp",
+    "sha256": "b9a960eaa47df35bf7c78ec40cbe8df76bc66de43383a57986b2003d793de1d2"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/painting/banquet.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/painting/banquet.webp",
+    "sha256": "0ec0e87bec799713cb3964a56ce47592cc7b732cb6a73dd8e2815d357af550e6"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/painting/beasts.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/painting/beasts.webp",
+    "sha256": "0f29fea2e3f42d36872abdd79b2aec3f628b482bbbc002d2c9b5bdf26b0a2245"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/painting/bird.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/painting/bird.webp",
+    "sha256": "3958d68a17e252360d9e9ccd1cfa994ad914a07ddc8cce0174e80bd8bd9a8dd7"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/painting/canopy.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/painting/canopy.webp",
+    "sha256": "4d5a71b71efbdf4ef3b292f9d7693dc251131360d5eb8dab1567879abbcdc4ef"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/painting/deity.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/painting/deity.webp",
+    "sha256": "87130f6ee6dade8eb149a2e434e744f344ed8937c7fa12566312548db1be727e"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/painting/dragons.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/painting/dragons.webp",
+    "sha256": "11897d63a81314821ba853cca4a996ea0ba0c852bcb70724172f9d024177bb60"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/painting/earth.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/painting/earth.webp",
+    "sha256": "8240f7282212a5b6195d973ba12f9878711d32b0841faf3ee2a55cda706c0df8"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/painting/fish.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/painting/fish.webp",
+    "sha256": "8819bb27bfe222af4755f17c37565963f14cc2096fb66a37de2ced6fe1360af8"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/painting/gate-left.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/painting/gate-left.webp",
+    "sha256": "dd80be366e0ae8467cfe4059ce36245f0551aa09872818e82ed3f75429fdcad1"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/painting/gate-right.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/painting/gate-right.webp",
+    "sha256": "c87ea23eae75056baf2309598e547c339b3d6f6566bd20e7ac258a3e019c92f2"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/painting/giant.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/painting/giant.webp",
+    "sha256": "d8502571dd4128d8f93cc8e14465a758d4ebccaa15b1783a749a9fe4a992b0a9"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/painting/moon.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/painting/moon.webp",
+    "sha256": "64f8df7b05d35cd62e7fa6b208849040b70839815ffb89d3933b9827fd9d83b5"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/painting/rider-left.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/painting/rider-left.webp",
+    "sha256": "d2467184144a7eee1e31b47161f7a41444cda700ee5dc80998c6f14e407a1f19"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/painting/rider-right.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/painting/rider-right.webp",
+    "sha256": "a75f15360123a8c54febb2f1cd08cbc146575b41c5a2211ef3e3af92f1b6632d"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/painting/roof.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/painting/roof.webp",
+    "sha256": "80a7a76ca14e5eac8332abcefd0d971cfa4f4517546a808558aacee188e42a58"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/painting/sun.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/painting/sun.webp",
+    "sha256": "aea68bfd575c9ecf7f5995de8794e5d3e299e222a973a78d13ae1b60b60d70ac"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/painting/underworld.webp",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/painting/underworld.webp",
+    "sha256": "b9b0f5c7e002bf4e80131d7db5b068ab484517a6f0de09da8d354d17a1c183e2"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/assets/wheel/cloud-rim.svg",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/assets/wheel/cloud-rim.svg",
+    "sha256": "5482dae206dc6848e4fc0384eedd2741432612cc7c02ad3d2b82ef7b6d97e4cf"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/css/decode-gallery.css",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/css/decode-gallery.css",
+    "sha256": "9a14836fd5852bc6f0cef853aa544f2ed630a1244c8b390f78d8054529e5d33e"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/css/decode-scenery.css",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/css/decode-scenery.css",
+    "sha256": "471d122f5d7f9ead98cecc7b5cf24e5161288a8cc07d1fe38b8fb39560629300"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/css/decode.css",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/css/decode.css",
+    "sha256": "472ec03af3a7a71863f21362520ae44b0366ff396984e45e2d2e02424d5e4ab8"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/css/exhibition-polish.css",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/css/exhibition-polish.css",
+    "sha256": "33e6637e20665a9e57bcdff7a2febb99c4919445171ef3cde0e5fa69741e19cd"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/css/focus-intro.css",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/css/focus-intro.css",
+    "sha256": "06379f5914629ce51c63f8a3ea473a88c4f2a021e526485e2464a462669ee8cf"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/css/home.css",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/css/home.css",
+    "sha256": "dc29e221bc8c89106ad020cf40c11bba0b5160ee3690c8746ddb693d6ea5c5d3"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/css/ink-navigation.css",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/css/ink-navigation.css",
+    "sha256": "9ecb7b86e5f70d5fef793485ca38bf826c025ef29aab47c76a10a711f2a5eab9"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/css/journey.css",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/css/journey.css",
+    "sha256": "53adcac4410e3ba21776439c1598b9d7942d807ca6ebcaed01399ab6c8260fbc"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/css/motion-polish.css",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/css/motion-polish.css",
+    "sha256": "5b3caf51e703113b59ceea5f2b798bb99f14806de9226e361cffe83f61e6bb24"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/css/paper-surface.css",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/css/paper-surface.css",
+    "sha256": "0841543401855cc4ee25771cfd3592c4e9d79cca4ecbd07604308a4a46c77c62"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/css/prologue-light.css",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/css/prologue-light.css",
+    "sha256": "237f490ccb7372d95bfa1dbfc8ad9c6509af1f80a4987f028b7a8b7a77cefaf0"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/css/realm-coda.css",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/css/realm-coda.css",
+    "sha256": "71b30e36e0ef00aa9aacba0acdbba31f8069fe72818ba879d84b7110f48da41a"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/css/realm-depth.css",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/css/realm-depth.css",
+    "sha256": "c9817da5cceb7bc6ba2775ad1a95dcc6e6e875c5d951987d188bdf28ffab7db0"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/css/realm-exploration.css",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/css/realm-exploration.css",
+    "sha256": "2a6d66ee29c4ddb81288de181a48e57406b51a4a2fd54a018ef4af1feeacd80e"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/css/realm-ink-entry.css",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/css/realm-ink-entry.css",
+    "sha256": "092e42b824c2ace134fa865fed26ca31f823fc0c8e9332bc9c21e3bf2fe02557"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/css/realm-inspection.css",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/css/realm-inspection.css",
+    "sha256": "c0894f28e8d82f7fcd52b14c5fa39ca5a1bf783c029f4ec7949011136c0c6d61"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/css/realm-repair.css",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/css/realm-repair.css",
+    "sha256": "14601d44c1d5631dcf4a690f47afb11e78ce7d5897bc58d640789c8100d611be"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/css/silk-puzzle.css",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/css/silk-puzzle.css",
+    "sha256": "8a4a3e5a162559abe5bda76ad05db4a342cbee4bb5a3ab0502e2b3b761954567"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/css/silk-reveal.css",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/css/silk-reveal.css",
+    "sha256": "b6f8d541624d73896ed84df36a24c0e57890b19be0ac0114e2b14b13796e72d8"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/css/soundscape.css",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/css/soundscape.css",
+    "sha256": "da0d0e6fb3b8b4d1a031e8c57b5d0788e42dbf4323156daeb02f9e343bef0e24"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/css/standalone.css",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/css/standalone.css",
+    "sha256": "cca720eac8e9495ac0b8d2c30956ca1ff3fdc89aa169827d28c6a31235eaaa32"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/css/story.css",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/css/story.css",
+    "sha256": "6352399fa667ca6d010e13b64f5fc068cb74d64227dce23bb9ebe896a36aae89"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/css/three-realms.css",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/css/three-realms.css",
+    "sha256": "23c0371580e386042995b72ad8f828a437e40cb424f721da4ae2fbc64f811c5e"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/css/wheel.css",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/css/wheel.css",
+    "sha256": "bc135d9d5a064d916d876fe5d6bc5358775f7e4017759e4da50e6f51b8f2b1a8"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/fonts/painting-subset.woff2",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/fonts/painting-subset.woff2",
+    "sha256": "50e53d5826fdaf0b1e64e7b7d84cbfe36d9fb158efbfd385fc9d1a5c24a9dd59"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/html/decode/giant-hands.html",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/html/decode/giant-hands.html",
+    "sha256": "d9d44c57b54d76ad95a0bdcca66c37b45ffde3268c4c4c5d7dbbc8e90da5d966"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/html/decode/identify-xinzhui.html",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/html/decode/identify-xinzhui.html",
+    "sha256": "d1085237694d1c97d9fd78027e91d30d3bc254ac85727d905d9f86c070fbf980"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/html/decode/sun-bird.html",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/html/decode/sun-bird.html",
+    "sha256": "a6901d0bf7113194e1e04e59cfc7e4d1d123b5c6ac413d656ea0cb75033071b0"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/html/decode/twin-gates.html",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/html/decode/twin-gates.html",
+    "sha256": "f524b1d6b3112cfc107f8eccba24708eb2df7de9737c6e43d1c5982dd730157c"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/html/decode/vessels.html",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/html/decode/vessels.html",
+    "sha256": "211ae513d0b1ef17bd95f07f500bca4016b21201ce1ae256912f7de6dfbbaaaf"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/html/realms/encounter.html",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/html/realms/encounter.html",
+    "sha256": "d84666611d8625136e5824ff5e19e206930a417f00f51a7e768b348bb3acd39e"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/html/realms/gate.html",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/html/realms/gate.html",
+    "sha256": "4aa7992bae39cfb2156bef8868dcf9b3413b39a919866a28d5ba7a02a07a672a"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/html/realms/heaven.html",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/html/realms/heaven.html",
+    "sha256": "00929e9381f978e6e0b1f65bdca2e50e8387cdb1ee31223505663b98fd529eed"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/html/realms/human.html",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/html/realms/human.html",
+    "sha256": "360d71b20aedd7b0adf96861ebd455adaf0f535d12cb7f5a4b76c7775b93b696"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成/一帛入梦/html/realms/underworld.html",
+    "to": "backups/source-history/嵌套交付项目/一帛入梦/html/realms/underworld.html",
+    "sha256": "5700aeb7ab37ec315323146ab64ea288574b879e6db0c9d573cc342da7e1d0b5"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/._椹帇鍫嗙綉绔欐渶缁堢増",
+    "to": "backups/macos-metadata/__MACOSX/._椹帇鍫嗙綉绔欐渶缁堢増",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/._.DS_Store",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/._.DS_Store",
+    "sha256": "2f380f4a3d05a8d90c2106f50da75064e9ce57a598599dc5404f8f69a0223aa9"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/._assets",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/._assets",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/._css",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/._css",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/._fonts",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/._fonts",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/._html",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/._html",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/._index.html",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/._index.html",
+    "sha256": "1b95f89872a174f2bb0da778a0a739060eb3943b930c0c8f14a3d9cd378ec823"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._.DS_Store",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._.DS_Store",
+    "sha256": "2f380f4a3d05a8d90c2106f50da75064e9ce57a598599dc5404f8f69a0223aa9"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._act2-corridor",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._act2-corridor",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._audio",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._audio",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._backgrounds",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._backgrounds",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._encounter",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._encounter",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._fh_part1_bg-Db812tz1.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._fh_part1_bg-Db812tz1.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._fh_part1_bg1-DZKVHInC.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._fh_part1_bg1-DZKVHInC.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._fh_part1_lw3-BDqJUJ3Z.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._fh_part1_lw3-BDqJUJ3Z.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._fh_part1_lw4-BFxUKgky.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._fh_part1_lw4-BFxUKgky.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._fh_part8_yun01-D78p76SP.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._fh_part8_yun01-D78p76SP.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._fh_part8_yun02-BQu_L6bM.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._fh_part8_yun02-BQu_L6bM.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._fullframe",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._fullframe",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._mobile",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._mobile",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._painting",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._painting",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._wheel",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._wheel",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/act2-corridor/._curtain-left.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/act2-corridor/._curtain-left.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/act2-corridor/._curtain-right.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/act2-corridor/._curtain-right.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/act2-corridor/._offerings.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/act2-corridor/._offerings.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/audio/._silk-loop.m4a",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/audio/._silk-loop.m4a",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/backgrounds/._encounter-lakeshore.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/backgrounds/._encounter-lakeshore.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/backgrounds/._gate.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/backgrounds/._gate.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/backgrounds/._heaven.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/backgrounds/._heaven.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/backgrounds/._human.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/backgrounds/._human.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/backgrounds/._intro.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/backgrounds/._intro.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/backgrounds/._paper-texture-cropped.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/backgrounds/._paper-texture-cropped.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/backgrounds/._underworld.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/backgrounds/._underworld.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/encounter/._envoys.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/encounter/._envoys.webp",
+    "sha256": "0e15892e052bb0935d74510110d5a24a50ef09b98c3a7171331843e89d03b728"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/encounter/._xinzhui-maids.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/encounter/._xinzhui-maids.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/._crop-encounter.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/._crop-encounter.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/._crop-gate.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/._crop-gate.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/._crop-heaven.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/._crop-heaven.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/._crop-human.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/._crop-human.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/._crop-underworld.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/._crop-underworld.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/._puzzle-encounter.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/._puzzle-encounter.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/._puzzle-gate.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/._puzzle-gate.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/._puzzle-heaven.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/._puzzle-heaven.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/._puzzle-human.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/._puzzle-human.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/._puzzle-underworld.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/._puzzle-underworld.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/._silk-linework.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/._silk-linework.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/._silk-map.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/._silk-map.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/._bird.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/._bird.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/._cloud-back.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/._cloud-back.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/._earth.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/._earth.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/._gate-left.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/._gate-left.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/._gate-right.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/._gate-right.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/._giant.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/._giant.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/._rider-left.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/._rider-left.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/._rider-right.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/._rider-right.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/._shore.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/._shore.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._banquet.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._banquet.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._beasts.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._beasts.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._bird.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._bird.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._canopy.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._canopy.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._deity.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._deity.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._dragons.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._dragons.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._earth.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._earth.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._fish.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._fish.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._gate-left.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._gate-left.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._gate-right.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._gate-right.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._giant.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._giant.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._moon.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._moon.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._rider-left.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._rider-left.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._rider-right.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._rider-right.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._roof.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._roof.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._sun.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._sun.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._underworld.webp",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._underworld.webp",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/wheel/._cloud-rim.svg",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/wheel/._cloud-rim.svg",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._decode-scenery.css",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._decode-scenery.css",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._decode.css",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._decode.css",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._focus-intro.css",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._focus-intro.css",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._home.css",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._home.css",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._ink-navigation.css",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._ink-navigation.css",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._journey.css",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._journey.css",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._motion-polish.css",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._motion-polish.css",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._paper-surface.css",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._paper-surface.css",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._prologue-light.css",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._prologue-light.css",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._realm-coda.css",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._realm-coda.css",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._realm-depth.css",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._realm-depth.css",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._realm-exploration.css",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._realm-exploration.css",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._realm-ink-entry.css",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._realm-ink-entry.css",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._realm-inspection.css",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._realm-inspection.css",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._realm-repair.css",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._realm-repair.css",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._silk-puzzle.css",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._silk-puzzle.css",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._silk-reveal.css",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._silk-reveal.css",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._soundscape.css",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._soundscape.css",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._standalone.css",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._standalone.css",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._story.css",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._story.css",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._wheel.css",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._wheel.css",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/fonts/._painting-subset.woff2",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/fonts/._painting-subset.woff2",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/html/._decode",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/html/._decode",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/html/._realms",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/html/._realms",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/html/decode/._giant-hands.html",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/html/decode/._giant-hands.html",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/html/decode/._identify-xinzhui.html",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/html/decode/._identify-xinzhui.html",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/html/decode/._sun-bird.html",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/html/decode/._sun-bird.html",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/html/decode/._twin-gates.html",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/html/decode/._twin-gates.html",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/html/decode/._vessels.html",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/html/decode/._vessels.html",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/html/realms/._encounter.html",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/html/realms/._encounter.html",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/html/realms/._gate.html",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/html/realms/._gate.html",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/html/realms/._heaven.html",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/html/realms/._heaven.html",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/html/realms/._human.html",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/html/realms/._human.html",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/html/realms/._underworld.html",
+    "to": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/html/realms/._underworld.html",
+    "sha256": "7040a85b8207c9383b2725a3cc6c16af6a2fb6254e48fc537696c25a12764a2e"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/关键帧/ref-24.webp",
+    "to": "reference/screenshots/旧版视频关键帧/ref-24.webp",
+    "sha256": "add80d137cd5eb00f2f9802d4f07ca38a2505c4c12919e018935f2dbb24aa8e8"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/关键帧/ref-27.webp",
+    "to": "reference/screenshots/旧版视频关键帧/ref-27.webp",
+    "sha256": "871ce624321742a7d610faaaca6bb777abf43b82df2958f1a1d729321b0e642f"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/关键帧/ref-33.5.webp",
+    "to": "reference/screenshots/旧版视频关键帧/ref-33.5.webp",
+    "sha256": "69f11015631be9bb1eb31d63aa16a68f146ac569ba8af414ca9c6f5bc38c2bb7"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/关键帧/ref-35.webp",
+    "to": "reference/screenshots/旧版视频关键帧/ref-35.webp",
+    "sha256": "f5fccdf411b502a65b35f6227ac0ee3b5041ef32ba10eaf8bd48963e60a22cd3"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/关键帧/video1-00.webp",
+    "to": "reference/screenshots/旧版视频关键帧/video1-00.webp",
+    "sha256": "d98bc57de221db1d200bad86773db08e11e34f84dbbf419eea56b93ce67caa08"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/关键帧/video1-01.webp",
+    "to": "reference/screenshots/旧版视频关键帧/video1-01.webp",
+    "sha256": "ad04efec4b8294d86aeea7f29b263a924f8eb71edd0f3ee7129d1d1d6dc13fa0"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/关键帧/video1-02.webp",
+    "to": "reference/screenshots/旧版视频关键帧/video1-02.webp",
+    "sha256": "344c9b024d7456e5b9b9d64af0cdd6e6571c9d556057aa00ceb608425d4110d7"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/关键帧/video1-03.webp",
+    "to": "reference/screenshots/旧版视频关键帧/video1-03.webp",
+    "sha256": "37d2f8073de61520960ffcf481d64c533184425a9985d188c7f3a71f515c8f27"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/关键帧/video1-04.webp",
+    "to": "reference/screenshots/旧版视频关键帧/video1-04.webp",
+    "sha256": "bd67b46526bcc34410d3a97bdac93fe19c4e89185a111b698649bc2b68105377"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/关键帧/video1-05.webp",
+    "to": "reference/screenshots/旧版视频关键帧/video1-05.webp",
+    "sha256": "b774c6ce00fe398f0e2b41e7c76205cbfaa3c3adc1daf0ed252204e8deb322b3"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/关键帧/video1-06.webp",
+    "to": "reference/screenshots/旧版视频关键帧/video1-06.webp",
+    "sha256": "f23e096aded6d833511ca8d14ea7e8c5391fd8d6d0a688ee9a97aedf7b0a106b"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/关键帧/video1-07.webp",
+    "to": "reference/screenshots/旧版视频关键帧/video1-07.webp",
+    "sha256": "3c72ae90a503bc13ce4c5cea4fce645959982c08c251a2e0eb330eb12f01f7ad"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/关键帧/video1-08.webp",
+    "to": "reference/screenshots/旧版视频关键帧/video1-08.webp",
+    "sha256": "bb5c78c2383b252e66bb85d9f03d505e600cfb520476d24735220781080a874d"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/关键帧/video1-09.webp",
+    "to": "reference/screenshots/旧版视频关键帧/video1-09.webp",
+    "sha256": "0eb97f04fe1f63c712f9357d4587682c30bfc8b8e6e57c8345511639d6c3c0b7"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/关键帧/video1-10.webp",
+    "to": "reference/screenshots/旧版视频关键帧/video1-10.webp",
+    "sha256": "9e9aaa59dced863c6a0c9cc3540337b5e758d5cac5e9a40af8e75c6634f9157f"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/关键帧/video1-11.webp",
+    "to": "reference/screenshots/旧版视频关键帧/video1-11.webp",
+    "sha256": "4bdc89817b28cecba24464b2f4e8f54d2d0ccc07628dafbc0e4c24cf7cd2ea27"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/关键帧/video1-12.webp",
+    "to": "reference/screenshots/旧版视频关键帧/video1-12.webp",
+    "sha256": "1a627663ec4060f1f633f8bc353cf43220465e393443eb1629d93e410f173bb3"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/关键帧/video1-13.webp",
+    "to": "reference/screenshots/旧版视频关键帧/video1-13.webp",
+    "sha256": "e9a625354566bdcd8979731d0cf86c2d069c0a0c79d19f569935c25b6661c7c5"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/关键帧/video1-14.webp",
+    "to": "reference/screenshots/旧版视频关键帧/video1-14.webp",
+    "sha256": "e9db2847aaefc7209babddd89416bdcfa0b4435cb65159380d6f7cab18b7d2d3"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/关键帧/video1-15.webp",
+    "to": "reference/screenshots/旧版视频关键帧/video1-15.webp",
+    "sha256": "6fb30faa5d3cd1fb4a8a2e1a2a45665d6defef0c36d2a86927ddd9b6ed5b374e"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/关键帧/video1-16.webp",
+    "to": "reference/screenshots/旧版视频关键帧/video1-16.webp",
+    "sha256": "6e50e941f8e9e734db99a6ff1fb5789e8d596f363f8d46d09e9417e4622a0025"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/关键帧/video1-17.webp",
+    "to": "reference/screenshots/旧版视频关键帧/video1-17.webp",
+    "sha256": "f72d16fb46d67e0257274427ad1b3cb89fe40c496edc4a3d60704df4ab974372"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/关键帧/video1-18.webp",
+    "to": "reference/screenshots/旧版视频关键帧/video1-18.webp",
+    "sha256": "520dacc1770d2c579024c8748a17d69243a08730ec8052ead247d96a1ee5a88e"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/关键帧/video1-19.webp",
+    "to": "reference/screenshots/旧版视频关键帧/video1-19.webp",
+    "sha256": "2c822cf26707a4aea952e05a2077a87a1a7fa76bec6e6cad7b02fe474101ffe0"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/关键帧/video1-contact.webp",
+    "to": "reference/screenshots/旧版视频关键帧/video1-contact.webp",
+    "sha256": "e6a7b0d3bd12d332b1902e9fda184eb6269d2eed6b175911def8e9726a2e314e"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/关键帧/video2-00.webp",
+    "to": "reference/screenshots/旧版视频关键帧/video2-00.webp",
+    "sha256": "3492847b363d61d0d81e7f73bf81567fe6c05b939d93f1cde856b9396105816b"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/关键帧/video2-01.webp",
+    "to": "reference/screenshots/旧版视频关键帧/video2-01.webp",
+    "sha256": "0fe1658d56f2ae9e58717d8bbded0ac356d262d1ddd84cf30cdd47f47aa454fb"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/关键帧/video2-02.webp",
+    "to": "reference/screenshots/旧版视频关键帧/video2-02.webp",
+    "sha256": "1099255021cd2c773ddef48b4c8cd52819fdb821dcde516bf23600d6607462c0"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/关键帧/video2-03.webp",
+    "to": "reference/screenshots/旧版视频关键帧/video2-03.webp",
+    "sha256": "1099255021cd2c773ddef48b4c8cd52819fdb821dcde516bf23600d6607462c0"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/关键帧/video2-04.webp",
+    "to": "reference/screenshots/旧版视频关键帧/video2-04.webp",
+    "sha256": "99d829aa360ce76c75a02230cea71ac0a5afd0ea58ce331349fe149fb9969185"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/关键帧/video2-05.webp",
+    "to": "reference/screenshots/旧版视频关键帧/video2-05.webp",
+    "sha256": "7ed0077b1c1c5118341e369cde8a99a52975c7cff32b034aa066552eaacbe867"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/关键帧/video2-06.webp",
+    "to": "reference/screenshots/旧版视频关键帧/video2-06.webp",
+    "sha256": "9f5254f2ab6dbd2bbf344ffa700a6c8dc85d3b67f2d4719db45c6601785092c3"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/关键帧/video2-07.webp",
+    "to": "reference/screenshots/旧版视频关键帧/video2-07.webp",
+    "sha256": "6082a0f73615045c87a41ec201818bf5eba5278a831b9feebd1be48874cba73b"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/关键帧/video2-08.webp",
+    "to": "reference/screenshots/旧版视频关键帧/video2-08.webp",
+    "sha256": "4e1ac1dea869456aaf4ba4527796c176a96fa6f7cc37fc3e17ecd16237f0ee58"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/关键帧/video2-09.webp",
+    "to": "reference/screenshots/旧版视频关键帧/video2-09.webp",
+    "sha256": "e50d747ceab449d32a79b19cad10f6f29d715fca78c83943af6899ded8c260db"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/关键帧/video2-10.webp",
+    "to": "reference/screenshots/旧版视频关键帧/video2-10.webp",
+    "sha256": "de7a401bc2d69f2ed5c2e49876a6bc51c676dc99d836fed89b884d4a07940ae2"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/关键帧/video2-11.webp",
+    "to": "reference/screenshots/旧版视频关键帧/video2-11.webp",
+    "sha256": "b1b13a85707df51e8e9e6198f3d0dcfb975b744a0a4a0f6832c8d799179ad3c0"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/关键帧/video2-12.webp",
+    "to": "reference/screenshots/旧版视频关键帧/video2-12.webp",
+    "sha256": "880d69631ca0774a96bb654df78394158f96d99cf839f1729f15da24dd4dd66c"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/关键帧/video2-13.webp",
+    "to": "reference/screenshots/旧版视频关键帧/video2-13.webp",
+    "sha256": "a0b46ed5f76bc24ece51ba0c118e4a2fe4f990cb101eb5b3bcc44ebfa8c624de"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/关键帧/video2-14.webp",
+    "to": "reference/screenshots/旧版视频关键帧/video2-14.webp",
+    "sha256": "6620697d295e4b8e85e8f451bb13ca5851bd0e6bd3a432770f9b5d4e367f03ce"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/关键帧/video2-15.webp",
+    "to": "reference/screenshots/旧版视频关键帧/video2-15.webp",
+    "sha256": "8fe78dd12d1ea50ed8dde96518eba1f2b802cfc017749dd0f42d7e9758b2ce14"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/关键帧/video2-16.webp",
+    "to": "reference/screenshots/旧版视频关键帧/video2-16.webp",
+    "sha256": "d3565a4d36e2a78fb853ebbf7b50fd87452406c883b670da05e6712f863f1643"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/关键帧/video2-17.webp",
+    "to": "reference/screenshots/旧版视频关键帧/video2-17.webp",
+    "sha256": "4ac77b6397c55a34ac99c3565f23f61f51e6e2b09509a69f5b316ece658a5677"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/关键帧/video2-18.webp",
+    "to": "reference/screenshots/旧版视频关键帧/video2-18.webp",
+    "sha256": "42d905f52ed1fc75f005aa7ef955f6abf93a35fffd9769d3c5349fe9deaa4904"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/关键帧/video2-19.webp",
+    "to": "reference/screenshots/旧版视频关键帧/video2-19.webp",
+    "sha256": "69ac475ced067cfb50e15ba3777fdb9d7f367938e553de68c27ecada7c27f341"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/关键帧/video2-contact.webp",
+    "to": "reference/screenshots/旧版视频关键帧/video2-contact.webp",
+    "sha256": "541526e4e045be16ef150ed9ffcd8a8a1ea44aa6eb25f06a38d33f9387319910"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/素材预览.webp",
+    "to": "docs/交付检查/素材预览.webp",
+    "sha256": "e62a7e3d4ba31334853f4ffe421f27e83dbae912c271eff833753cfb92315304"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/文件变更清单.json",
+    "to": "docs/交付检查/文件变更清单.json",
+    "sha256": "c352f54e96223904f55f47cb1ad5337c35dd0df4f13e36bb169dc8268f70806a"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/browser_check.py",
+    "to": "docs/交付检查/browser_check.py",
+    "sha256": "96bb090403653afc0830b608c0de25bfc79f1ce39ddff3a29bcd831197ec4be1"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/browser-results.json",
+    "to": "docs/交付检查/browser-results.json",
+    "sha256": "12d3b52a8d11c6d4cf540bfb80e9df302ac9f2b62eeb473b0f7b39b322bf071f"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/check_preservation.py",
+    "to": "docs/交付检查/check_preservation.py",
+    "sha256": "1efcb8f192e249ec48c8c273ad099071e8053485172b9a55dfc1d7f1e10607a4"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/check_static.py",
+    "to": "docs/交付检查/check_static.py",
+    "sha256": "2f8840f4da90dadc34aee236b101a69a3a4e9d6117d95c71857e650c72b0e294"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/debug_wheel.py",
+    "to": "docs/交付检查/debug_wheel.py",
+    "sha256": "7b015ea3f9623beffca2eea2478a3882377310db1e386ea0a4135667302c8676"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/extract_frames.py",
+    "to": "docs/交付检查/extract_frames.py",
+    "sha256": "b22ed1d275adaa55af017c1eac1bd06ffd0869494eb14aa1f593712dd9849027"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/final_layout_check.py",
+    "to": "docs/交付检查/final_layout_check.py",
+    "sha256": "6b2455ec04e15da7931faf15ab80bfa38865b56212b7b89534fc9ef42a286b60"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/final-layout-results.json",
+    "to": "docs/交付检查/final-layout-results.json",
+    "sha256": "0d556098d3b2e24aab418dfa08b7aa3456d22c2f736a50a004552be74f69b910"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/finalize_evidence.py",
+    "to": "docs/交付检查/finalize_evidence.py",
+    "sha256": "1b6f7c3e1387b9c874b7a49cc61c98d0098145b19bfaf99a3733da8a0d4f6286"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/inspect_assets.py",
+    "to": "docs/交付检查/inspect_assets.py",
+    "sha256": "a91d35ec119f0763e9c8ea6f0f5d487412c80c112bd8f5f0cdc0caf412572054"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/interaction_check.py",
+    "to": "docs/交付检查/interaction_check.py",
+    "sha256": "56fc24fb6a195c52113cbdffde8c3abd97ad935e1fea4e506bdc3e34302cc942"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/interaction-results.json",
+    "to": "docs/交付检查/interaction-results.json",
+    "sha256": "e2c24dee6f69f1924376af24064ebef449d1cb2a09db5c90c1de09b98b8458ba"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/package_delivery.py",
+    "to": "docs/交付检查/package_delivery.py",
+    "sha256": "e595228760fb2983d2c894297fc038acb212936626f6816a1cd9830fc2c2bdf0"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/polish.py",
+    "to": "docs/交付检查/polish.py",
+    "sha256": "481833c6c07b99d53c4496b25b5acba78e621ae2beefac8c7056f3fbe2fb4b75"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/preservation-results.json",
+    "to": "docs/交付检查/preservation-results.json",
+    "sha256": "77bf4e76ae347b3af6cdaa3d390830c2dba698a0c230dda75cc894800c50b43e"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/progress_check.py",
+    "to": "docs/交付检查/progress_check.py",
+    "sha256": "1d62b9f81b49369c411b9b2d2f0d37e918b75ec03bb641f2bedee5a7d9c8f65e"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/progress-results.json",
+    "to": "docs/交付检查/progress-results.json",
+    "sha256": "b35b9197c128e4386c731e6652621434c38c5010f77da136f8ab68d6640719ef"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/puzzle_recheck.py",
+    "to": "docs/交付检查/puzzle_recheck.py",
+    "sha256": "a9ed97abcbaa68b2d2e46100065f6a5611aff1340153e6533a52587c0de7a4ca"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/static-check.json",
+    "to": "docs/交付检查/static-check.json",
+    "sha256": "0bd151280fa4cec51eccbe7ca1e76b190949226ec1d16583042ecc42618dacfc"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/upgrade.py",
+    "to": "docs/交付检查/upgrade.py",
+    "sha256": "c1822aedd63e76ec9356dd711601d05cc7256bcb1d7ca2763b9d0fd59397dd65"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/1440-color-repair.webp",
+    "to": "docs/交付检查/截图/1440-color-repair.webp",
+    "sha256": "34ec5a487915241e038b85e8b121b0bd00f4ad2280ae87266d831d8b62ab392e"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/1440-decode-centered-final.webp",
+    "to": "docs/交付检查/截图/1440-decode-centered-final.webp",
+    "sha256": "aaa63aea254570686a14afb530b7e02f145073f0634c8edc5092cd90d6d3ddc2"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/1440-decode-final.webp",
+    "to": "docs/交付检查/截图/1440-decode-final.webp",
+    "sha256": "e003c569f292e0222a6d5565af07ef398b0fd3447f736af6a7f3ce2327df379f"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/1440-decode-last.webp",
+    "to": "docs/交付检查/截图/1440-decode-last.webp",
+    "sha256": "05fa238ab17d89c286e77de291a631f2e4a189286f4109a29a434dce55bcdfcf"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/1440-decode.webp",
+    "to": "docs/交付检查/截图/1440-decode.webp",
+    "sha256": "efb3469e1be9a5a5de3f7b95c86b7ceb9ae10e2c2734d7785f7078e69f486982"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/1440-home.webp",
+    "to": "docs/交付检查/截图/1440-home.webp",
+    "sha256": "b75b834dfaff523862947d1c61ac439d5e204dd3a44dea0c328a015dc4db1342"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/1440-repair-final.webp",
+    "to": "docs/交付检查/截图/1440-repair-final.webp",
+    "sha256": "0a3474580d66afc54be2d5c319fb39f6086e284040830ff8b6648136006a7221"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/1440-silk-puzzle.webp",
+    "to": "docs/交付检查/截图/1440-silk-puzzle.webp",
+    "sha256": "98bfa21c34013933754569416462342d9d9259281e6c9bd482c71c90e1f22d27"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/1440-sun-bird.webp",
+    "to": "docs/交付检查/截图/1440-sun-bird.webp",
+    "sha256": "eb8caf2feca7301597c4a068e82afbe4f14641f4c09e3908a266b8258ab3d556"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/1440-three-depth.webp",
+    "to": "docs/交付检查/截图/1440-three-depth.webp",
+    "sha256": "f00c9e150b41e168205e62a2ea95a1f0d3a8fd4b004462d3cb3443d75c520cae"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/1440-three-final.webp",
+    "to": "docs/交付检查/截图/1440-three-final.webp",
+    "sha256": "dc4cba1c57b46e86037b83829a24fa961a8f5ff108f6a108dde42c3a987e460c"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/1440-three-life.webp",
+    "to": "docs/交付检查/截图/1440-three-life.webp",
+    "sha256": "765aaff850b8109011ef501c028957d4add0a857137203ab43a6ce87d501434a"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/1440-three-sky.webp",
+    "to": "docs/交付检查/截图/1440-three-sky.webp",
+    "sha256": "1a233e5ae3f53f00ecbdf7897b4740140259f0ca3d8fe667656522157263f284"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/390-color-repair.webp",
+    "to": "docs/交付检查/截图/390-color-repair.webp",
+    "sha256": "060b85adeca7f9ad31c8d9f045bce68320566ab5693312470dbfc5f8318a7e6d"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/390-decode-centered-final.webp",
+    "to": "docs/交付检查/截图/390-decode-centered-final.webp",
+    "sha256": "2504adc03f3689fe2bc37d906aae62ced320a275bd07d56178306846caba436b"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/390-decode-final.webp",
+    "to": "docs/交付检查/截图/390-decode-final.webp",
+    "sha256": "9c6cdddfaa7cf3f3869734c7123e5bf4a9c9d69f7f6ca6dba05619c4d71f3481"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/390-decode-last.webp",
+    "to": "docs/交付检查/截图/390-decode-last.webp",
+    "sha256": "b541e5475202a94f4c452124e349620404ba61dfc35fbdc5fa031117092c2a82"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/390-decode.webp",
+    "to": "docs/交付检查/截图/390-decode.webp",
+    "sha256": "8d3b3a4547c8c0bbd2d67154b2ee73f5a9d1cf63d39556720875fa3a4950dbcc"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/390-encounter-completed.webp",
+    "to": "docs/交付检查/截图/390-encounter-completed.webp",
+    "sha256": "6eeb759f18beee8a816799f073c2d3b330c478cbdeb4473fcef78445c5dea4f6"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/390-gate-completed.webp",
+    "to": "docs/交付检查/截图/390-gate-completed.webp",
+    "sha256": "4c9b5161ba4eb1d399e212e9604e625845653a72b6a0665d9df58b55d376fd7d"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/390-heaven-completed.webp",
+    "to": "docs/交付检查/截图/390-heaven-completed.webp",
+    "sha256": "b495c73bb06b4425c4e0bc2bc731211e888c088b8346243d351042ca38df4bb0"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/390-home.webp",
+    "to": "docs/交付检查/截图/390-home.webp",
+    "sha256": "3648a93e488f780e4a35b0fedfaa5768358da409fc62de53a7547a4a2f704cba"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/390-human-completed.webp",
+    "to": "docs/交付检查/截图/390-human-completed.webp",
+    "sha256": "9bb02448ceae4304d7f3fac9f6ddf8bf3efe5f32995df64b2cf0a132c619abae"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/390-no-scroll-timeline.webp",
+    "to": "docs/交付检查/截图/390-no-scroll-timeline.webp",
+    "sha256": "ee410167e7d4d023bc172bd82d13fd58d80103e83266cd1e6a7290103eb10eda"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/390-puzzle-completed.webp",
+    "to": "docs/交付检查/截图/390-puzzle-completed.webp",
+    "sha256": "9fdfdd6184289d02f7823b5f9372fe09a017cfc68376c42d0f41fe38315ac378"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/390-reduced-motion.webp",
+    "to": "docs/交付检查/截图/390-reduced-motion.webp",
+    "sha256": "3c2bcb3fdc80224f1b776d6b33f3c385dc1e8022a784dde09a9b585d275de1d4"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/390-repair-final.webp",
+    "to": "docs/交付检查/截图/390-repair-final.webp",
+    "sha256": "645783b0a70d195119ac1d5e81b6101cf4316754e51eeec315f968db7a4dbce0"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/390-silk-puzzle.webp",
+    "to": "docs/交付检查/截图/390-silk-puzzle.webp",
+    "sha256": "e3eebc980371d08cdca0ac2c50387c7cdb5d539658bb2602b2ef98a556218986"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/390-sun-bird.webp",
+    "to": "docs/交付检查/截图/390-sun-bird.webp",
+    "sha256": "08ef90fa49d7e4cd8ce214bc71e6688adb71240480750f6063a10d6690162bda"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/390-three-depth.webp",
+    "to": "docs/交付检查/截图/390-three-depth.webp",
+    "sha256": "9577da1ffb8f2280832dd0ff2e0fe3994e0d6893e967ec99ec0a5e40ca94113d"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/390-three-final.webp",
+    "to": "docs/交付检查/截图/390-three-final.webp",
+    "sha256": "7490ef9d34f1aaa18bff89c0ea7c1ac72e23f3c5777616e7ee9061846777b0a9"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/390-three-life.webp",
+    "to": "docs/交付检查/截图/390-three-life.webp",
+    "sha256": "211cc38ab10db004ffba008ba33b9a1fe5bfae9cf1f94c592ead1b7088ad1a17"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/390-three-sky.webp",
+    "to": "docs/交付检查/截图/390-three-sky.webp",
+    "sha256": "b4c712495cf78129472bfc857d3abe7a5ce09b9edd12658e7c8590d0cea26421"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/390-underworld-completed.webp",
+    "to": "docs/交付检查/截图/390-underworld-completed.webp",
+    "sha256": "7444ddadd08729a2d4514959304ecdd37ff390c7143085f7c64352a4c50e606b"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/768-color-repair.webp",
+    "to": "docs/交付检查/截图/768-color-repair.webp",
+    "sha256": "1b77f536ab48982f99ef9b212f97ac9b0105fc8048c1758c1df1c2f8a5f224ec"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/768-decode-centered-final.webp",
+    "to": "docs/交付检查/截图/768-decode-centered-final.webp",
+    "sha256": "6e11229ef8532aa1a2df0f36c69f03e99d6bdf2e77046af4f337bde5044679e4"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/768-decode-final.webp",
+    "to": "docs/交付检查/截图/768-decode-final.webp",
+    "sha256": "0a4986bab14520835ed864068fecd714305d1a070249127ab048ad0be242b531"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/768-decode-last.webp",
+    "to": "docs/交付检查/截图/768-decode-last.webp",
+    "sha256": "3e9db602e8bd98c636aae79d3ad27f2acee71d7aaad6f799ebb3d20d7789a57c"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/768-decode.webp",
+    "to": "docs/交付检查/截图/768-decode.webp",
+    "sha256": "47b1ee9c1a303df04ed012b73cc0718b781b885daf8a1f5602d5536544a5d4a7"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/768-home.webp",
+    "to": "docs/交付检查/截图/768-home.webp",
+    "sha256": "32badd71639accdc63a9ceb1f844b186ffd4e1b75e6ef871473449b6ba93f2ea"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/768-repair-final.webp",
+    "to": "docs/交付检查/截图/768-repair-final.webp",
+    "sha256": "436eb2043dd7c8cf23e70db9b58bc2f2d8e9c70950dca9d5b6989d1ef2671110"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/768-silk-puzzle.webp",
+    "to": "docs/交付检查/截图/768-silk-puzzle.webp",
+    "sha256": "5bce35ec6440043606ece072e3a69655cec624004dee29f203fa4172b192b864"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/768-sun-bird.webp",
+    "to": "docs/交付检查/截图/768-sun-bird.webp",
+    "sha256": "a4dae72ad57ee530a1ca0cdbfdd4bdd4b3b695694219497ac854b7972c24d874"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/768-three-depth.webp",
+    "to": "docs/交付检查/截图/768-three-depth.webp",
+    "sha256": "4487ec5e0ef97cf5bd89dcb936baca7496eb4c3e485672a92f918b7349691905"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/768-three-final.webp",
+    "to": "docs/交付检查/截图/768-three-final.webp",
+    "sha256": "99fb8b7648aa5ddc384f96b51c77f020ecf66d47778d23e963f0de8d9b59e59c"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/768-three-life.webp",
+    "to": "docs/交付检查/截图/768-three-life.webp",
+    "sha256": "a66b37290170f88c3b78d384e40d7b04ff8c51b9c8070bdd1389df50d49d3192"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/768-three-sky.webp",
+    "to": "docs/交付检查/截图/768-three-sky.webp",
+    "sha256": "5b65618dcc942c436b0574c7467dc48553b61ffb68740fbc29a0424f32dde7a8"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/wheel-0.webp",
+    "to": "docs/交付检查/截图/wheel-0.webp",
+    "sha256": "ebe17feb1a83b0301a7dbe515569a8e701048cb855e7c3bdb101ab12d483e19c"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/wheel-1.webp",
+    "to": "docs/交付检查/截图/wheel-1.webp",
+    "sha256": "6f3ef0e5aefb7912b9dab33df1a2e39988764464ef06bed6414ea8f15f1c5e07"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/wheel-2.webp",
+    "to": "docs/交付检查/截图/wheel-2.webp",
+    "sha256": "1d961e74a81c9aba2d3336c40c20d9b18e7dc12f91bede6a817a3bcc83eef67d"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/wheel-3.webp",
+    "to": "docs/交付检查/截图/wheel-3.webp",
+    "sha256": "8989738ef2db9e6335e5ee8f4c7ad11c64242b66944d85a654c9d8959924c91d"
+  },
+  {
+    "action": "move",
+    "from": "交付检查/截图/wheel-4.webp",
+    "to": "docs/交付检查/截图/wheel-4.webp",
+    "sha256": "aa5e04b0895ab9e3c4fedca115b8d8bcc5208ef761b987d907159bb2668d4528"
+  },
+  {
+    "action": "move",
+    "from": "交付说明.txt",
+    "to": "docs/交付说明.txt",
+    "sha256": "573b4de30910c499db1ccd4fe834a362d315aac9707db4ed92eb8ffe88949257"
+  },
+  {
+    "action": "move",
+    "from": "原版完整备份-20261128.zip",
+    "to": "backups/原版完整备份-20261128.zip",
+    "sha256": "6517f25dd0aa6eb68ca68a644a582c88a3e8175196ec7334793b44b46dd9431e"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦-改版完成.zip",
+    "to": "backups/一帛入梦-改版完成.zip",
+    "sha256": "a92b75a58b5cdb201b848a9153f5cc41489d1af43314c319684cffa89cb6addc"
+  },
+  {
+    "action": "move",
+    "from": "交付检查-截图与测试.zip",
+    "to": "backups/交付检查-截图与测试.zip",
+    "sha256": "6bfd2cca689e6d3228e6d4ea05a83c6ab71a9d9567a745c8547bc64cdfacfd30"
+  },
+  {
+    "action": "move",
+    "from": "问题1 2026-11-29 14-22-22.mp4",
+    "to": "reference/videos/01-问题1.mp4",
+    "sha256": "aefe6341dd2e7f33d51c2b0980344e48004dd51c59707ab69863592ed0138a0c"
+  },
+  {
+    "action": "move",
+    "from": "示范111-29 14-27-40.mp4",
+    "to": "reference/videos/02-示范1.mp4",
+    "sha256": "97ad938f630c30a7fa1ce1eccacd82e708e20c1c130858c5100a5b892556ab16"
+  },
+  {
+    "action": "move",
+    "from": "问题2 2026-11-29 14-25-31.mp4",
+    "to": "reference/videos/03-问题2.mp4",
+    "sha256": "e1fceaba2dfd3a71b7bbe5dec38e6572a4013abed381b7809bb7f23b36cf64fa"
+  },
+  {
+    "action": "move",
+    "from": "示范2 2026-11-29 14-29-03.mp4",
+    "to": "reference/videos/04-示范2.mp4",
+    "sha256": "bccf8f9f37f7b640e77c621ae99c2d45059cef9a0ca3cb48953586cbb18c7d95"
+  },
+  {
+    "action": "move",
+    "from": "一帛入梦｜27.mp4",
+    "to": "reference/videos/06-原版一帛入梦.mp4",
+    "sha256": "f142e8bc70fba0fea81817dd046d4038b551cce125d8b7204a2bccee6880b0ff"
+  },
+  {
+    "action": "move",
+    "from": "汉梦 · 马王堆｜27号.mp4",
+    "to": "reference/videos/07-汉梦交互参考.mp4",
+    "sha256": "6485a408d8f991e1c9be617d660b841965113f9a7098e57dab0be072d057db79"
+  },
+  {
+    "action": "move-supplemental-video",
+    "from": "五境内容.mp4",
+    "to": "reference/videos/05-五境内容.mp4",
+    "sha256": "652588cbd8eeaaa35c8bc3c7d99d5294e9f5f7fa94b023894cfe6835a6cf63c0"
+  }
+]
