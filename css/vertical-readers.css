@@ -1,0 +1,67 @@
+/* Scoped to linked decode/realm pages. Native scrollbars; no simulated sliders. */
+.vscroll-panel{height:72svh;min-height:300px;overflow-y:scroll;overflow-x:hidden;scrollbar-gutter:stable;scrollbar-width:auto;scrollbar-color:#b5b58e #254b4533;overscroll-behavior-y:auto;scroll-behavior:smooth;padding:12px 24px 16px 8px;scroll-padding-block:20px;touch-action:pan-y}
+.vscroll-panel::-webkit-scrollbar{width:12px}.vscroll-panel::-webkit-scrollbar-track{background:#718f7d20;border-radius:10px}.vscroll-panel::-webkit-scrollbar-thumb{background:#a5b29a;border:3px solid transparent;background-clip:padding-box;border-radius:10px}
+.vscroll-panel:focus-visible{outline:2px solid #d4c794;outline-offset:5px}
+.vertical-composite{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:4vw;align-items:start;margin:24px 0}
+.vertical-subject{position:sticky;top:95px;margin:0;min-width:0}.vertical-subject img{width:100%;height:65svh;object-fit:contain}
+/* Decode: light is confined to the interactive regions. */
+.decode-scenery :is(.narrative-reading,.reading-layout,.decode-detail-gallery,.dx-explorer,.vessels-scroll,.vs-analysis){background:radial-gradient(ellipse at 30% 55%,#63c8b045,transparent 55%),radial-gradient(ellipse at 70% 20%,#247e8150,transparent 65%),linear-gradient(110deg,#081b1dd9,#163b33aa 48%,#0c2224d9);box-shadow:inset 0 0 60px #051b1b55}
+.decode-scenery .decode-opening{min-height:0;padding-bottom:33px;margin-bottom:12px}
+.decode-scenery .decode-opening .decode-hero,.decode-scenery .decode-opening .dx-explorer{position:relative;top:auto}
+.decode-scenery .decode-opening .dx-stage:has(.dx-item[open]){padding-bottom:185px}
+.decode-scenery .dx-info{max-height:32svh;overflow-y:auto;scrollbar-color:#c2bb88 #163d35;scrollbar-width:thin}
+.decode-scenery .narrative-reading,.decode-scenery .reading-layout{padding:20px 18px;gap:4vw;margin-bottom:24px}
+.decode-scenery .narrative-atlas,.decode-scenery .atlas{position:relative;top:auto}
+.decode-scenery .narrative-notes .read-stop,.decode-scenery .reading-notes .read-stop{min-height:0;margin:0 0 25px;padding:16px 0 30px}
+.decode-scenery .reading-intro{margin-bottom:18px}.decode-scenery .source-note{margin-top:14px;padding-block:14px}.decode-scenery .stop-label{margin-bottom:14px}
+.decode-scenery .clue-grid{gap:22px}.decode-scenery .clue{margin-bottom:16px}.decode-scenery .decode-detail-gallery{padding:33px 18px 43px}.decode-scenery .decode-detail-gallery h2{margin-bottom:17px}
+.decode-scenery .detail-circles{display:block}.decode-scenery .detail-circles details{max-width:none;margin:0 auto 30px}.decode-scenery .detail-circle{margin-bottom:9px}.decode-scenery .decode-end{padding-block:25px 37px}
+/* Existing vessels choreography now listens to the actual independent content scroller. */
+.scenery-vessels .vessels-scroll{height:auto;margin-bottom:27px;view-timeline-name:none;padding:0 16px}
+.scenery-vessels .vs-stage{position:relative;top:auto;height:auto;overflow:visible;display:block}
+.scenery-vessels .vs-scene{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);grid-template-rows:auto;height:auto;align-items:start;padding:15px 0;timeline-scope:--vessels-independent}
+.scenery-vessels .vs-art{position:relative;top:auto;height:72svh;min-height:0}
+.scenery-vessels .vs-composition{height:100%;max-height:100%}
+.scenery-vessels .vs-copy{position:relative;display:block;height:72svh;scroll-timeline-name:--vessels-independent;scroll-timeline-axis:block}
+.scenery-vessels .vs-copy-phase{animation:none;opacity:1;visibility:visible;min-height:100%;max-height:none;overflow:visible;padding:15px 0 25px;border:0;scroll-margin-top:15px}
+.scenery-vessels .vs-copy-phase .clue{float:none;width:100%;max-width:100%;margin:14px 0 0}
+.scenery-vessels .vs-copy-phase .clue img{height:auto!important;max-height:290px;width:100%;object-fit:contain}.scenery-vessels .vs-copy-phase .clue small{display:block;text-align:center;margin-top:8px}
+.scenery-vessels .vs-copy-phase h3{margin-bottom:12px}.scenery-vessels .vs-copy-phase .vs-fallback-lens{display:none}
+.scenery-vessels .vs-afterword{max-width:none;margin:0}.scenery-vessels .vs-afterword .read-stop{min-height:0;padding:20px 0;margin-bottom:22px}.scenery-vessels .vs-afterword .source-note{margin-top:14px}
+@supports(animation-timeline:scroll()){
+ .scenery-vessels .vs-graphic-phase{animation-timeline:--vessels-independent;animation-range:0% 100%;animation-duration:auto;animation-fill-mode:both}
+ .scenery-vessels .vs-graphic-phase.vs-phase-1{animation-name:reader-first}.scenery-vessels .vs-graphic-phase.vs-phase-2{animation-name:reader-second}.scenery-vessels .vs-graphic-phase.vs-phase-3{animation-name:reader-third}
+ @keyframes reader-first{0%,14%,37%,100%{opacity:0;visibility:hidden}19%,32%{opacity:1;visibility:visible}}
+ @keyframes reader-second{0%,39%,63%,100%{opacity:0;visibility:hidden}44%,58%{opacity:1;visibility:visible}}
+ @keyframes reader-third{0%,65%,88%,100%{opacity:0;visibility:hidden}70%,83%{opacity:1;visibility:visible}}
+}
+/* Realm reading groups retain their own palette and distinctive scene controls. */
+.reference-journey .realm-reader{margin:33px 5vw;gap:4vw}
+.reference-journey .realm-reader>.folio-map{display:block;min-height:0;padding:0;margin:0;align-self:start}
+.reference-journey .realm-reader>.folio-map .folio-art{height:50svh;min-height:0;transform:none}
+.reference-journey .realm-reader>.folio-map .folio-copy{padding:15px 0!important;max-width:none;margin:0!important}
+.reference-journey .realm-reading-panel{height:78svh}
+.reference-journey .realm-reading-panel .folio{display:flex;flex-direction:column;min-height:0;padding:25px 4px;gap:12px;margin:0 0 10px}
+.reference-journey .realm-reading-panel .folio-art{position:relative;top:auto;width:100%;height:55svh;min-height:230px;transform:none;order:0}
+.reference-journey .realm-reading-panel .folio-copy{order:1;max-width:none;width:100%;padding:0!important;margin:0!important;align-self:auto}
+.reference-journey .realm-reading-panel .folio-copy h2{margin:5px 0 12px}.reference-journey .realm-reading-panel .folio-copy p+p{margin-top:8px}
+.reference-journey .realm-reading-panel .folio-panorama .folio-art{height:auto;padding-bottom:180px}.reference-journey:not(.reference-encounter) .realm-reading-panel .folio-panorama .folio-art{height:45svh;padding-bottom:0}
+.reference-journey .encounter-trace{padding-block:27px}.reference-journey .encounter-trace-steps{display:block;height:60svh}.reference-journey .trace-reveal img{height:320px}
+.reference-journey .theatre-details{height:65svh;padding-right:22px}.reference-journey .theatre-details details{margin-bottom:10px}
+.reference-journey .coda{padding:24px 7vw;min-height:0}.reference-journey .coda-reading-panel{height:48svh;max-width:52rem;text-align:left}.reference-journey .coda-p{margin-top:12px}
+.reference-journey .folio-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));height:55svh;margin:20px 7vw;padding:16px;gap:18px}.reference-journey .folio-gallery a{min-width:0}.reference-journey .folio-gallery img{height:220px;object-fit:contain;width:100%}
+.reference-journey .coda-reading-panel{height:36svh;max-width:36rem}
+.reference-journey .realm-reading-panel .folio-art{height:60svh}
+.reference-human .realm-reading-panel .folio-art{height:70svh}.reference-heaven .realm-reading-panel .folio-art{height:72svh}.reference-gate .realm-reading-panel .folio-art{height:65svh}
+.reference-journey .realm-reading-panel .folio{padding-block:33px}
+@media(max-width:900px){
+ .vertical-composite,.decode-scenery .narrative-reading,.decode-scenery .reading-layout{display:block}.vertical-subject{position:relative;top:auto;margin-bottom:16px}.vertical-subject img{height:45svh}
+ .vscroll-panel{height:65svh;min-height:320px;padding-right:16px}.decode-scenery .narrative-atlas,.decode-scenery .atlas{margin-bottom:20px}
+ .decode-scenery .decode-opening .dx-stage:has(.dx-item[open]){padding-bottom:220px}.decode-scenery .detail-circle{width:180px}
+ .scenery-vessels .vs-scene{display:block}.scenery-vessels .vs-art{height:45svh}.scenery-vessels .vs-copy{height:60svh}.scenery-vessels .vs-copy-phase .clue{float:none;width:100%}
+ .reference-journey .realm-reader{margin:23px 5vw}.reference-journey .realm-reading-panel{height:75svh}.reference-journey .realm-reader>.folio-map .folio-art{height:45svh}
+ .reference-journey .realm-reading-panel .folio-art{height:48svh}.reference-journey .folio-gallery{grid-template-columns:1fr;height:65svh}.reference-journey .theatre-details{height:65svh}
+ .reference-gate .realm-reading-panel .folio-art{height:58svh}.reference-heaven .realm-reading-panel .folio-art{height:55svh}.reference-journey .realm-reading-panel .folio{padding-block:23px}
+}
+@media(prefers-reduced-motion:reduce){.vscroll-panel{scroll-behavior:auto}.scenery-vessels .vs-graphic-phase{animation:none!important}.scenery-vessels .vs-zoom{display:none}.scenery-vessels .vs-copy-phase .vs-fallback-lens{display:block}}
+@supports not(animation-timeline:scroll()){.scenery-vessels .vs-copy-phase .vs-fallback-lens{display:block}.scenery-vessels .vs-zoom{display:none}}
