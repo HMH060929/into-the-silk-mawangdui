@@ -141,5 +141,246 @@
       140
     ],
     "loop": 0
+  },
+  {
+    "archive": "第四镜.zip",
+    "source": "第四镜/file_00000000ced481fdb68dde51fbd99fd3.gif",
+    "output": "assets/painting/rider-right-animated.webp",
+    "frames": 9,
+    "duration": [
+      160,
+      160,
+      160,
+      160,
+      160,
+      160,
+      160,
+      160,
+      160
+    ],
+    "loop": 0,
+    "source_crop": [
+      103,
+      7,
+      340,
+      388
+    ],
+    "canvas": [
+      1052,
+      2142
+    ],
+    "static": "assets/painting/rider-right.webp"
+  },
+  {
+    "archive": "第四镜.zip",
+    "source": "第四镜/file_000000002f04821299c916e577a4c4e9.gif",
+    "output": "assets/painting/rider-left-animated.webp",
+    "frames": 9,
+    "duration": [
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180
+    ],
+    "loop": 0,
+    "source_crop": [
+      109,
+      6,
+      330,
+      376
+    ],
+    "canvas": [
+      865,
+      2009
+    ],
+    "static": "assets/painting/rider-left.webp"
+  },
+  {
+    "archive": "第四镜.zip",
+    "source": "第四镜/file_0000000059a081fdba23be0a86bae41b.gif",
+    "output": "assets/painting/gate-right-animated.webp",
+    "frames": 12,
+    "duration": [
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140
+    ],
+    "loop": 0,
+    "source_crop": [
+      35,
+      3,
+      322,
+      348
+    ],
+    "canvas": [
+      1069,
+      1228
+    ],
+    "static": "assets/painting/gate-right.webp"
+  },
+  {
+    "archive": "第四镜.zip",
+    "source": "第四镜/file_00000000bb6c81fdbce92aef89cd7595.gif",
+    "output": "assets/painting/gate-left-animated.webp",
+    "frames": 12,
+    "duration": [
+      120,
+      120,
+      120,
+      120,
+      120,
+      120,
+      120,
+      120,
+      120,
+      120,
+      120,
+      120
+    ],
+    "loop": 0,
+    "source_crop": [
+      49,
+      6,
+      337,
+      349
+    ],
+    "canvas": [
+      1219,
+      1157
+    ],
+    "static": "assets/painting/gate-left.webp"
+  },
+  {
+    "archive": "第四镜.zip",
+    "source": "第四镜/file_000000006c408212a6a7def967f953c9.gif",
+    "output": "assets/painting/dragons-animated.webp",
+    "frames": 12,
+    "duration": [
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180
+    ],
+    "loop": 0,
+    "source_crop": [
+      5,
+      34,
+      357,
+      332
+    ],
+    "canvas": [
+      670,
+      465
+    ],
+    "static": "assets/painting/dragons.webp"
+  },
+  {
+    "archive": "第五境.zip",
+    "source": "第五境/file_00000000d71c81fd8d56eecbc029645c.gif",
+    "output": "assets/painting/moon-animated.webp",
+    "frames": 9,
+    "duration": [
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180
+    ],
+    "loop": 0,
+    "source_crop": [
+      61,
+      4,
+      361,
+      408
+    ],
+    "canvas": [
+      485,
+      686
+    ],
+    "static": "assets/painting/moon.webp"
+  },
+  {
+    "archive": "第五境.zip",
+    "source": "第五境/file_00000000ed388212adb39abdcb17b48e.gif",
+    "output": "assets/painting/sun-animated.webp",
+    "frames": 9,
+    "duration": [
+      150,
+      150,
+      150,
+      150,
+      150,
+      150,
+      150,
+      150,
+      150
+    ],
+    "loop": 0,
+    "source_crop": [
+      77,
+      13,
+      368,
+      381
+    ],
+    "canvas": [
+      415,
+      704
+    ],
+    "static": "assets/painting/sun.webp"
+  },
+  {
+    "archive": "第五境.zip",
+    "source": "第五境/file_00000000d68081fdb6e9eee11a1f394d.gif",
+    "output": "assets/painting/deity-animated.webp",
+    "frames": 9,
+    "duration": [
+      160,
+      160,
+      160,
+      160,
+      160,
+      160,
+      160,
+      160,
+      160
+    ],
+    "loop": 0,
+    "source_crop": [
+      17,
+      23,
+      580,
+      281
+    ],
+    "canvas": [
+      785,
+      403
+    ],
+    "static": "assets/painting/deity.webp"
   }
 ]
