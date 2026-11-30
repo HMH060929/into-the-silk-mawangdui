@@ -20,6 +20,7 @@
   <link rel="stylesheet" href="css/exhibition-polish.css">
   <link rel="stylesheet" href="css/three-realms.css">
   <link rel="stylesheet" href="css/decode-gallery.css">
+<link rel="stylesheet" href="css/realm-reference.css">
 </head>
 
 <body id="top" class="home-journey">
@@ -192,8 +193,8 @@
           </div>
           <figure class="realm-panel-art">
             <img class="three-part three-canopy" src="assets/painting/canopy.webp" alt="人物上方的华盖" loading="lazy" decoding="async">
-            <img class="three-part three-envoys" src="assets/encounter/envoys.webp" alt="屈膝的迎候者" loading="lazy" decoding="async">
-            <img class="three-part three-xinzhui" src="assets/encounter/xinzhui-maids.webp" alt="辛追与侍女" loading="lazy" decoding="async">
+            <img class="three-part three-envoys" src="assets/encounter/envoys-animated.webp" alt="屈膝的迎候者" loading="lazy" decoding="async">
+            <img class="three-part three-xinzhui" src="assets/encounter/xinzhui-maids-animated.webp" alt="辛追与侍女" loading="lazy" decoding="async">
             <figcaption>拄杖者 · 侍女 · 祭祀</figcaption>
           </figure>
           <div class="three-footer">
@@ -223,8 +224,8 @@
           </div>
           <figure class="realm-panel-art">
             <img class="three-part three-earth" src="assets/painting/earth.webp" alt="上方的横板" loading="lazy" decoding="async">
-            <img class="three-part three-giant" src="assets/painting/giant.webp" alt="双掌托举的巨人" loading="lazy" decoding="async">
-            <img class="three-part three-fish" src="assets/painting/fish.webp" alt="交缠的双鱼" loading="lazy" decoding="async">
+            <img class="three-part three-giant" src="assets/painting/giant-animated.webp" alt="双掌托举的巨人" loading="lazy" decoding="async">
+            <img class="three-part three-fish" src="assets/painting/fish-animated.webp" alt="交缠的双鱼" loading="lazy" decoding="async">
             <figcaption>托举巨人 · 横板 · 双鱼</figcaption>
           </figure>
           <div class="three-footer">
@@ -250,7 +251,7 @@
       </span>
 
       <div class="wheel-track">
-        <div class="wheel-sticky">
+        <div class="wheel-sticky"><p class="wheel-edition">一帛 · 五境<br><small>循着图像，走入画中</small></p><nav class="wheel-chapters" aria-label="选择五境"><a href="html/realms/encounter.html"><span>壹</span>相迎</a><a href="html/realms/human.html"><span>贰</span>祭祀</a><a href="html/realms/underworld.html"><span>叁</span>地下</a><a href="html/realms/gate.html"><span>肆</span>天门</a><a href="html/realms/heaven.html"><span>伍</span>日月</a></nav>
 
           <!-- 背景层：五境无人物背景，独立视差纵移、交接 -->
           <div class="wheel-backgrounds" aria-hidden="true">
@@ -266,22 +267,22 @@
 
             <figure class="wc fg-1" aria-label="相迎：拄杖的辛追与跪迎者">
               <div class="fg-inner">
-                <img class="part p-envoys" src="assets/encounter/envoys.webp" alt="">
-                <img class="part p-xz" src="assets/encounter/xinzhui-maids.webp" alt="">
+                <img class="part p-envoys" src="assets/encounter/envoys-animated.webp" alt="">
+                <img class="part p-xz" src="assets/encounter/xinzhui-maids-animated.webp" alt="">
               </div>
             </figure>
 
             <figure class="wc fg-2" aria-label="祭祀：帷幄中的宴飨祭器">
               <div class="fg-inner">
-                <img class="part p-roof" src="assets/painting/roof.webp" alt="">
-                <img class="part p-banquet" src="assets/painting/banquet.webp" alt="">
+                <img class="part p-roof" src="assets/painting/roof-animated.webp" alt="">
+                <img class="part p-banquet" src="assets/painting/banquet-animated.webp" alt="">
               </div>
             </figure>
 
             <figure class="wc fg-3" aria-label="地下：巨人托住横梁">
               <div class="fg-inner">
                 <img class="part p-earth" src="assets/painting/earth.webp" alt="">
-                <img class="part p-giant" src="assets/painting/giant.webp" alt="">
+                <img class="part p-giant" src="assets/painting/giant-animated.webp" alt="">
               </div>
             </figure>
 
@@ -387,7 +388,7 @@
                   <h3 id="review-title-encounter">相迎 · 读图解锁</h3>
                   <button class="puzzle-review-close" type="button" popovertarget="review-encounter" popovertargetaction="hide" aria-label="关闭相迎读图卡">×</button>
                 </header>
-                <figure><img src="assets/encounter/xinzhui-maids.webp" alt="拄杖者与身后的侍女" loading="lazy"></figure>
+                <figure><img src="assets/encounter/xinzhui-maids-animated.webp" alt="拄杖者与身后的侍女" loading="lazy"></figure>
                 <p>拄杖者身后三位侍女紧随，正前方有两人屈膝相迎。拄杖者通常被认为是墓主人辛追。</p>
                 <fieldset class="puzzle-quiz">
                   <legend>哪一组人站在辛追身后？</legend>
@@ -423,7 +424,7 @@
                   <h3 id="review-title-human">祭祀 · 读图解锁</h3>
                   <button class="puzzle-review-close" type="button" popovertarget="review-human" popovertargetaction="hide" aria-label="关闭祭祀读图卡">×</button>
                 </header>
-                <figure><img src="assets/painting/banquet.webp" alt="围坐的人群与中央陈设" loading="lazy"></figure>
+                <figure><img src="assets/painting/banquet-animated.webp" alt="围坐的人群与中央陈设" loading="lazy"></figure>
                 <p>帷幄之下，人物由两边面向中央器物。这一幕常被解读为祭祀或宴飨，和对逝者的送别有关。</p>
                 <fieldset class="puzzle-quiz">
                   <legend>画中人群面向哪里？</legend>
@@ -459,7 +460,7 @@
                   <h3 id="review-title-underworld">地下 · 读图解锁</h3>
                   <button class="puzzle-review-close" type="button" popovertarget="review-underworld" popovertargetaction="hide" aria-label="关闭地下读图卡">×</button>
                 </header>
-                <figure><img src="assets/painting/giant.webp" alt="举臂托举的巨人" loading="lazy"></figure>
+                <figure><img src="assets/painting/giant-animated.webp" alt="举臂托举的巨人" loading="lazy"></figure>
                 <p>画幅下端，双鱼在巨人脚下。巨人屈膝举起两掌，接住上方横板。</p>
                 <fieldset class="puzzle-quiz">
                   <legend>巨人举起双掌托住什么？</legend>
@@ -604,7 +605,7 @@
             <a class="decode-card" href="html/decode/identify-xinzhui.html">
               <span class="decode-visual">
               <img class="decode-card-backdrop" src="assets/backgrounds/encounter-lakeshore.webp" alt="" loading="lazy">
-              <img class="decode-subject" src="assets/encounter/xinzhui-maids.webp" alt="辛追与侍女" loading="lazy">
+              <img class="decode-subject" src="assets/encounter/xinzhui-maids-animated.webp" alt="辛追与侍女" loading="lazy">
               </span>
               <span class="decode-caption">
               <span class="decode-label"><small>相迎</small><span class="decode-q">辛追如何被辨认？</span></span>
@@ -617,7 +618,7 @@
             <a class="decode-card" href="html/decode/vessels.html">
               <span class="decode-visual">
               <img class="decode-card-backdrop" src="assets/backgrounds/human.webp" alt="" loading="lazy">
-              <img class="decode-subject" src="assets/painting/banquet.webp" alt="祭器与宴飨" loading="lazy">
+              <img class="decode-subject" src="assets/painting/banquet-animated.webp" alt="祭器与宴飨" loading="lazy">
               </span>
               <span class="decode-caption">
               <span class="decode-label"><small>祭祀</small><span class="decode-q">祭器摆在哪里？</span></span>
@@ -630,7 +631,7 @@
             <a class="decode-card" href="html/decode/giant-hands.html">
               <span class="decode-visual">
               <img class="decode-card-backdrop" src="assets/backgrounds/underworld.webp" alt="" loading="lazy">
-              <img class="decode-subject" src="assets/painting/giant.webp" alt="举臂的巨人" loading="lazy">
+              <img class="decode-subject" src="assets/painting/giant-animated.webp" alt="举臂的巨人" loading="lazy">
               </span>
               <span class="decode-caption">
               <span class="decode-label"><small>地下</small><span class="decode-q">巨人的手托住什么？</span></span>
