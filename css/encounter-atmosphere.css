@@ -67,3 +67,140 @@ body.realm-encounter .reference-hero-copy { position: relative; z-index: 4; }
   }
   body.realm-encounter .reference-hero-art > img { width: 86%; object-position: left center; }
 }
+
+/* Compact reading rhythm: section whitespace is about one third of its former size.
+   Existing subject sizes, type scales, line heights and fixed navigation stay intact. */
+body.realm-encounter > main::after {
+  content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  opacity: .16;
+  background: url('../assets/backgrounds/paper-texture-cropped.webp') 50% 0 / 720px auto repeat,
+    repeating-linear-gradient(93deg, #fff5d530 0 1px, transparent 1px 7px);
+  mix-blend-mode: soft-light;
+}
+body.realm-encounter .reference-hero { min-height: 0; padding-block: 34px 27px; row-gap: 10px; }
+body.realm-encounter .reference-hero-copy h1 { margin-block: 8px; }
+body.realm-encounter .folio-begin { margin-top: 10px; }
+body.realm-encounter .encounter-trace { padding-block: 27px; }
+body.realm-encounter .encounter-trace header { margin-bottom: 14px; }
+body.realm-encounter .encounter-trace h2 { margin-block: 8px; }
+body.realm-encounter .encounter-trace summary { padding-block: 8px; }
+body.realm-encounter .trace-reveal p { padding-top: 8px; }
+body.realm-encounter .folio-preface { padding-block: 20px 43px; }
+body.realm-encounter .folio-preface p + p { margin-top: 12px; }
+body.realm-encounter .folio,
+body.realm-encounter .reference-encounter .folio:not(.folio-map):not(.folio-panorama) {
+  min-height: 0; padding-block: 34px; row-gap: 17px;
+}
+body.realm-encounter .folio-copy,
+body.realm-encounter .folio-image-right .folio-copy { padding-top: 4svh; }
+body.realm-encounter .folio-copy h2 { margin-block: 6px 8px; }
+body.realm-encounter .folio-copy p + p { margin-top: 10px; }
+/* Keep open observations in normal flow: reserve space only while a clue is open. */
+body.realm-encounter .folio-panorama .folio-art { padding-bottom: 0; }
+body.realm-encounter .encounter-closeup {
+  position: relative; inset: auto; width: 100%; margin-top: 12px;
+}
+body.realm-encounter .encounter-observation { aspect-ratio: auto; }
+body.realm-encounter .encounter-observation > img { height: auto; aspect-ratio: 1; }
+body.realm-encounter .encounter-point summary { top: calc(var(--point-y) * 1cqw); }
+body.realm-encounter .encounter-observation { container-type: inline-size; }
+body.realm-encounter .encounter-point.point-person { --point-y: 79; }
+body.realm-encounter .encounter-point.point-envoys { --point-y: 87; }
+body.realm-encounter .encounter-point.point-canopy { --point-y: 27; }
+body.realm-encounter .reference-journey .coda {
+  min-height: 0; padding-block: 34px; gap: 12px;
+}
+body.realm-encounter .reference-journey .coda p { margin-top: 8px; }
+body.realm-encounter .folio-notes { padding-block: 14px 24px; }
+body.realm-encounter .folio-notes p { margin-top: 12px; }
+body.realm-encounter .folio-gallery { padding-block: 27px 34px; }
+body.realm-encounter .folio-gallery a { gap: 8px; }
+body.realm-encounter .realm-repair { padding-block: clamp(20px, 2.7vw, 38px); }
+
+/* Original white cloud cutouts: upper sweep, right-hand echo, lower response. */
+body.realm-encounter .encounter-cloud-band {
+  grid-column: 1; grid-row: 2; position: relative; height: clamp(70px, 10vw, 125px);
+  pointer-events: none; z-index: 2;
+}
+body.realm-encounter .encounter-cloud-band img,
+body.realm-encounter .encounter-cloud-tail img {
+  position: absolute; height: auto; max-width: none; object-fit: contain;
+}
+body.realm-encounter .encounter-cloud-upper { width: 88%; left: 18%; top: 0; }
+body.realm-encounter .encounter-cloud-middle { width: 70%; right: -20%; bottom: 0; }
+body.realm-encounter .encounter-cloud-tail {
+  display: block; position: relative; height: clamp(44px, 7vw, 82px);
+  pointer-events: none;
+}
+body.realm-encounter .encounter-cloud-tail img { width: 82%; right: -15%; top: 0; transform: scaleX(-1); mask-image: linear-gradient(to right, transparent, #000 8%); }
+body.realm-encounter .reference-journey .encounter-preface-emblem {
+  display: block; width: min(55%, 220px); height: 100px; object-fit: contain;
+  margin: 12px auto; opacity: .88;
+}
+body.realm-encounter .reference-journey .encounter-coda-detail {
+  width: min(100%, 480px); height: 200px; object-fit: contain; margin: 4px auto;
+}
+body.realm-encounter .folio:has(#encounter-object-3) .folio-art::before,
+body.realm-encounter .folio:has(#encounter-reading-2) .folio-art::before {
+  content: ""; position: absolute; width: 55%; height: 60%; bottom: 0; left: 0;
+  background: url('../assets/encounter/f1-decoration-01.webp') left bottom / contain no-repeat;
+  opacity: .18; pointer-events: none; z-index: -1;
+}
+body.realm-encounter .folio:has(#encounter-reading-2) .folio-art::before { left: auto; right: 0; }
+@media (max-width: 800px) {
+  body.realm-encounter .reference-hero { padding-block: 24px 22px; gap: 10px; }
+  /* Remove letterboxing, not artwork: the original 86%-wide figures keep their rendered size. */
+  body.realm-encounter .reference-hero-art { height: auto; }
+  body.realm-encounter .reference-hero-art > img { display: block; height: auto; }
+  body.realm-encounter .reference-hero-copy { order: 2; width: 100%; }
+  body.realm-encounter .reference-hero-copy h1 { margin-block: 8px; }
+  body.realm-encounter .encounter-cloud-band { order: 1; width: 100%; height: clamp(76px, 24vw, 130px); }
+  body.realm-encounter .encounter-cloud-band .encounter-cloud-middle {
+    width: 62%; height: clamp(70px, 21vw, 100px); right: -12%; bottom: -35px;
+    object-fit: cover; object-position: left center;
+    mask-image: linear-gradient(to right, #000 90%, transparent);
+  }
+  body.realm-encounter .encounter-cloud-tail { height: clamp(44px, 16vw, 80px); }
+  body.realm-encounter .encounter-trace { padding-block: 17px; }
+  body.realm-encounter .folio-preface { padding-block: 17px 27px; }
+  body.realm-encounter .folio,
+  body.realm-encounter .reference-encounter .folio:not(.folio-map):not(.folio-panorama) {
+    padding-block: 23px; row-gap: 12px;
+  }
+  body.realm-encounter .reference-encounter .folio:not(.folio-map):not(.folio-panorama) { padding-block: 20px; }
+  body.realm-encounter .folio-copy h2 { margin-block: 6px 8px; }
+  body.realm-encounter .reference-journey .coda { padding-block: 24px; }
+  body.realm-encounter .folio-gallery { padding-block: 17px; }
+  /* Shorter sections need stable image/text spacing, without vertical drift into adjacent blocks. */
+  body.realm-encounter .folio-art,
+  body.realm-encounter .folio-copy { animation: none; translate: none; }
+}
+
+@media (max-width: 800px) {
+  /* Fit image boxes to their visible artwork, preserving the former maximum image size. */
+  body.realm-encounter .reference-encounter .folio:not(.folio-map):not(.folio-panorama) .folio-art {
+    height: auto; min-height: 0;
+  }
+  body.realm-encounter .folio:not(.folio-map):not(.folio-panorama) .folio-art figure { height: auto; }
+  body.realm-encounter .folio:not(.folio-map):not(.folio-panorama) .folio-art figure > img {
+    height: auto; max-height: 48svh;
+  }
+  body.realm-encounter .folio:not(.folio-map):not(.folio-panorama) .folio-art figure > img:nth-child(2) {
+    max-height: 24svh;
+  }
+  body.realm-encounter .encounter-decoration-frame {
+    bottom: calc(var(--subject-width) * .06277056);
+  }
+}
+@media (max-width: 520px) {
+  /* Space occupied by the tall rocks above the figures, not empty section padding. */
+  body.realm-encounter .reference-hero-art { padding-top: 25vw; }
+}
+
+/* Compact sections now sit over the warm ochre: use the same legible dark ink. */
+body.realm-encounter .folio-preface,
+body.realm-encounter .folio-map,
+body.realm-encounter .folio-panorama,
+body.realm-encounter .reference-encounter > .folio:nth-of-type(5) {
+  color: #352314; --accent: #6b290e;
+}
