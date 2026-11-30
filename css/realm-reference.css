@@ -25,3 +25,9 @@
 .folio-notes summary{cursor:pointer;padding:15px 0;border-block:1px solid currentColor;min-height:48px;font-size:18px}
 .folio-notes p{margin-top:25px}
 @media(max-width:800px){.reference-gate{background:linear-gradient(#8a4d31 0 120svh,#eee5d4 185svh,#eee5d4 100%)}.reference-human{background:linear-gradient(#743d2b 0 205svh,#ece8dc 265svh,#ece8dc 100%)}}
+
+/* Scoped wheel atmosphere: preserve the homepage and opening. */
+#realms .wb{background-image:url('../assets/realms/realm-landscape.svg'),radial-gradient(ellipse at 78% 40%,#f3d7a866,transparent 58%),linear-gradient(155deg,#263f3e55,transparent 42%,#3d251f55);background-size:cover;background-position:center;background-repeat:no-repeat}
+#realms .wb-2{background-color:#794333}#realms .wb-3{background-color:#3e3833}#realms .wb-4{background-color:#bca273}#realms .wb-5{background-color:#829f98}
+#realms .wheel-spotlight{background:radial-gradient(ellipse at 50% 62%,#f8e1ad44,transparent 55%),linear-gradient(0deg,#38271b44,transparent 38%)}
+#realms .wheel-rim{opacity:.48}#realms .wheel-chapters a{backdrop-filter:blur(8px);background:#eaddc81a}

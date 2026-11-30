@@ -12,8 +12,11 @@
 <link rel="stylesheet" href="../../css/journey.css">
 <link rel="stylesheet" href="../../css/soundscape.css">
 <link rel="stylesheet" href="../../css/exhibition-polish.css">
+<link rel="stylesheet" href="../../css/decode-giant-hands.css">
+<link rel="stylesheet" href="../../css/decode-explorer.css">
 </head>
 <body id="top" class="decode-scenery scenery-giant-hands">
+<div class="reading-progress" aria-hidden="true"></div>
 
   <details class="sound-control">
     <summary>音乐</summary>
@@ -32,42 +35,54 @@
   <header class="decode-hero">
     <p class="eyebrow">地下 · 帛画解码</p>
     <h1>巨人的手托住什么？</h1>
-    <span class="hero-rule"></span>
+    <p class="archive-meta">MAWANGDUI · PAINTED SILK <span>图像细读 / 地下世界</span></p><span class="hero-rule"></span>
   </header>
+<section class="dx-explorer dx-giant-hands" aria-labelledby="dx-title"><h2 id="dx-title">循光探索 · 图像细节</h2><p class="dx-help">点击光点放大局部；切换光点继续探索，再次点击当前光点返回主体。键盘可用 Tab 与回车操作。</p><div class="dx-stage"><div class="dx-board"><img class="dx-subject" src="../../assets/decode/explorer/giant-hands-subject.webp" width="437" height="399" alt="本页主体图像与三个细节热点"><details class="dx-item dx-spot-1 dx-pos-left" name="dx-giant-hands"><summary aria-label="探索1：向上举起的手掌"><span class="dx-dot" aria-hidden="true"></span><span class="dx-sr">向上举起的手掌</span></summary><div class="dx-info"><div class="dx-lens"><svg viewBox="77.33 79.80 63.84 63.84" role="img" aria-label="向上举起的手掌放大局部"><image href="../../assets/decode/explorer/giant-hands-subject.webp" width="437" height="399"/></svg></div><h3>向上举起的手掌</h3><p>两臂向上举起，手掌朝上；顺着手势，可继续观察上方的承托关系。</p><p class="dx-close-hint">再次点击当前光点收起</p></div></details><details class="dx-item dx-spot-2 dx-pos-right" name="dx-giant-hands"><summary aria-label="探索2：中央的人形"><span class="dx-dot" aria-hidden="true"></span><span class="dx-sr">中央的人形</span></summary><div class="dx-info"><div class="dx-lens"><svg viewBox="195.32 51.87 63.84 63.84" role="img" aria-label="中央的人形放大局部"><image href="../../assets/decode/explorer/giant-hands-subject.webp" width="437" height="399"/></svg></div><h3>中央的人形</h3><p>巨人位于帛画下方中央，体量比周围的鱼、异兽醒目。其具体身份仍有不同解释。</p><p class="dx-close-hint">再次点击当前光点收起</p></div></details><details class="dx-item dx-spot-3 dx-pos-low" name="dx-giant-hands"><summary aria-label="探索3：弯曲的膝部"><span class="dx-dot" aria-hidden="true"></span><span class="dx-sr">弯曲的膝部</span></summary><div class="dx-info"><div class="dx-lens"><svg viewBox="304.57 227.43 63.84 63.84" role="img" aria-label="弯曲的膝部放大局部"><image href="../../assets/decode/explorer/giant-hands-subject.webp" width="437" height="399"/></svg></div><h3>弯曲的膝部</h3><p>膝盖弯曲，形成蹲踞姿态，与向上举起的双臂共同构成承托动作。</p><p class="dx-close-hint">再次点击当前光点收起</p></div></details></div></div></section>
 
+
+  <div class="reading-layout">
   <!-- 停留 1：全画位置 -->
-  <section class="read-stop">
+  <section class="read-stop atlas" tabindex="-1" id="atlas" aria-label="全画定位与线索导航">
     <div class="stop-label"><span class="no">01</span><h2>全画位置</h2><span class="line"></span></div>
     <div class="map-frame">
-      <img src="../../assets/fullframe/silk-map.webp" alt="T 形帛画全幅">
-      <svg viewBox="0 0 1080 1681" preserveAspectRatio="none">
-        <ellipse class="map-hl" cx="540" cy="1465" rx="100" ry="55"></ellipse>
+      <img src="../../assets/fullframe/silk-map.webp" width="1080" height="1681" fetchpriority="high" alt="T 形帛画全幅">
+      <svg viewBox="0 0 1080 1681" preserveAspectRatio="xMidYMid meet" aria-label="帛画线索定位">
+        <a class="map-hotspot" href="#clue-gesture" aria-label="线索 01：举臂的姿势" tabindex="0"><title>线索 01 · 举臂的姿势</title><path d="M520 1465 H240 L180 1380 H60"/><ellipse cx="535" cy="1465" rx="90" ry="70"/><circle class="hotspot-hit" cx="70" cy="1380" r="100"/><circle cx="70" cy="1380" r="64"/><text x="70" y="1395">01</text></a>
+        <a class="map-hotspot" href="#clue-platform" aria-label="线索 02：横向承托物" tabindex="0"><title>线索 02 · 横向承托物</title><path d="M625 1410 L805 1270 H1000"/><ellipse cx="540" cy="1410" rx="150" ry="24"/><circle class="hotspot-hit" cx="1000" cy="1270" r="100"/><circle cx="1000" cy="1270" r="64"/><text x="1000" y="1285">02</text></a>
       </svg>
     </div>
     <p class="map-caption">高亮处：帛画下方中央的蹲踞巨人</p>
-    <p>把视线放到整幅帛画<strong>最下方的中央</strong>。那里有一个蹲踞着、双臂向上举起的人形，体量比周围的鱼、异兽都要醒目。</p>
+    <nav class="clue-index" aria-label="探索帛画局部"><a href="#clue-gesture"><span>01</span> 举臂的姿势</a><a href="#clue-platform"><span>02</span> 横向承托物</a></nav>
+    <p class="atlas-hint">选择画中编号，循线进入细读</p>
   </section>
+  <div class="reading-notes">
+    <div class="reading-intro"><span class="field-label">OBSERVATION / 观察起点</span><p>把视线放到整幅帛画<strong>最下方的中央</strong>。那里有一个蹲踞着、双臂向上举起的人形，体量比周围的鱼、异兽都要醒目。</p></div>
 
   <!-- 停留 2：局部线索 -->
-  <section class="read-stop">
+  <section class="read-stop" id="clues">
     <div class="stop-label"><span class="no">02</span><h2>局部线索</h2><span class="line"></span></div>
     <div class="clue-grid two">
-      <figure class="clue">
-        <img src="../../assets/painting/giant-animated.webp" alt="举臂蹲踞的巨人">
+      <figure class="clue clue-gesture" id="clue-gesture" tabindex="0">
+        <span class="field-label">线索 01 / 姿态</span>
+        <div class="detail-image">
+        <img src="../../assets/painting/giant-animated.webp" alt="举臂蹲踞的巨人" loading="lazy">
+        <svg class="detail-guide" viewBox="0 0 400 320" aria-hidden="true"><path d="M85 90 H35 V40 H115 M285 40 H365 V90 H315"/><text x="200" y="28">双手 · 向上承托</text></svg></div>
         <figcaption>近看：举臂的姿势</figcaption>
-        <small>膝盖弯曲，两臂向上举起，手掌朝上。</small>
+        <small>膝盖弯曲，两臂向上举起，手掌朝上。</small><a class="return-map" href="#atlas">回到全画定位</a>
       </figure>
-      <figure class="clue">
-        <img src="../../assets/painting/earth.webp" alt="横向的承托物">
+      <figure class="clue clue-platform" id="clue-platform" tabindex="0">
+        <span class="field-label">线索 02 / 承载</span>
+        <div class="detail-image">
+        <img src="../../assets/painting/earth.webp" alt="横向的承托物" loading="lazy"></div>
         <figcaption>顺着双手：横向承托物</figcaption>
-        <small>手掌上方，是一条横向的平直承托物。</small>
+        <small>手掌上方，是一条横向的平直承托物。</small><a class="return-map" href="#atlas">回到全画定位</a>
       </figure>
     </div>
     <p>先看他的姿势：<strong>膝盖弯曲、两臂向上举起</strong>。顺着这双手往上看，手掌抵住的是一条<strong>横向的平直承托物</strong>，承托物之上才是人间与天界的内容。</p>
   </section>
 
   <!-- 停留 3：有出处的解释 -->
-  <section class="read-stop">
+  <section class="read-stop interpretation" id="interpretation">
     <div class="stop-label"><span class="no">03</span><h2>有出处的解释</h2><span class="line"></span></div>
     <p>从画面关系看，这个巨人<strong>用双手托住了头顶的横向承托物（通常被理解为大地/承载平台）</strong>，把上方的整个人间与天界承在自己手上。下方的双鱼、两侧的异兽又把他围合在中央，构成帛画底部的地下世界。</p>
     <div class="source-note">
@@ -77,7 +92,7 @@
   </section>
 
   <!-- 停留 4：回看原图 -->
-  <section class="read-stop">
+  <section class="read-stop revisit" id="revisit">
     <div class="stop-label"><span class="no">04</span><h2>回看原图</h2><span class="line"></span></div>
     <div class="map-frame">
       <img src="../../assets/fullframe/silk-map.webp" alt="回看完整帛画">
@@ -88,6 +103,8 @@
     <p>回到整幅帛画：从底部的双鱼向上，经<strong>巨人举起的双手</strong>抵达横向承托物，再往上才是人间。这双手托住的，正是他头顶的那片世界。</p>
   </section>
 
+  </div>
+  </div>
   <section class="decode-end">
     <h2>这个问题，读到这里</h2>
     <p>想继续，可以返回帛画解码选择下一个问题；也可以回到五境，从"地下"看完整的承托关系。</p>
