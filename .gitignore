@@ -1,0 +1,16 @@
+
+# Local references, backups and verification artifacts
+/backups/
+/reference/videos/
+/reference/screenshots/
+/docs/交付检查/
+*.zip
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+/node_modules/
+/playwright-report/
+/test-results/
+/assets/巨人的手托住什么？｜一帛入梦 - Google Chrome 2026-11-30 21-03-48.mp4
+/assets/第一境 2026-11-30 15-57-27.mp4
