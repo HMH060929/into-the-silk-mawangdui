@@ -1,0 +1,75 @@
+/* 一画三界。默认是完整的静态章节，时间线只在支持时增强。 */
+.three-realms { background: #0c1c1d; color: #ece2c9; }
+.realm-panel { position: relative; }
+.realm-panel-sticky { position: relative; min-height: 100svh; overflow: hidden; isolation: isolate; display: flex; flex-direction: column; padding: 100px 7vw 32px; }
+.realm-panel-backdrop { position: absolute; z-index: -2; inset: -3%; background: url('../assets/fullframe/silk-map.webp') center top / auto 180% no-repeat; filter: blur(3px) saturate(.65); opacity: .38; }
+.realm-panel-life .realm-panel-backdrop { background-position: center 54%; background-size: auto 230%; }
+.realm-panel-depth .realm-panel-backdrop { background-position: center bottom; background-size: auto 280%; }
+.realm-panel-sticky::before { content: ''; position: absolute; z-index: -1; inset: 0; background: linear-gradient(90deg, #081b1ef2, #0c20237a 72%, #0d191b40), linear-gradient(0deg, #081718 0%, transparent 40%, #101e1b33); }
+.realm-panel-life .realm-panel-sticky::before { background: linear-gradient(90deg,#231d18ed,#2c201a77), linear-gradient(0deg,#171b18,transparent 65%); }
+.realm-panel-depth .realm-panel-sticky::before { background: linear-gradient(90deg,#071c24f5,#0a202879), linear-gradient(0deg,#061820,transparent 60%); }
+.realm-panel-content { z-index: 2; position: relative; }
+.three-heading h2, .three-heading-repeat { margin: 0 0 14px; font: 400 clamp(3.5rem, 8vw, 7rem)/1.15 Painting, 'Songti SC', serif; letter-spacing: .16em; }
+.three-heading-repeat { font-size: 1.25rem; color: #ceba8f; }
+.three-subtitle { margin: 0 0 12px; font-size: 1rem; letter-spacing: .35em; }
+.three-english { margin: 0; max-width: 30rem; font: 400 .7rem/1.7 Arial,sans-serif; letter-spacing: .2em; color: #b7ae91; }
+.realm-panel-copy { margin-top: 36px; max-width: 30rem; }
+.three-count { margin: 0 0 16px; color: #ccb581; font: .75rem/1.5 Arial,sans-serif; letter-spacing: .2em; }
+.realm-panel-copy h3 { font-size: 2.1rem; font-weight: 400; letter-spacing: .15em; margin: 0 0 14px; }
+.realm-panel-copy h3 span { display: block; margin-top: 12px; font-size: 1.05rem; letter-spacing: .08em; color: #e1cba1; }
+.realm-panel-copy > p:last-child { max-width: 28rem; font-size: 1rem; line-height: 1.95; color: #c6c5b6; margin: 0; }
+.realm-panel-art { position: relative; width: min(90%, 38rem); height: 32svh; min-height: 210px; margin: 32px auto; }
+.realm-panel-art::before { content: ''; position: absolute; inset: 10% -10% -10%; border-radius: 50%; background: radial-gradient(ellipse,#af9a5e1a,transparent 67%); }
+.three-part { position: absolute; object-fit: contain; filter: drop-shadow(0 24px 20px #0008); max-height: 100%; }
+.three-moon { width: 28%; left: 0; top: 0; }
+.three-sun { width: 28%; right: 0; top: 0; }
+.three-deity { width: 62%; left: 19%; bottom: 2%; }
+.three-canopy { width: 58%; left: 21%; top: -8%; max-height: 45%; }
+.three-envoys { width: 36%; left: 1%; bottom: 0; }
+.three-xinzhui { width: 57%; right: 0; bottom: 0; }
+.three-earth { width: 98%; left: 1%; top: 0; }
+.three-giant { width: 48%; height: 80%; left: 26%; top: 13%; }
+.three-fish { width: 45%; left: 27.5%; bottom: -12%; max-height: 32%; }
+.realm-panel-art figcaption { position: absolute; top: calc(100% + 25px); width: 100%; text-align: center; color: #c4b591; font-size: .8rem; letter-spacing: .15em; }
+.three-footer { position: relative; z-index: 2; margin-top: auto; padding-top: 48px; }
+.three-progress { display: flex; gap: 18px; width: min(100%,30rem); margin: 0; padding: 0; list-style: none; }
+.three-progress li { flex: 1; font-size: .75rem; letter-spacing: .15em; color: #999e8b; }
+.three-progress i { position: relative; display: block; height: 1px; margin-top: 12px; background: #c5bc8f40; overflow: hidden; }
+.three-progress i::after { content: ''; position: absolute; inset: 0; background: #d8c292; transform: scaleX(0); transform-origin: left; }
+.three-progress .is-current { color: #f2dab0; }
+.three-progress .is-current i::after, .three-progress .is-complete i::after { transform: scaleX(1); }
+.three-footer > p { color: #aab0a2; font-size: .75rem; letter-spacing: .15em; margin: 18px 0 0; }
+@media (min-width: 900px) {
+ .realm-panel-sticky { padding: 15svh 9vw 6svh; }
+ .realm-panel-content { width: 46%; }
+ .realm-panel-copy { margin-top: 6svh; }
+ .realm-panel-art { position: absolute; width: 42vw; height: 45svh; min-height: 0; right: 5vw; top: 30%; margin: 0; }
+ .realm-panel-life .realm-panel-art { top: 27%; height: 51svh; }
+ .realm-panel-depth .realm-panel-art { top: 24%; height: 52svh; width: 37vw; right: 8vw; }
+ .realm-panel-life .realm-panel-content, .realm-panel-depth .realm-panel-content { padding-top: 6svh; }
+ .three-heading-repeat { font-size: 2rem; }
+ .three-footer { width: 46%; }
+}
+@media (max-width: 420px) {
+ .realm-panel-sticky { padding: 88px 24px 28px; }
+ .three-heading h2 { font-size: 3.25rem; }
+ .realm-panel-copy { margin-top: 25px; }
+ .realm-panel-copy > p:last-child { font-size: .94rem; }
+ .realm-panel-copy h3 { font-size: 1.75rem; }
+ .realm-panel-art { height: 27svh; min-height: 170px; margin-top: 30px; }
+ .three-footer { padding-top: 35px; }
+}
+@supports (animation-timeline: view()) {
+ @media (prefers-reduced-motion: no-preference) {
+  .realm-panel { min-height: 165svh; view-timeline: --three-panel block; }
+  .realm-panel-sticky { position: sticky; top: 0; }
+  .realm-panel-art { animation: three-art linear both; animation-timeline: --three-panel; animation-range: entry 15% contain 80%; }
+  .realm-panel-backdrop { animation: three-backdrop linear both; animation-timeline: --three-panel; animation-range: cover; }
+  .realm-panel-copy { animation: three-copy ease-out both; animation-timeline: --three-panel; animation-range: entry 30% contain 20%; }
+  .three-progress .is-current i::after { animation: three-line linear both; animation-timeline: --three-panel; animation-range: contain 0% contain 100%; }
+ }
+}
+@keyframes three-art { from { opacity: .12; transform: translateY(35px) scale(.9); } 60%,to { opacity: 1; transform: none; } }
+@keyframes three-backdrop { from { transform: scale(1.03) translateY(2%); } to { transform: scale(1.12) translateY(-2%); } }
+@keyframes three-copy { from { opacity: .25; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+@keyframes three-line { from { transform: scaleX(0); } to { transform: scaleX(1); } }

@@ -1,0 +1,15 @@
+鸟形动画原图引用清单（替换前）
+目标旧图：assets/painting/bird.webp、assets/mobile/bird.webp
+实际内容：卷曲双翼、灰紫羽翼、正面鸟形；与 GIF 首帧和全部关键帧的形象一致。
+GIF 实际不透明黑底，旧图为透明底。
+共 10 处正式引用：
+html/realms/encounter.html:57:1383  ../../assets/mobile/bird.webp
+html/realms/encounter.html:57:1442  ../../assets/painting/bird.webp
+html/realms/encounter.html:80:86  ../../assets/mobile/bird.webp
+html/realms/encounter.html:80:127  ../../assets/painting/bird.webp
+html/realms/encounter.html:159:43  ../../assets/painting/bird.webp
+html/realms/human.html:56:2152  ../../assets/mobile/bird.webp
+html/realms/human.html:56:2211  ../../assets/painting/bird.webp
+html/realms/human.html:74:86  ../../assets/mobile/bird.webp
+html/realms/human.html:74:127  ../../assets/painting/bird.webp
+html/realms/human.html:140:43  ../../assets/painting/bird.webp

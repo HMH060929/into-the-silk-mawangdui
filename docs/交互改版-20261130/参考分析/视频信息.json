@@ -1,0 +1,56 @@
+[
+  {
+    "path": "reference\\videos\\01-问题1.mp4",
+    "duration": 8.91,
+    "size": [
+      2272,
+      1440
+    ],
+    "first_frame": "docs\\交互改版-20261130\\参考分析\\01-问题1-full-first.jpg"
+  },
+  {
+    "path": "reference\\videos\\02-示范1.mp4",
+    "duration": 9.73,
+    "size": [
+      2272,
+      1440
+    ],
+    "first_frame": "docs\\交互改版-20261130\\参考分析\\02-示范1-full-first.jpg"
+  },
+  {
+    "path": "reference\\videos\\03-问题2.mp4",
+    "duration": 10.58,
+    "size": [
+      2272,
+      1440
+    ],
+    "first_frame": "docs\\交互改版-20261130\\参考分析\\03-问题2-full-first.jpg"
+  },
+  {
+    "path": "reference\\videos\\04-示范2.mp4",
+    "duration": 12.43,
+    "size": [
+      2272,
+      1440
+    ],
+    "first_frame": "docs\\交互改版-20261130\\参考分析\\04-示范2-full-first.jpg"
+  },
+  {
+    "path": "reference\\videos\\05-五境内容.mp4",
+    "duration": 46.75,
+    "size": [
+      2272,
+      1440
+    ],
+    "first_frame": "docs\\交互改版-20261130\\参考分析\\05-五境内容-full-first.jpg"
+  },
+  {
+    "path": "assets\\第一境 2026-11-30 15-57-27.mp4",
+    "duration": 41.2,
+    "size": [
+      2272,
+      1440
+    ],
+    "first_frame": "docs\\交互改版-20261130\\参考分析\\第一境 2026-11-30 15-57-27-full-first.jpg"
+  }
+]

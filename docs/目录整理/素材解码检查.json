@@ -1,0 +1,402 @@
+{
+  "webp_decoded": 56,
+  "svg_xml_valid": true,
+  "woff2_signature_valid": true,
+  "audio_full_decode_exit_code": 0,
+  "audio_error": "",
+  "errors": [],
+  "images": [
+    {
+      "path": "assets/fh_part1_bg-Db812tz1.webp",
+      "size": [
+        5120,
+        1440
+      ]
+    },
+    {
+      "path": "assets/fh_part1_bg1-DZKVHInC.webp",
+      "size": [
+        4977,
+        1056
+      ]
+    },
+    {
+      "path": "assets/fh_part1_lw3-BDqJUJ3Z.webp",
+      "size": [
+        693,
+        534
+      ]
+    },
+    {
+      "path": "assets/fh_part1_lw4-BFxUKgky.webp",
+      "size": [
+        1437,
+        798
+      ]
+    },
+    {
+      "path": "assets/fh_part8_yun01-D78p76SP.webp",
+      "size": [
+        6447,
+        6062
+      ]
+    },
+    {
+      "path": "assets/fh_part8_yun02-BQu_L6bM.webp",
+      "size": [
+        697,
+        697
+      ]
+    },
+    {
+      "path": "assets/act2-corridor/curtain-left.webp",
+      "size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "assets/act2-corridor/curtain-right.webp",
+      "size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "assets/act2-corridor/offerings.webp",
+      "size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "assets/backgrounds/encounter-lakeshore.webp",
+      "size": [
+        941,
+        1672
+      ]
+    },
+    {
+      "path": "assets/backgrounds/gate.webp",
+      "size": [
+        941,
+        1672
+      ]
+    },
+    {
+      "path": "assets/backgrounds/heaven.webp",
+      "size": [
+        941,
+        1672
+      ]
+    },
+    {
+      "path": "assets/backgrounds/human.webp",
+      "size": [
+        940,
+        1672
+      ]
+    },
+    {
+      "path": "assets/backgrounds/intro.webp",
+      "size": [
+        941,
+        1672
+      ]
+    },
+    {
+      "path": "assets/backgrounds/paper-texture-cropped.webp",
+      "size": [
+        960,
+        1180
+      ]
+    },
+    {
+      "path": "assets/backgrounds/underworld.webp",
+      "size": [
+        941,
+        1672
+      ]
+    },
+    {
+      "path": "assets/encounter/envoys.webp",
+      "size": [
+        351,
+        263
+      ]
+    },
+    {
+      "path": "assets/encounter/xinzhui-maids.webp",
+      "size": [
+        567,
+        464
+      ]
+    },
+    {
+      "path": "assets/fullframe/crop-encounter.webp",
+      "size": [
+        454,
+        454
+      ]
+    },
+    {
+      "path": "assets/fullframe/crop-gate.webp",
+      "size": [
+        713,
+        353
+      ]
+    },
+    {
+      "path": "assets/fullframe/crop-heaven.webp",
+      "size": [
+        799,
+        219
+      ]
+    },
+    {
+      "path": "assets/fullframe/crop-human.webp",
+      "size": [
+        454,
+        235
+      ]
+    },
+    {
+      "path": "assets/fullframe/crop-underworld.webp",
+      "size": [
+        454,
+        252
+      ]
+    },
+    {
+      "path": "assets/fullframe/puzzle-encounter.webp",
+      "size": [
+        1080,
+        646
+      ]
+    },
+    {
+      "path": "assets/fullframe/puzzle-gate.webp",
+      "size": [
+        1080,
+        364
+      ]
+    },
+    {
+      "path": "assets/fullframe/puzzle-heaven.webp",
+      "size": [
+        1080,
+        220
+      ]
+    },
+    {
+      "path": "assets/fullframe/puzzle-human.webp",
+      "size": [
+        1080,
+        194
+      ]
+    },
+    {
+      "path": "assets/fullframe/puzzle-underworld.webp",
+      "size": [
+        1080,
+        257
+      ]
+    },
+    {
+      "path": "assets/fullframe/silk-linework.webp",
+      "size": [
+        1232,
+        1920
+      ]
+    },
+    {
+      "path": "assets/fullframe/silk-map.webp",
+      "size": [
+        1080,
+        1681
+      ]
+    },
+    {
+      "path": "assets/mobile/bird.webp",
+      "size": [
+        200,
+        81
+      ]
+    },
+    {
+      "path": "assets/mobile/cloud-back.webp",
+      "size": [
+        1200,
+        1128
+      ]
+    },
+    {
+      "path": "assets/mobile/earth.webp",
+      "size": [
+        700,
+        186
+      ]
+    },
+    {
+      "path": "assets/mobile/gate-left.webp",
+      "size": [
+        320,
+        304
+      ]
+    },
+    {
+      "path": "assets/mobile/gate-right.webp",
+      "size": [
+        320,
+        368
+      ]
+    },
+    {
+      "path": "assets/mobile/giant.webp",
+      "size": [
+        400,
+        595
+      ]
+    },
+    {
+      "path": "assets/mobile/rider-left.webp",
+      "size": [
+        220,
+        511
+      ]
+    },
+    {
+      "path": "assets/mobile/rider-right.webp",
+      "size": [
+        220,
+        448
+      ]
+    },
+    {
+      "path": "assets/mobile/shore.webp",
+      "size": [
+        1400,
+        297
+      ]
+    },
+    {
+      "path": "assets/painting/banquet.webp",
+      "size": [
+        639,
+        455
+      ]
+    },
+    {
+      "path": "assets/painting/beasts.webp",
+      "size": [
+        739,
+        382
+      ]
+    },
+    {
+      "path": "assets/painting/bird.webp",
+      "size": [
+        636,
+        256
+      ]
+    },
+    {
+      "path": "assets/painting/canopy.webp",
+      "size": [
+        751,
+        228
+      ]
+    },
+    {
+      "path": "assets/painting/deity.webp",
+      "size": [
+        785,
+        403
+      ]
+    },
+    {
+      "path": "assets/painting/dragons.webp",
+      "size": [
+        670,
+        465
+      ]
+    },
+    {
+      "path": "assets/painting/earth.webp",
+      "size": [
+        2439,
+        647
+      ]
+    },
+    {
+      "path": "assets/painting/fish.webp",
+      "size": [
+        681,
+        374
+      ]
+    },
+    {
+      "path": "assets/painting/gate-left.webp",
+      "size": [
+        1219,
+        1157
+      ]
+    },
+    {
+      "path": "assets/painting/gate-right.webp",
+      "size": [
+        1069,
+        1228
+      ]
+    },
+    {
+      "path": "assets/painting/giant.webp",
+      "size": [
+        572,
+        851
+      ]
+    },
+    {
+      "path": "assets/painting/moon.webp",
+      "size": [
+        485,
+        686
+      ]
+    },
+    {
+      "path": "assets/painting/rider-left.webp",
+      "size": [
+        865,
+        2009
+      ]
+    },
+    {
+      "path": "assets/painting/rider-right.webp",
+      "size": [
+        1052,
+        2142
+      ]
+    },
+    {
+      "path": "assets/painting/roof.webp",
+      "size": [
+        668,
+        451
+      ]
+    },
+    {
+      "path": "assets/painting/sun.webp",
+      "size": [
+        415,
+        704
+      ]
+    },
+    {
+      "path": "assets/painting/underworld.webp",
+      "size": [
+        709,
+        492
+      ]
+    }
+  ]
+}

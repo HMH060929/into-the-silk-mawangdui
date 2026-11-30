@@ -1,0 +1,21 @@
+{
+  "new": [
+    "css/three-realms.css",
+    "css/decode-gallery.css",
+    "css/exhibition-polish.css"
+  ],
+  "modified": [
+    "index.html",
+    "html/decode/giant-hands.html",
+    "html/decode/identify-xinzhui.html",
+    "html/decode/sun-bird.html",
+    "html/decode/twin-gates.html",
+    "html/decode/vessels.html",
+    "html/realms/encounter.html",
+    "html/realms/gate.html",
+    "html/realms/heaven.html",
+    "html/realms/human.html",
+    "html/realms/underworld.html"
+  ],
+  "unchanged_original_css": 21
+}

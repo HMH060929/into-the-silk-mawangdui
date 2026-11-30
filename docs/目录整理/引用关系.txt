@@ -1,0 +1,769 @@
+《一帛入梦》正式项目引用关系
+唯一根目录：D:\桌面C\交互课程\汉梦\马王堆网站最终版 - 修改
+所有下列路径均相对于正式根目录。
+
+HTML -> CSS
+html/decode/giant-hands.html
+  -> ../../css/decode.css
+  -> ../../css/decode-scenery.css
+  -> ../../css/ink-navigation.css
+  -> ../../css/journey.css
+  -> ../../css/soundscape.css
+  -> ../../css/exhibition-polish.css
+html/decode/identify-xinzhui.html
+  -> ../../css/decode.css
+  -> ../../css/decode-scenery.css
+  -> ../../css/ink-navigation.css
+  -> ../../css/journey.css
+  -> ../../css/soundscape.css
+  -> ../../css/exhibition-polish.css
+html/decode/sun-bird.html
+  -> ../../css/decode.css
+  -> ../../css/decode-scenery.css
+  -> ../../css/ink-navigation.css
+  -> ../../css/journey.css
+  -> ../../css/soundscape.css
+  -> ../../css/exhibition-polish.css
+html/decode/twin-gates.html
+  -> ../../css/decode.css
+  -> ../../css/decode-scenery.css
+  -> ../../css/ink-navigation.css
+  -> ../../css/journey.css
+  -> ../../css/soundscape.css
+  -> ../../css/exhibition-polish.css
+html/decode/vessels.html
+  -> ../../css/decode.css
+  -> ../../css/decode-scenery.css
+  -> ../../css/ink-navigation.css
+  -> ../../css/journey.css
+  -> ../../css/soundscape.css
+  -> ../../css/exhibition-polish.css
+html/realms/encounter.html
+  -> ../../css/story.css
+  -> ../../css/standalone.css
+  -> ../../css/focus-intro.css
+  -> ../../css/realm-coda.css
+  -> ../../css/realm-depth.css
+  -> ../../css/motion-polish.css
+  -> ../../css/realm-ink-entry.css
+  -> ../../css/ink-navigation.css?v=3
+  -> ../../css/realm-inspection.css?v=4
+  -> ../../css/realm-exploration.css
+  -> ../../css/realm-repair.css
+  -> ../../css/journey.css
+  -> ../../css/soundscape.css
+  -> ../../css/exhibition-polish.css
+html/realms/gate.html
+  -> ../../css/story.css
+  -> ../../css/standalone.css
+  -> ../../css/focus-intro.css
+  -> ../../css/realm-coda.css
+  -> ../../css/realm-depth.css
+  -> ../../css/motion-polish.css
+  -> ../../css/realm-ink-entry.css
+  -> ../../css/ink-navigation.css?v=3
+  -> ../../css/realm-inspection.css?v=4
+  -> ../../css/realm-exploration.css
+  -> ../../css/realm-repair.css
+  -> ../../css/journey.css
+  -> ../../css/soundscape.css
+  -> ../../css/exhibition-polish.css
+html/realms/heaven.html
+  -> ../../css/story.css
+  -> ../../css/standalone.css
+  -> ../../css/focus-intro.css
+  -> ../../css/realm-coda.css
+  -> ../../css/realm-depth.css
+  -> ../../css/motion-polish.css
+  -> ../../css/realm-ink-entry.css
+  -> ../../css/ink-navigation.css?v=3
+  -> ../../css/realm-inspection.css?v=4
+  -> ../../css/realm-exploration.css
+  -> ../../css/realm-repair.css
+  -> ../../css/journey.css
+  -> ../../css/soundscape.css
+  -> ../../css/exhibition-polish.css
+html/realms/human.html
+  -> ../../css/story.css
+  -> ../../css/standalone.css
+  -> ../../css/focus-intro.css
+  -> ../../css/realm-coda.css
+  -> ../../css/realm-depth.css
+  -> ../../css/motion-polish.css
+  -> ../../css/realm-ink-entry.css
+  -> ../../css/ink-navigation.css?v=3
+  -> ../../css/realm-inspection.css?v=4
+  -> ../../css/realm-exploration.css
+  -> ../../css/realm-repair.css
+  -> ../../css/journey.css
+  -> ../../css/soundscape.css
+  -> ../../css/exhibition-polish.css
+html/realms/underworld.html
+  -> ../../css/story.css
+  -> ../../css/standalone.css
+  -> ../../css/focus-intro.css
+  -> ../../css/realm-coda.css
+  -> ../../css/realm-depth.css
+  -> ../../css/motion-polish.css
+  -> ../../css/realm-ink-entry.css
+  -> ../../css/ink-navigation.css?v=3
+  -> ../../css/realm-inspection.css?v=4
+  -> ../../css/realm-exploration.css
+  -> ../../css/realm-repair.css
+  -> ../../css/journey.css
+  -> ../../css/soundscape.css
+  -> ../../css/exhibition-polish.css
+index.html
+  -> css/home.css
+  -> css/wheel.css
+  -> css/prologue-light.css
+  -> css/motion-polish.css
+  -> css/paper-surface.css?v=3
+  -> css/ink-navigation.css?v=3
+  -> css/silk-reveal.css?v=3
+  -> css/silk-puzzle.css
+  -> css/journey.css
+  -> css/soundscape.css
+  -> css/three-realms.css
+  -> css/decode-gallery.css
+  -> css/exhibition-polish.css
+打开网站.html
+
+CSS -> 图片、SVG、字体或导入的 CSS（去掉 URL 查询参数）
+css/decode-gallery.css
+  -> assets/fullframe/silk-map.webp
+css/decode-scenery.css
+  -> assets/backgrounds/encounter-lakeshore.webp
+  -> assets/backgrounds/gate.webp
+  -> assets/backgrounds/heaven.webp
+  -> assets/backgrounds/human.webp
+  -> assets/backgrounds/underworld.webp
+css/decode.css
+  -> fonts/painting-subset.woff2
+css/focus-intro.css
+  -> assets/backgrounds/encounter-lakeshore.webp
+  -> assets/fh_part8_yun02-BQu_L6bM.webp
+  -> assets/mobile/cloud-back.webp
+css/home.css
+  -> assets/backgrounds/heaven.webp
+  -> assets/backgrounds/intro.webp
+  -> fonts/painting-subset.woff2
+css/paper-surface.css
+  -> assets/backgrounds/paper-texture-cropped.webp
+  -> assets/fullframe/silk-map.webp
+css/prologue-light.css
+  -> assets/fullframe/silk-map.webp
+css/realm-ink-entry.css
+  -> assets/backgrounds/paper-texture-cropped.webp
+css/silk-reveal.css
+  -> assets/backgrounds/paper-texture-cropped.webp
+  -> assets/fullframe/silk-linework.webp
+  -> assets/fullframe/silk-map.webp
+css/standalone.css
+  -> assets/backgrounds/encounter-lakeshore.webp
+  -> assets/backgrounds/gate.webp
+  -> assets/backgrounds/heaven.webp
+  -> assets/backgrounds/human.webp
+  -> assets/backgrounds/underworld.webp
+css/story.css
+  -> assets/backgrounds/encounter-lakeshore.webp
+  -> assets/backgrounds/gate.webp
+  -> assets/backgrounds/heaven.webp
+  -> assets/backgrounds/human.webp
+  -> assets/backgrounds/intro.webp
+  -> assets/backgrounds/underworld.webp
+  -> assets/fh_part1_bg-Db812tz1.webp
+  -> fonts/painting-subset.woff2
+css/three-realms.css
+  -> assets/fullframe/silk-map.webp
+css/wheel.css
+  -> assets/backgrounds/encounter-lakeshore.webp
+  -> assets/backgrounds/gate.webp
+  -> assets/backgrounds/heaven.webp
+  -> assets/backgrounds/human.webp
+  -> assets/backgrounds/underworld.webp
+
+HTML -> 音频（音频由 audio 元素引用，不由 CSS 引用）
+html/decode/giant-hands.html -> assets/audio/silk-loop.m4a
+html/decode/identify-xinzhui.html -> assets/audio/silk-loop.m4a
+html/decode/sun-bird.html -> assets/audio/silk-loop.m4a
+html/decode/twin-gates.html -> assets/audio/silk-loop.m4a
+html/decode/vessels.html -> assets/audio/silk-loop.m4a
+html/realms/encounter.html -> assets/audio/silk-loop.m4a
+html/realms/gate.html -> assets/audio/silk-loop.m4a
+html/realms/heaven.html -> assets/audio/silk-loop.m4a
+html/realms/human.html -> assets/audio/silk-loop.m4a
+html/realms/underworld.html -> assets/audio/silk-loop.m4a
+index.html -> assets/audio/silk-loop.m4a
+
+全部引用（含页面链接及锚点）
+assets/wheel/cloud-rim.svg [svg:href] #cloud -> assets/wheel/cloud-rim.svg#cloud
+assets/wheel/cloud-rim.svg [svg:href] #cloud -> assets/wheel/cloud-rim.svg#cloud
+assets/wheel/cloud-rim.svg [svg:href] #cloud -> assets/wheel/cloud-rim.svg#cloud
+assets/wheel/cloud-rim.svg [svg:href] #cloud -> assets/wheel/cloud-rim.svg#cloud
+assets/wheel/cloud-rim.svg [svg:href] #cloud -> assets/wheel/cloud-rim.svg#cloud
+assets/wheel/cloud-rim.svg [svg:href] #cloud -> assets/wheel/cloud-rim.svg#cloud
+assets/wheel/cloud-rim.svg [svg:href] #cloud -> assets/wheel/cloud-rim.svg#cloud
+assets/wheel/cloud-rim.svg [svg:href] #cloud -> assets/wheel/cloud-rim.svg#cloud
+assets/wheel/cloud-rim.svg [svg:href] #cloud -> assets/wheel/cloud-rim.svg#cloud
+assets/wheel/cloud-rim.svg [svg:href] #cloud -> assets/wheel/cloud-rim.svg#cloud
+assets/wheel/cloud-rim.svg [svg:href] #cloud -> assets/wheel/cloud-rim.svg#cloud
+assets/wheel/cloud-rim.svg [svg:href] #cloud -> assets/wheel/cloud-rim.svg#cloud
+assets/wheel/cloud-rim.svg [svg:href] #cloud -> assets/wheel/cloud-rim.svg#cloud
+assets/wheel/cloud-rim.svg [svg:href] #cloud -> assets/wheel/cloud-rim.svg#cloud
+assets/wheel/cloud-rim.svg [svg:href] #cloud -> assets/wheel/cloud-rim.svg#cloud
+assets/wheel/cloud-rim.svg [svg:href] #cloud -> assets/wheel/cloud-rim.svg#cloud
+assets/wheel/cloud-rim.svg [svg:href] #cloud -> assets/wheel/cloud-rim.svg#cloud
+assets/wheel/cloud-rim.svg [svg:href] #cloud -> assets/wheel/cloud-rim.svg#cloud
+assets/wheel/cloud-rim.svg [svg:href] #cloud -> assets/wheel/cloud-rim.svg#cloud
+assets/wheel/cloud-rim.svg [svg:href] #cloud -> assets/wheel/cloud-rim.svg#cloud
+assets/wheel/cloud-rim.svg [svg:href] #cloud -> assets/wheel/cloud-rim.svg#cloud
+assets/wheel/cloud-rim.svg [svg:href] #cloud -> assets/wheel/cloud-rim.svg#cloud
+assets/wheel/cloud-rim.svg [svg:href] #cloud -> assets/wheel/cloud-rim.svg#cloud
+assets/wheel/cloud-rim.svg [svg:href] #cloud -> assets/wheel/cloud-rim.svg#cloud
+assets/wheel/cloud-rim.svg [svg:href] #cloud -> assets/wheel/cloud-rim.svg#cloud
+assets/wheel/cloud-rim.svg [svg:href] #cloud -> assets/wheel/cloud-rim.svg#cloud
+assets/wheel/cloud-rim.svg [svg:href] #cloud -> assets/wheel/cloud-rim.svg#cloud
+assets/wheel/cloud-rim.svg [svg:href] #cloud -> assets/wheel/cloud-rim.svg#cloud
+assets/wheel/cloud-rim.svg [svg:href] #cloud -> assets/wheel/cloud-rim.svg#cloud
+assets/wheel/cloud-rim.svg [svg:href] #cloud -> assets/wheel/cloud-rim.svg#cloud
+assets/wheel/cloud-rim.svg [svg:href] #cloud -> assets/wheel/cloud-rim.svg#cloud
+assets/wheel/cloud-rim.svg [svg:href] #cloud -> assets/wheel/cloud-rim.svg#cloud
+assets/wheel/cloud-rim.svg [svg:href] #cloud -> assets/wheel/cloud-rim.svg#cloud
+assets/wheel/cloud-rim.svg [svg:href] #cloud -> assets/wheel/cloud-rim.svg#cloud
+assets/wheel/cloud-rim.svg [svg:href] #cloud -> assets/wheel/cloud-rim.svg#cloud
+assets/wheel/cloud-rim.svg [svg:href] #cloud -> assets/wheel/cloud-rim.svg#cloud
+assets/wheel/cloud-rim.svg [svg:href] #cloud -> assets/wheel/cloud-rim.svg#cloud
+assets/wheel/cloud-rim.svg [svg:href] #cloud -> assets/wheel/cloud-rim.svg#cloud
+assets/wheel/cloud-rim.svg [svg:href] #cloud -> assets/wheel/cloud-rim.svg#cloud
+assets/wheel/cloud-rim.svg [svg:href] #cloud -> assets/wheel/cloud-rim.svg#cloud
+assets/wheel/cloud-rim.svg [css:url] #ground -> assets/wheel/cloud-rim.svg#ground
+assets/wheel/cloud-rim.svg [css:url] #silk -> assets/wheel/cloud-rim.svg#silk
+css/decode-gallery.css [css:url] ../assets/fullframe/silk-map.webp -> assets/fullframe/silk-map.webp
+css/decode-scenery.css [css:url] ../assets/backgrounds/heaven.webp -> assets/backgrounds/heaven.webp
+css/decode-scenery.css [css:url] ../assets/backgrounds/underworld.webp -> assets/backgrounds/underworld.webp
+css/decode-scenery.css [css:url] ../assets/backgrounds/gate.webp -> assets/backgrounds/gate.webp
+css/decode-scenery.css [css:url] ../assets/backgrounds/encounter-lakeshore.webp -> assets/backgrounds/encounter-lakeshore.webp
+css/decode-scenery.css [css:url] ../assets/backgrounds/human.webp -> assets/backgrounds/human.webp
+css/decode.css [css:url] ../fonts/painting-subset.woff2 -> fonts/painting-subset.woff2
+css/focus-intro.css [css:url] ../assets/backgrounds/encounter-lakeshore.webp -> assets/backgrounds/encounter-lakeshore.webp
+css/focus-intro.css [css:url] ../assets/mobile/cloud-back.webp -> assets/mobile/cloud-back.webp
+css/focus-intro.css [css:url] ../assets/fh_part8_yun02-BQu_L6bM.webp -> assets/fh_part8_yun02-BQu_L6bM.webp
+css/home.css [css:url] ../fonts/painting-subset.woff2 -> fonts/painting-subset.woff2
+css/home.css [css:url] ../assets/backgrounds/intro.webp -> assets/backgrounds/intro.webp
+css/home.css [css:url] ../assets/backgrounds/intro.webp -> assets/backgrounds/intro.webp
+css/home.css [css:url] ../assets/backgrounds/heaven.webp -> assets/backgrounds/heaven.webp
+css/paper-surface.css [css:url] ../assets/fullframe/silk-map.webp -> assets/fullframe/silk-map.webp
+css/paper-surface.css [css:url] ../assets/backgrounds/paper-texture-cropped.webp -> assets/backgrounds/paper-texture-cropped.webp
+css/paper-surface.css [css:url] ../assets/backgrounds/paper-texture-cropped.webp -> assets/backgrounds/paper-texture-cropped.webp
+css/prologue-light.css [css:url] ../assets/fullframe/silk-map.webp -> assets/fullframe/silk-map.webp
+css/realm-ink-entry.css [css:url] ../assets/backgrounds/paper-texture-cropped.webp -> assets/backgrounds/paper-texture-cropped.webp
+css/silk-reveal.css [css:url] ../assets/backgrounds/paper-texture-cropped.webp -> assets/backgrounds/paper-texture-cropped.webp
+css/silk-reveal.css [css:url] ../assets/fullframe/silk-map.webp -> assets/fullframe/silk-map.webp
+css/silk-reveal.css [css:url] ../assets/fullframe/silk-linework.webp -> assets/fullframe/silk-linework.webp
+css/standalone.css [css:url] ../assets/backgrounds/encounter-lakeshore.webp -> assets/backgrounds/encounter-lakeshore.webp
+css/standalone.css [css:url] ../assets/backgrounds/human.webp -> assets/backgrounds/human.webp
+css/standalone.css [css:url] ../assets/backgrounds/underworld.webp -> assets/backgrounds/underworld.webp
+css/standalone.css [css:url] ../assets/backgrounds/gate.webp -> assets/backgrounds/gate.webp
+css/standalone.css [css:url] ../assets/backgrounds/heaven.webp -> assets/backgrounds/heaven.webp
+css/story.css [css:url] ../fonts/painting-subset.woff2 -> fonts/painting-subset.woff2
+css/story.css [css:url] ../assets/fh_part1_bg-Db812tz1.webp -> assets/fh_part1_bg-Db812tz1.webp
+css/story.css [css:url] ../assets/fh_part1_bg-Db812tz1.webp -> assets/fh_part1_bg-Db812tz1.webp
+css/story.css [css:url] ../assets/backgrounds/intro.webp -> assets/backgrounds/intro.webp
+css/story.css [css:url] ../assets/backgrounds/encounter-lakeshore.webp -> assets/backgrounds/encounter-lakeshore.webp
+css/story.css [css:url] ../assets/backgrounds/human.webp -> assets/backgrounds/human.webp
+css/story.css [css:url] ../assets/backgrounds/underworld.webp -> assets/backgrounds/underworld.webp
+css/story.css [css:url] ../assets/backgrounds/gate.webp -> assets/backgrounds/gate.webp
+css/story.css [css:url] ../assets/backgrounds/heaven.webp -> assets/backgrounds/heaven.webp
+css/story.css [css:url] ../assets/backgrounds/intro.webp -> assets/backgrounds/intro.webp
+css/story.css [css:url] ../assets/backgrounds/encounter-lakeshore.webp -> assets/backgrounds/encounter-lakeshore.webp
+css/story.css [css:url] ../assets/backgrounds/human.webp -> assets/backgrounds/human.webp
+css/story.css [css:url] ../assets/backgrounds/underworld.webp -> assets/backgrounds/underworld.webp
+css/story.css [css:url] ../assets/backgrounds/gate.webp -> assets/backgrounds/gate.webp
+css/story.css [css:url] ../assets/backgrounds/heaven.webp -> assets/backgrounds/heaven.webp
+css/story.css [css:url] ../assets/backgrounds/intro.webp -> assets/backgrounds/intro.webp
+css/story.css [css:url] ../assets/backgrounds/encounter-lakeshore.webp -> assets/backgrounds/encounter-lakeshore.webp
+css/story.css [css:url] ../assets/backgrounds/human.webp -> assets/backgrounds/human.webp
+css/story.css [css:url] ../assets/backgrounds/underworld.webp -> assets/backgrounds/underworld.webp
+css/story.css [css:url] ../assets/backgrounds/gate.webp -> assets/backgrounds/gate.webp
+css/story.css [css:url] ../assets/backgrounds/heaven.webp -> assets/backgrounds/heaven.webp
+css/three-realms.css [css:url] ../assets/fullframe/silk-map.webp -> assets/fullframe/silk-map.webp
+css/wheel.css [css:url] ../assets/backgrounds/encounter-lakeshore.webp -> assets/backgrounds/encounter-lakeshore.webp
+css/wheel.css [css:url] ../assets/backgrounds/encounter-lakeshore.webp -> assets/backgrounds/encounter-lakeshore.webp
+css/wheel.css [css:url] ../assets/backgrounds/human.webp -> assets/backgrounds/human.webp
+css/wheel.css [css:url] ../assets/backgrounds/underworld.webp -> assets/backgrounds/underworld.webp
+css/wheel.css [css:url] ../assets/backgrounds/gate.webp -> assets/backgrounds/gate.webp
+css/wheel.css [css:url] ../assets/backgrounds/heaven.webp -> assets/backgrounds/heaven.webp
+html/decode/giant-hands.html [link:href] ../../css/decode.css -> css/decode.css
+html/decode/giant-hands.html [link:href] ../../css/decode-scenery.css -> css/decode-scenery.css
+html/decode/giant-hands.html [link:href] ../../css/ink-navigation.css -> css/ink-navigation.css
+html/decode/giant-hands.html [link:href] ../../css/journey.css -> css/journey.css
+html/decode/giant-hands.html [link:href] ../../css/soundscape.css -> css/soundscape.css
+html/decode/giant-hands.html [link:href] ../../css/exhibition-polish.css -> css/exhibition-polish.css
+html/decode/giant-hands.html [audio:src] ../../assets/audio/silk-loop.m4a -> assets/audio/silk-loop.m4a
+html/decode/giant-hands.html [a:href] ../../index.html#decode-q2 -> index.html#decode-q2
+html/decode/giant-hands.html [a:href] ../../index.html -> index.html
+html/decode/giant-hands.html [img:src] ../../assets/fullframe/silk-map.webp -> assets/fullframe/silk-map.webp
+html/decode/giant-hands.html [img:src] ../../assets/painting/giant.webp -> assets/painting/giant.webp
+html/decode/giant-hands.html [img:src] ../../assets/painting/earth.webp -> assets/painting/earth.webp
+html/decode/giant-hands.html [img:src] ../../assets/fullframe/silk-map.webp -> assets/fullframe/silk-map.webp
+html/decode/giant-hands.html [a:href] ../../index.html#decode-q2 -> index.html#decode-q2
+html/decode/giant-hands.html [a:href] ../realms/underworld.html#underworld-location -> html/realms/underworld.html#underworld-location
+html/decode/identify-xinzhui.html [link:href] ../../css/decode.css -> css/decode.css
+html/decode/identify-xinzhui.html [link:href] ../../css/decode-scenery.css -> css/decode-scenery.css
+html/decode/identify-xinzhui.html [link:href] ../../css/ink-navigation.css -> css/ink-navigation.css
+html/decode/identify-xinzhui.html [link:href] ../../css/journey.css -> css/journey.css
+html/decode/identify-xinzhui.html [link:href] ../../css/soundscape.css -> css/soundscape.css
+html/decode/identify-xinzhui.html [link:href] ../../css/exhibition-polish.css -> css/exhibition-polish.css
+html/decode/identify-xinzhui.html [audio:src] ../../assets/audio/silk-loop.m4a -> assets/audio/silk-loop.m4a
+html/decode/identify-xinzhui.html [a:href] ../../index.html#decode-q4 -> index.html#decode-q4
+html/decode/identify-xinzhui.html [a:href] ../../index.html -> index.html
+html/decode/identify-xinzhui.html [img:src] ../../assets/fullframe/silk-map.webp -> assets/fullframe/silk-map.webp
+html/decode/identify-xinzhui.html [img:src] ../../assets/encounter/xinzhui-maids.webp -> assets/encounter/xinzhui-maids.webp
+html/decode/identify-xinzhui.html [img:src] ../../assets/fullframe/silk-map.webp -> assets/fullframe/silk-map.webp
+html/decode/identify-xinzhui.html [a:href] ../../index.html#decode-q4 -> index.html#decode-q4
+html/decode/identify-xinzhui.html [a:href] ../realms/encounter.html#encounter-location -> html/realms/encounter.html#encounter-location
+html/decode/sun-bird.html [link:href] ../../css/decode.css -> css/decode.css
+html/decode/sun-bird.html [link:href] ../../css/decode-scenery.css -> css/decode-scenery.css
+html/decode/sun-bird.html [link:href] ../../css/ink-navigation.css -> css/ink-navigation.css
+html/decode/sun-bird.html [link:href] ../../css/journey.css -> css/journey.css
+html/decode/sun-bird.html [link:href] ../../css/soundscape.css -> css/soundscape.css
+html/decode/sun-bird.html [link:href] ../../css/exhibition-polish.css -> css/exhibition-polish.css
+html/decode/sun-bird.html [audio:src] ../../assets/audio/silk-loop.m4a -> assets/audio/silk-loop.m4a
+html/decode/sun-bird.html [a:href] ../../index.html#decode-q1 -> index.html#decode-q1
+html/decode/sun-bird.html [a:href] ../../index.html -> index.html
+html/decode/sun-bird.html [img:src] ../../assets/fullframe/silk-map.webp -> assets/fullframe/silk-map.webp
+html/decode/sun-bird.html [img:src] ../../assets/painting/sun.webp -> assets/painting/sun.webp
+html/decode/sun-bird.html [img:src] ../../assets/painting/moon.webp -> assets/painting/moon.webp
+html/decode/sun-bird.html [img:src] ../../assets/fullframe/silk-map.webp -> assets/fullframe/silk-map.webp
+html/decode/sun-bird.html [a:href] ../../index.html#decode-q1 -> index.html#decode-q1
+html/decode/sun-bird.html [a:href] ../realms/heaven.html#heaven-location -> html/realms/heaven.html#heaven-location
+html/decode/twin-gates.html [link:href] ../../css/decode.css -> css/decode.css
+html/decode/twin-gates.html [link:href] ../../css/decode-scenery.css -> css/decode-scenery.css
+html/decode/twin-gates.html [link:href] ../../css/ink-navigation.css -> css/ink-navigation.css
+html/decode/twin-gates.html [link:href] ../../css/journey.css -> css/journey.css
+html/decode/twin-gates.html [link:href] ../../css/soundscape.css -> css/soundscape.css
+html/decode/twin-gates.html [link:href] ../../css/exhibition-polish.css -> css/exhibition-polish.css
+html/decode/twin-gates.html [audio:src] ../../assets/audio/silk-loop.m4a -> assets/audio/silk-loop.m4a
+html/decode/twin-gates.html [a:href] ../../index.html#decode-q3 -> index.html#decode-q3
+html/decode/twin-gates.html [a:href] ../../index.html -> index.html
+html/decode/twin-gates.html [img:src] ../../assets/fullframe/silk-map.webp -> assets/fullframe/silk-map.webp
+html/decode/twin-gates.html [img:src] ../../assets/painting/gate-left.webp -> assets/painting/gate-left.webp
+html/decode/twin-gates.html [img:src] ../../assets/painting/gate-right.webp -> assets/painting/gate-right.webp
+html/decode/twin-gates.html [img:src] ../../assets/fullframe/silk-map.webp -> assets/fullframe/silk-map.webp
+html/decode/twin-gates.html [a:href] ../../index.html#decode-q3 -> index.html#decode-q3
+html/decode/twin-gates.html [a:href] ../realms/gate.html#gate-location -> html/realms/gate.html#gate-location
+html/decode/vessels.html [link:href] ../../css/decode.css -> css/decode.css
+html/decode/vessels.html [link:href] ../../css/decode-scenery.css -> css/decode-scenery.css
+html/decode/vessels.html [link:href] ../../css/ink-navigation.css -> css/ink-navigation.css
+html/decode/vessels.html [link:href] ../../css/journey.css -> css/journey.css
+html/decode/vessels.html [link:href] ../../css/soundscape.css -> css/soundscape.css
+html/decode/vessels.html [link:href] ../../css/exhibition-polish.css -> css/exhibition-polish.css
+html/decode/vessels.html [audio:src] ../../assets/audio/silk-loop.m4a -> assets/audio/silk-loop.m4a
+html/decode/vessels.html [a:href] ../../index.html#decode-q5 -> index.html#decode-q5
+html/decode/vessels.html [a:href] ../../index.html -> index.html
+html/decode/vessels.html [img:src] ../../assets/fullframe/silk-map.webp -> assets/fullframe/silk-map.webp
+html/decode/vessels.html [img:src] ../../assets/painting/banquet.webp -> assets/painting/banquet.webp
+html/decode/vessels.html [img:src] ../../assets/fullframe/silk-map.webp -> assets/fullframe/silk-map.webp
+html/decode/vessels.html [a:href] ../../index.html#decode-q5 -> index.html#decode-q5
+html/decode/vessels.html [a:href] ../realms/human.html#human-location -> html/realms/human.html#human-location
+html/realms/encounter.html [link:href] ../../css/story.css -> css/story.css
+html/realms/encounter.html [link:href] ../../css/standalone.css -> css/standalone.css
+html/realms/encounter.html [link:href] ../../css/focus-intro.css -> css/focus-intro.css
+html/realms/encounter.html [link:href] ../../css/realm-coda.css -> css/realm-coda.css
+html/realms/encounter.html [link:href] ../../css/realm-depth.css -> css/realm-depth.css
+html/realms/encounter.html [link:href] ../../css/motion-polish.css -> css/motion-polish.css
+html/realms/encounter.html [link:href] ../../css/realm-ink-entry.css -> css/realm-ink-entry.css
+html/realms/encounter.html [link:href] ../../css/ink-navigation.css?v=3 -> css/ink-navigation.css
+html/realms/encounter.html [link:href] ../../css/realm-inspection.css?v=4 -> css/realm-inspection.css
+html/realms/encounter.html [link:href] ../../css/realm-exploration.css -> css/realm-exploration.css
+html/realms/encounter.html [link:href] ../../css/realm-repair.css -> css/realm-repair.css
+html/realms/encounter.html [link:href] ../../css/journey.css -> css/journey.css
+html/realms/encounter.html [link:href] ../../css/soundscape.css -> css/soundscape.css
+html/realms/encounter.html [link:href] ../../css/exhibition-polish.css -> css/exhibition-polish.css
+html/realms/encounter.html [audio:src] ../../assets/audio/silk-loop.m4a -> assets/audio/silk-loop.m4a
+html/realms/encounter.html [a:href] ../../index.html -> index.html
+html/realms/encounter.html [a:href] ../../index.html#realm-encounter -> index.html#realm-encounter
+html/realms/encounter.html [img:src] ../../assets/fullframe/silk-map.webp -> assets/fullframe/silk-map.webp
+html/realms/encounter.html [a:href] #encounter -> html/realms/encounter.html#encounter
+html/realms/encounter.html [a:href] #encounter-location -> html/realms/encounter.html#encounter-location
+html/realms/encounter.html [a:href] #encounter-repair -> html/realms/encounter.html#encounter-repair
+html/realms/encounter.html [img:src] ../../assets/painting/canopy.webp -> assets/painting/canopy.webp
+html/realms/encounter.html [srcset] ../../assets/mobile/bird.webp -> assets/mobile/bird.webp
+html/realms/encounter.html [img:src] ../../assets/painting/bird.webp -> assets/painting/bird.webp
+html/realms/encounter.html [img:src] ../../assets/encounter/envoys.webp -> assets/encounter/envoys.webp
+html/realms/encounter.html [img:src] ../../assets/encounter/xinzhui-maids.webp -> assets/encounter/xinzhui-maids.webp
+html/realms/encounter.html [srcset] ../../assets/mobile/cloud-back.webp -> assets/mobile/cloud-back.webp
+html/realms/encounter.html [img:src] ../../assets/fh_part8_yun01-D78p76SP.webp -> assets/fh_part8_yun01-D78p76SP.webp
+html/realms/encounter.html [img:src] ../../assets/fh_part8_yun02-BQu_L6bM.webp -> assets/fh_part8_yun02-BQu_L6bM.webp
+html/realms/encounter.html [img:src] ../../assets/fh_part1_lw3-BDqJUJ3Z.webp -> assets/fh_part1_lw3-BDqJUJ3Z.webp
+html/realms/encounter.html [img:src] ../../assets/fh_part1_lw4-BFxUKgky.webp -> assets/fh_part1_lw4-BFxUKgky.webp
+html/realms/encounter.html [srcset] ../../assets/mobile/shore.webp -> assets/mobile/shore.webp
+html/realms/encounter.html [img:src] ../../assets/fh_part1_bg1-DZKVHInC.webp -> assets/fh_part1_bg1-DZKVHInC.webp
+html/realms/encounter.html [img:src] ../../assets/encounter/xinzhui-maids.webp -> assets/encounter/xinzhui-maids.webp
+html/realms/encounter.html [a:href] #encounter-object-1 -> html/realms/encounter.html#encounter-object-1
+html/realms/encounter.html [img:src] ../../assets/encounter/envoys.webp -> assets/encounter/envoys.webp
+html/realms/encounter.html [a:href] #encounter-object-2 -> html/realms/encounter.html#encounter-object-2
+html/realms/encounter.html [img:src] ../../assets/painting/canopy.webp -> assets/painting/canopy.webp
+html/realms/encounter.html [a:href] #encounter-object-3 -> html/realms/encounter.html#encounter-object-3
+html/realms/encounter.html [srcset] ../../assets/mobile/bird.webp -> assets/mobile/bird.webp
+html/realms/encounter.html [img:src] ../../assets/painting/bird.webp -> assets/painting/bird.webp
+html/realms/encounter.html [a:href] #encounter-object-4 -> html/realms/encounter.html#encounter-object-4
+html/realms/encounter.html [img:src] ../../assets/fullframe/silk-map.webp -> assets/fullframe/silk-map.webp
+html/realms/encounter.html [img:src] ../../assets/fullframe/crop-encounter.webp -> assets/fullframe/crop-encounter.webp
+html/realms/encounter.html [img:src] ../../assets/encounter/xinzhui-maids.webp -> assets/encounter/xinzhui-maids.webp
+html/realms/encounter.html [img:src] ../../assets/encounter/envoys.webp -> assets/encounter/envoys.webp
+html/realms/encounter.html [img:src] ../../assets/painting/canopy.webp -> assets/painting/canopy.webp
+html/realms/encounter.html [img:src] ../../assets/painting/bird.webp -> assets/painting/bird.webp
+html/realms/encounter.html [img:src] ../../assets/encounter/xinzhui-maids.webp -> assets/encounter/xinzhui-maids.webp
+html/realms/encounter.html [img:src] ../../assets/encounter/xinzhui-maids.webp -> assets/encounter/xinzhui-maids.webp
+html/realms/encounter.html [img:src] ../../assets/encounter/envoys.webp -> assets/encounter/envoys.webp
+html/realms/encounter.html [img:src] ../../assets/painting/canopy.webp -> assets/painting/canopy.webp
+html/realms/encounter.html [img:src] ../../assets/encounter/xinzhui-maids.webp -> assets/encounter/xinzhui-maids.webp
+html/realms/encounter.html [a:href] #encounter-repair -> html/realms/encounter.html#encounter-repair
+html/realms/encounter.html [img:src] ../../assets/encounter/xinzhui-maids.webp -> assets/encounter/xinzhui-maids.webp
+html/realms/encounter.html [img:src] ../../assets/encounter/envoys.webp -> assets/encounter/envoys.webp
+html/realms/encounter.html [img:src] ../../assets/painting/canopy.webp -> assets/painting/canopy.webp
+html/realms/encounter.html [img:src] ../../assets/encounter/envoys.webp -> assets/encounter/envoys.webp
+html/realms/encounter.html [img:src] ../../assets/encounter/xinzhui-maids.webp -> assets/encounter/xinzhui-maids.webp
+html/realms/encounter.html [img:src] ../../assets/fullframe/puzzle-encounter.webp -> assets/fullframe/puzzle-encounter.webp
+html/realms/encounter.html [a:href] ../../index.html#puzzle-from-encounter -> index.html#puzzle-from-encounter
+html/realms/encounter.html [a:href] human.html -> html/realms/human.html
+html/realms/gate.html [link:href] ../../css/story.css -> css/story.css
+html/realms/gate.html [link:href] ../../css/standalone.css -> css/standalone.css
+html/realms/gate.html [link:href] ../../css/focus-intro.css -> css/focus-intro.css
+html/realms/gate.html [link:href] ../../css/realm-coda.css -> css/realm-coda.css
+html/realms/gate.html [link:href] ../../css/realm-depth.css -> css/realm-depth.css
+html/realms/gate.html [link:href] ../../css/motion-polish.css -> css/motion-polish.css
+html/realms/gate.html [link:href] ../../css/realm-ink-entry.css -> css/realm-ink-entry.css
+html/realms/gate.html [link:href] ../../css/ink-navigation.css?v=3 -> css/ink-navigation.css
+html/realms/gate.html [link:href] ../../css/realm-inspection.css?v=4 -> css/realm-inspection.css
+html/realms/gate.html [link:href] ../../css/realm-exploration.css -> css/realm-exploration.css
+html/realms/gate.html [link:href] ../../css/realm-repair.css -> css/realm-repair.css
+html/realms/gate.html [link:href] ../../css/journey.css -> css/journey.css
+html/realms/gate.html [link:href] ../../css/soundscape.css -> css/soundscape.css
+html/realms/gate.html [link:href] ../../css/exhibition-polish.css -> css/exhibition-polish.css
+html/realms/gate.html [audio:src] ../../assets/audio/silk-loop.m4a -> assets/audio/silk-loop.m4a
+html/realms/gate.html [a:href] ../../index.html -> index.html
+html/realms/gate.html [a:href] ../../index.html#realm-gate -> index.html#realm-gate
+html/realms/gate.html [img:src] ../../assets/fullframe/silk-map.webp -> assets/fullframe/silk-map.webp
+html/realms/gate.html [a:href] #gate -> html/realms/gate.html#gate
+html/realms/gate.html [a:href] #gate-location -> html/realms/gate.html#gate-location
+html/realms/gate.html [a:href] #gate-repair -> html/realms/gate.html#gate-repair
+html/realms/gate.html [srcset] ../../assets/fullframe/silk-map.webp -> assets/fullframe/silk-map.webp
+html/realms/gate.html [img:src] ../../assets/fullframe/silk-map.webp -> assets/fullframe/silk-map.webp
+html/realms/gate.html [img:src] ../../assets/painting/dragons.webp -> assets/painting/dragons.webp
+html/realms/gate.html [srcset] ../../assets/mobile/gate-left.webp -> assets/mobile/gate-left.webp
+html/realms/gate.html [img:src] ../../assets/painting/gate-left.webp -> assets/painting/gate-left.webp
+html/realms/gate.html [srcset] ../../assets/mobile/gate-right.webp -> assets/mobile/gate-right.webp
+html/realms/gate.html [img:src] ../../assets/painting/gate-right.webp -> assets/painting/gate-right.webp
+html/realms/gate.html [srcset] ../../assets/mobile/rider-left.webp -> assets/mobile/rider-left.webp
+html/realms/gate.html [img:src] ../../assets/painting/rider-left.webp -> assets/painting/rider-left.webp
+html/realms/gate.html [srcset] ../../assets/mobile/rider-right.webp -> assets/mobile/rider-right.webp
+html/realms/gate.html [img:src] ../../assets/painting/rider-right.webp -> assets/painting/rider-right.webp
+html/realms/gate.html [srcset] ../../assets/mobile/cloud-back.webp -> assets/mobile/cloud-back.webp
+html/realms/gate.html [img:src] ../../assets/fh_part8_yun01-D78p76SP.webp -> assets/fh_part8_yun01-D78p76SP.webp
+html/realms/gate.html [img:src] ../../assets/fh_part8_yun02-BQu_L6bM.webp -> assets/fh_part8_yun02-BQu_L6bM.webp
+html/realms/gate.html [srcset] ../../assets/mobile/gate-left.webp -> assets/mobile/gate-left.webp
+html/realms/gate.html [img:src] ../../assets/painting/gate-left.webp -> assets/painting/gate-left.webp
+html/realms/gate.html [a:href] #gate-object-1 -> html/realms/gate.html#gate-object-1
+html/realms/gate.html [srcset] ../../assets/mobile/gate-right.webp -> assets/mobile/gate-right.webp
+html/realms/gate.html [img:src] ../../assets/painting/gate-right.webp -> assets/painting/gate-right.webp
+html/realms/gate.html [a:href] #gate-object-2 -> html/realms/gate.html#gate-object-2
+html/realms/gate.html [img:src] ../../assets/painting/dragons.webp -> assets/painting/dragons.webp
+html/realms/gate.html [a:href] #gate-object-3 -> html/realms/gate.html#gate-object-3
+html/realms/gate.html [srcset] ../../assets/mobile/rider-left.webp -> assets/mobile/rider-left.webp
+html/realms/gate.html [img:src] ../../assets/painting/rider-left.webp -> assets/painting/rider-left.webp
+html/realms/gate.html [a:href] #gate-object-4 -> html/realms/gate.html#gate-object-4
+html/realms/gate.html [srcset] ../../assets/mobile/rider-right.webp -> assets/mobile/rider-right.webp
+html/realms/gate.html [img:src] ../../assets/painting/rider-right.webp -> assets/painting/rider-right.webp
+html/realms/gate.html [a:href] #gate-object-5 -> html/realms/gate.html#gate-object-5
+html/realms/gate.html [img:src] ../../assets/fullframe/silk-map.webp -> assets/fullframe/silk-map.webp
+html/realms/gate.html [img:src] ../../assets/fullframe/crop-gate.webp -> assets/fullframe/crop-gate.webp
+html/realms/gate.html [img:src] ../../assets/painting/gate-left.webp -> assets/painting/gate-left.webp
+html/realms/gate.html [img:src] ../../assets/painting/gate-right.webp -> assets/painting/gate-right.webp
+html/realms/gate.html [img:src] ../../assets/painting/dragons.webp -> assets/painting/dragons.webp
+html/realms/gate.html [img:src] ../../assets/painting/rider-left.webp -> assets/painting/rider-left.webp
+html/realms/gate.html [img:src] ../../assets/painting/rider-right.webp -> assets/painting/rider-right.webp
+html/realms/gate.html [img:src] ../../assets/painting/dragons.webp -> assets/painting/dragons.webp
+html/realms/gate.html [img:src] ../../assets/fh_part8_yun01-D78p76SP.webp -> assets/fh_part8_yun01-D78p76SP.webp
+html/realms/gate.html [img:src] ../../assets/painting/gate-right.webp -> assets/painting/gate-right.webp
+html/realms/gate.html [img:src] ../../assets/painting/gate-left.webp -> assets/painting/gate-left.webp
+html/realms/gate.html [img:src] ../../assets/painting/gate-left.webp -> assets/painting/gate-left.webp
+html/realms/gate.html [a:href] #gate-repair -> html/realms/gate.html#gate-repair
+html/realms/gate.html [img:src] ../../assets/painting/gate-left.webp -> assets/painting/gate-left.webp
+html/realms/gate.html [img:src] ../../assets/painting/gate-right.webp -> assets/painting/gate-right.webp
+html/realms/gate.html [img:src] ../../assets/fullframe/puzzle-gate.webp -> assets/fullframe/puzzle-gate.webp
+html/realms/gate.html [a:href] ../../index.html#puzzle-from-gate -> index.html#puzzle-from-gate
+html/realms/gate.html [a:href] heaven.html -> html/realms/heaven.html
+html/realms/heaven.html [link:href] ../../css/story.css -> css/story.css
+html/realms/heaven.html [link:href] ../../css/standalone.css -> css/standalone.css
+html/realms/heaven.html [link:href] ../../css/focus-intro.css -> css/focus-intro.css
+html/realms/heaven.html [link:href] ../../css/realm-coda.css -> css/realm-coda.css
+html/realms/heaven.html [link:href] ../../css/realm-depth.css -> css/realm-depth.css
+html/realms/heaven.html [link:href] ../../css/motion-polish.css -> css/motion-polish.css
+html/realms/heaven.html [link:href] ../../css/realm-ink-entry.css -> css/realm-ink-entry.css
+html/realms/heaven.html [link:href] ../../css/ink-navigation.css?v=3 -> css/ink-navigation.css
+html/realms/heaven.html [link:href] ../../css/realm-inspection.css?v=4 -> css/realm-inspection.css
+html/realms/heaven.html [link:href] ../../css/realm-exploration.css -> css/realm-exploration.css
+html/realms/heaven.html [link:href] ../../css/realm-repair.css -> css/realm-repair.css
+html/realms/heaven.html [link:href] ../../css/journey.css -> css/journey.css
+html/realms/heaven.html [link:href] ../../css/soundscape.css -> css/soundscape.css
+html/realms/heaven.html [link:href] ../../css/exhibition-polish.css -> css/exhibition-polish.css
+html/realms/heaven.html [audio:src] ../../assets/audio/silk-loop.m4a -> assets/audio/silk-loop.m4a
+html/realms/heaven.html [a:href] ../../index.html -> index.html
+html/realms/heaven.html [a:href] ../../index.html#realm-heaven -> index.html#realm-heaven
+html/realms/heaven.html [img:src] ../../assets/fullframe/silk-map.webp -> assets/fullframe/silk-map.webp
+html/realms/heaven.html [a:href] #heaven -> html/realms/heaven.html#heaven
+html/realms/heaven.html [a:href] #heaven-location -> html/realms/heaven.html#heaven-location
+html/realms/heaven.html [a:href] #heaven-repair -> html/realms/heaven.html#heaven-repair
+html/realms/heaven.html [srcset] ../../assets/fullframe/silk-map.webp -> assets/fullframe/silk-map.webp
+html/realms/heaven.html [img:src] ../../assets/fullframe/silk-map.webp -> assets/fullframe/silk-map.webp
+html/realms/heaven.html [img:src] ../../assets/painting/sun.webp -> assets/painting/sun.webp
+html/realms/heaven.html [img:src] ../../assets/painting/moon.webp -> assets/painting/moon.webp
+html/realms/heaven.html [img:src] ../../assets/painting/deity.webp -> assets/painting/deity.webp
+html/realms/heaven.html [srcset] ../../assets/mobile/cloud-back.webp -> assets/mobile/cloud-back.webp
+html/realms/heaven.html [img:src] ../../assets/fh_part8_yun01-D78p76SP.webp -> assets/fh_part8_yun01-D78p76SP.webp
+html/realms/heaven.html [img:src] ../../assets/fh_part8_yun02-BQu_L6bM.webp -> assets/fh_part8_yun02-BQu_L6bM.webp
+html/realms/heaven.html [img:src] ../../assets/painting/sun.webp -> assets/painting/sun.webp
+html/realms/heaven.html [a:href] #heaven-object-1 -> html/realms/heaven.html#heaven-object-1
+html/realms/heaven.html [img:src] ../../assets/painting/moon.webp -> assets/painting/moon.webp
+html/realms/heaven.html [a:href] #heaven-object-2 -> html/realms/heaven.html#heaven-object-2
+html/realms/heaven.html [img:src] ../../assets/painting/deity.webp -> assets/painting/deity.webp
+html/realms/heaven.html [a:href] #heaven-object-3 -> html/realms/heaven.html#heaven-object-3
+html/realms/heaven.html [img:src] ../../assets/fullframe/silk-map.webp -> assets/fullframe/silk-map.webp
+html/realms/heaven.html [img:src] ../../assets/fullframe/crop-heaven.webp -> assets/fullframe/crop-heaven.webp
+html/realms/heaven.html [img:src] ../../assets/painting/sun.webp -> assets/painting/sun.webp
+html/realms/heaven.html [img:src] ../../assets/painting/moon.webp -> assets/painting/moon.webp
+html/realms/heaven.html [img:src] ../../assets/painting/deity.webp -> assets/painting/deity.webp
+html/realms/heaven.html [img:src] ../../assets/painting/sun.webp -> assets/painting/sun.webp
+html/realms/heaven.html [img:src] ../../assets/painting/sun.webp -> assets/painting/sun.webp
+html/realms/heaven.html [img:src] ../../assets/painting/moon.webp -> assets/painting/moon.webp
+html/realms/heaven.html [img:src] ../../assets/painting/deity.webp -> assets/painting/deity.webp
+html/realms/heaven.html [img:src] ../../assets/fullframe/silk-map.webp -> assets/fullframe/silk-map.webp
+html/realms/heaven.html [a:href] #heaven-repair -> html/realms/heaven.html#heaven-repair
+html/realms/heaven.html [img:src] ../../assets/painting/moon.webp -> assets/painting/moon.webp
+html/realms/heaven.html [img:src] ../../assets/painting/sun.webp -> assets/painting/sun.webp
+html/realms/heaven.html [img:src] ../../assets/painting/deity.webp -> assets/painting/deity.webp
+html/realms/heaven.html [img:src] ../../assets/fullframe/puzzle-heaven.webp -> assets/fullframe/puzzle-heaven.webp
+html/realms/heaven.html [a:href] ../../index.html#puzzle-from-heaven -> index.html#puzzle-from-heaven
+html/realms/human.html [link:href] ../../css/story.css -> css/story.css
+html/realms/human.html [link:href] ../../css/standalone.css -> css/standalone.css
+html/realms/human.html [link:href] ../../css/focus-intro.css -> css/focus-intro.css
+html/realms/human.html [link:href] ../../css/realm-coda.css -> css/realm-coda.css
+html/realms/human.html [link:href] ../../css/realm-depth.css -> css/realm-depth.css
+html/realms/human.html [link:href] ../../css/motion-polish.css -> css/motion-polish.css
+html/realms/human.html [link:href] ../../css/realm-ink-entry.css -> css/realm-ink-entry.css
+html/realms/human.html [link:href] ../../css/ink-navigation.css?v=3 -> css/ink-navigation.css
+html/realms/human.html [link:href] ../../css/realm-inspection.css?v=4 -> css/realm-inspection.css
+html/realms/human.html [link:href] ../../css/realm-exploration.css -> css/realm-exploration.css
+html/realms/human.html [link:href] ../../css/realm-repair.css -> css/realm-repair.css
+html/realms/human.html [link:href] ../../css/journey.css -> css/journey.css
+html/realms/human.html [link:href] ../../css/soundscape.css -> css/soundscape.css
+html/realms/human.html [link:href] ../../css/exhibition-polish.css -> css/exhibition-polish.css
+html/realms/human.html [audio:src] ../../assets/audio/silk-loop.m4a -> assets/audio/silk-loop.m4a
+html/realms/human.html [a:href] ../../index.html -> index.html
+html/realms/human.html [a:href] ../../index.html#realm-human -> index.html#realm-human
+html/realms/human.html [img:src] ../../assets/fullframe/silk-map.webp -> assets/fullframe/silk-map.webp
+html/realms/human.html [a:href] #human -> html/realms/human.html#human
+html/realms/human.html [a:href] #human-location -> html/realms/human.html#human-location
+html/realms/human.html [a:href] #human-repair -> html/realms/human.html#human-repair
+html/realms/human.html [srcset] ../../assets/fullframe/silk-map.webp -> assets/fullframe/silk-map.webp
+html/realms/human.html [img:src] ../../assets/fullframe/silk-map.webp -> assets/fullframe/silk-map.webp
+html/realms/human.html [img:src] ../../assets/painting/roof.webp -> assets/painting/roof.webp
+html/realms/human.html [img:src] ../../assets/painting/banquet.webp -> assets/painting/banquet.webp
+html/realms/human.html [srcset] ../../assets/mobile/bird.webp -> assets/mobile/bird.webp
+html/realms/human.html [img:src] ../../assets/painting/bird.webp -> assets/painting/bird.webp
+html/realms/human.html [srcset] ../../assets/mobile/cloud-back.webp -> assets/mobile/cloud-back.webp
+html/realms/human.html [img:src] ../../assets/fh_part8_yun01-D78p76SP.webp -> assets/fh_part8_yun01-D78p76SP.webp
+html/realms/human.html [img:src] ../../assets/fh_part8_yun02-BQu_L6bM.webp -> assets/fh_part8_yun02-BQu_L6bM.webp
+html/realms/human.html [img:src] ../../assets/act2-corridor/curtain-left.webp -> assets/act2-corridor/curtain-left.webp
+html/realms/human.html [img:src] ../../assets/act2-corridor/curtain-right.webp -> assets/act2-corridor/curtain-right.webp
+html/realms/human.html [img:src] ../../assets/painting/roof.webp -> assets/painting/roof.webp
+html/realms/human.html [a:href] #human-object-1 -> html/realms/human.html#human-object-1
+html/realms/human.html [img:src] ../../assets/painting/banquet.webp -> assets/painting/banquet.webp
+html/realms/human.html [a:href] #human-object-2 -> html/realms/human.html#human-object-2
+html/realms/human.html [srcset] ../../assets/mobile/bird.webp -> assets/mobile/bird.webp
+html/realms/human.html [img:src] ../../assets/painting/bird.webp -> assets/painting/bird.webp
+html/realms/human.html [a:href] #human-object-3 -> html/realms/human.html#human-object-3
+html/realms/human.html [img:src] ../../assets/fullframe/silk-map.webp -> assets/fullframe/silk-map.webp
+html/realms/human.html [img:src] ../../assets/fullframe/crop-human.webp -> assets/fullframe/crop-human.webp
+html/realms/human.html [img:src] ../../assets/painting/roof.webp -> assets/painting/roof.webp
+html/realms/human.html [img:src] ../../assets/painting/banquet.webp -> assets/painting/banquet.webp
+html/realms/human.html [img:src] ../../assets/painting/bird.webp -> assets/painting/bird.webp
+html/realms/human.html [img:src] ../../assets/painting/roof.webp -> assets/painting/roof.webp
+html/realms/human.html [img:src] ../../assets/painting/banquet.webp -> assets/painting/banquet.webp
+html/realms/human.html [img:src] ../../assets/painting/banquet.webp -> assets/painting/banquet.webp
+html/realms/human.html [img:src] ../../assets/act2-corridor/offerings.webp -> assets/act2-corridor/offerings.webp
+html/realms/human.html [img:src] ../../assets/fullframe/silk-map.webp -> assets/fullframe/silk-map.webp
+html/realms/human.html [a:href] #human-repair -> html/realms/human.html#human-repair
+html/realms/human.html [img:src] ../../assets/painting/banquet.webp -> assets/painting/banquet.webp
+html/realms/human.html [img:src] ../../assets/fullframe/puzzle-human.webp -> assets/fullframe/puzzle-human.webp
+html/realms/human.html [a:href] ../../index.html#puzzle-from-human -> index.html#puzzle-from-human
+html/realms/human.html [a:href] underworld.html -> html/realms/underworld.html
+html/realms/underworld.html [link:href] ../../css/story.css -> css/story.css
+html/realms/underworld.html [link:href] ../../css/standalone.css -> css/standalone.css
+html/realms/underworld.html [link:href] ../../css/focus-intro.css -> css/focus-intro.css
+html/realms/underworld.html [link:href] ../../css/realm-coda.css -> css/realm-coda.css
+html/realms/underworld.html [link:href] ../../css/realm-depth.css -> css/realm-depth.css
+html/realms/underworld.html [link:href] ../../css/motion-polish.css -> css/motion-polish.css
+html/realms/underworld.html [link:href] ../../css/realm-ink-entry.css -> css/realm-ink-entry.css
+html/realms/underworld.html [link:href] ../../css/ink-navigation.css?v=3 -> css/ink-navigation.css
+html/realms/underworld.html [link:href] ../../css/realm-inspection.css?v=4 -> css/realm-inspection.css
+html/realms/underworld.html [link:href] ../../css/realm-exploration.css -> css/realm-exploration.css
+html/realms/underworld.html [link:href] ../../css/realm-repair.css -> css/realm-repair.css
+html/realms/underworld.html [link:href] ../../css/journey.css -> css/journey.css
+html/realms/underworld.html [link:href] ../../css/soundscape.css -> css/soundscape.css
+html/realms/underworld.html [link:href] ../../css/exhibition-polish.css -> css/exhibition-polish.css
+html/realms/underworld.html [audio:src] ../../assets/audio/silk-loop.m4a -> assets/audio/silk-loop.m4a
+html/realms/underworld.html [a:href] ../../index.html -> index.html
+html/realms/underworld.html [a:href] ../../index.html#realm-underworld -> index.html#realm-underworld
+html/realms/underworld.html [img:src] ../../assets/fullframe/silk-map.webp -> assets/fullframe/silk-map.webp
+html/realms/underworld.html [a:href] #underworld -> html/realms/underworld.html#underworld
+html/realms/underworld.html [a:href] #underworld-location -> html/realms/underworld.html#underworld-location
+html/realms/underworld.html [a:href] #underworld-repair -> html/realms/underworld.html#underworld-repair
+html/realms/underworld.html [srcset] ../../assets/fullframe/silk-map.webp -> assets/fullframe/silk-map.webp
+html/realms/underworld.html [img:src] ../../assets/fullframe/silk-map.webp -> assets/fullframe/silk-map.webp
+html/realms/underworld.html [srcset] ../../assets/mobile/earth.webp -> assets/mobile/earth.webp
+html/realms/underworld.html [img:src] ../../assets/painting/earth.webp -> assets/painting/earth.webp
+html/realms/underworld.html [srcset] ../../assets/mobile/giant.webp -> assets/mobile/giant.webp
+html/realms/underworld.html [img:src] ../../assets/painting/giant.webp -> assets/painting/giant.webp
+html/realms/underworld.html [img:src] ../../assets/painting/fish.webp -> assets/painting/fish.webp
+html/realms/underworld.html [img:src] ../../assets/painting/beasts.webp -> assets/painting/beasts.webp
+html/realms/underworld.html [srcset] ../../assets/mobile/cloud-back.webp -> assets/mobile/cloud-back.webp
+html/realms/underworld.html [img:src] ../../assets/fh_part8_yun01-D78p76SP.webp -> assets/fh_part8_yun01-D78p76SP.webp
+html/realms/underworld.html [img:src] ../../assets/fh_part8_yun02-BQu_L6bM.webp -> assets/fh_part8_yun02-BQu_L6bM.webp
+html/realms/underworld.html [img:src] ../../assets/painting/fish.webp -> assets/painting/fish.webp
+html/realms/underworld.html [a:href] #underworld-object-1 -> html/realms/underworld.html#underworld-object-1
+html/realms/underworld.html [img:src] ../../assets/painting/beasts.webp -> assets/painting/beasts.webp
+html/realms/underworld.html [a:href] #underworld-object-2 -> html/realms/underworld.html#underworld-object-2
+html/realms/underworld.html [srcset] ../../assets/mobile/giant.webp -> assets/mobile/giant.webp
+html/realms/underworld.html [img:src] ../../assets/painting/giant.webp -> assets/painting/giant.webp
+html/realms/underworld.html [a:href] #underworld-object-3 -> html/realms/underworld.html#underworld-object-3
+html/realms/underworld.html [srcset] ../../assets/mobile/earth.webp -> assets/mobile/earth.webp
+html/realms/underworld.html [img:src] ../../assets/painting/earth.webp -> assets/painting/earth.webp
+html/realms/underworld.html [a:href] #underworld-object-4 -> html/realms/underworld.html#underworld-object-4
+html/realms/underworld.html [img:src] ../../assets/fullframe/silk-map.webp -> assets/fullframe/silk-map.webp
+html/realms/underworld.html [img:src] ../../assets/fullframe/crop-underworld.webp -> assets/fullframe/crop-underworld.webp
+html/realms/underworld.html [img:src] ../../assets/painting/fish.webp -> assets/painting/fish.webp
+html/realms/underworld.html [img:src] ../../assets/painting/beasts.webp -> assets/painting/beasts.webp
+html/realms/underworld.html [img:src] ../../assets/painting/giant.webp -> assets/painting/giant.webp
+html/realms/underworld.html [img:src] ../../assets/painting/earth.webp -> assets/painting/earth.webp
+html/realms/underworld.html [img:src] ../../assets/painting/fish.webp -> assets/painting/fish.webp
+html/realms/underworld.html [img:src] ../../assets/painting/giant.webp -> assets/painting/giant.webp
+html/realms/underworld.html [img:src] ../../assets/painting/beasts.webp -> assets/painting/beasts.webp
+html/realms/underworld.html [img:src] ../../assets/painting/earth.webp -> assets/painting/earth.webp
+html/realms/underworld.html [img:src] ../../assets/painting/underworld.webp -> assets/painting/underworld.webp
+html/realms/underworld.html [a:href] #underworld-repair -> html/realms/underworld.html#underworld-repair
+html/realms/underworld.html [img:src] ../../assets/painting/giant.webp -> assets/painting/giant.webp
+html/realms/underworld.html [img:src] ../../assets/painting/fish.webp -> assets/painting/fish.webp
+html/realms/underworld.html [img:src] ../../assets/painting/earth.webp -> assets/painting/earth.webp
+html/realms/underworld.html [img:src] ../../assets/painting/earth.webp -> assets/painting/earth.webp
+html/realms/underworld.html [img:src] ../../assets/painting/giant.webp -> assets/painting/giant.webp
+html/realms/underworld.html [img:src] ../../assets/painting/fish.webp -> assets/painting/fish.webp
+html/realms/underworld.html [img:src] ../../assets/fullframe/puzzle-underworld.webp -> assets/fullframe/puzzle-underworld.webp
+html/realms/underworld.html [a:href] ../../index.html#puzzle-from-underworld -> index.html#puzzle-from-underworld
+html/realms/underworld.html [a:href] gate.html -> html/realms/gate.html
+index.html [link:href] css/home.css -> css/home.css
+index.html [link:href] css/wheel.css -> css/wheel.css
+index.html [link:href] css/prologue-light.css -> css/prologue-light.css
+index.html [link:href] css/motion-polish.css -> css/motion-polish.css
+index.html [link:href] css/paper-surface.css?v=3 -> css/paper-surface.css
+index.html [link:href] css/ink-navigation.css?v=3 -> css/ink-navigation.css
+index.html [link:href] css/silk-reveal.css?v=3 -> css/silk-reveal.css
+index.html [link:href] css/silk-puzzle.css -> css/silk-puzzle.css
+index.html [link:href] css/journey.css -> css/journey.css
+index.html [link:href] css/soundscape.css -> css/soundscape.css
+index.html [link:href] css/three-realms.css -> css/three-realms.css
+index.html [link:href] css/decode-gallery.css -> css/decode-gallery.css
+index.html [link:href] css/exhibition-polish.css -> css/exhibition-polish.css
+index.html [audio:src] assets/audio/silk-loop.m4a -> assets/audio/silk-loop.m4a
+index.html [a:href] #top -> index.html#top
+index.html [a:href] #prologue -> index.html#prologue
+index.html [a:href] #three-realms -> index.html#three-realms
+index.html [a:href] #realms -> index.html#realms
+index.html [a:href] #silk-puzzle -> index.html#silk-puzzle
+index.html [a:href] #decode -> index.html#decode
+index.html [a:href] #epilogue -> index.html#epilogue
+index.html [a:href] #prologue -> index.html#prologue
+index.html [a:href] #three-realms -> index.html#three-realms
+index.html [a:href] #realms -> index.html#realms
+index.html [a:href] #silk-puzzle -> index.html#silk-puzzle
+index.html [a:href] #decode -> index.html#decode
+index.html [a:href] #epilogue -> index.html#epilogue
+index.html [a:href] #three-realms -> index.html#three-realms
+index.html [img:src] assets/fh_part1_lw3-BDqJUJ3Z.webp -> assets/fh_part1_lw3-BDqJUJ3Z.webp
+index.html [img:src] assets/fh_part1_lw4-BFxUKgky.webp -> assets/fh_part1_lw4-BFxUKgky.webp
+index.html [a:href] #prologue-beats -> index.html#prologue-beats
+index.html [img:src] assets/painting/moon.webp -> assets/painting/moon.webp
+index.html [img:src] assets/painting/deity.webp -> assets/painting/deity.webp
+index.html [img:src] assets/painting/sun.webp -> assets/painting/sun.webp
+index.html [img:src] assets/painting/canopy.webp -> assets/painting/canopy.webp
+index.html [img:src] assets/encounter/envoys.webp -> assets/encounter/envoys.webp
+index.html [img:src] assets/encounter/xinzhui-maids.webp -> assets/encounter/xinzhui-maids.webp
+index.html [img:src] assets/painting/earth.webp -> assets/painting/earth.webp
+index.html [img:src] assets/painting/giant.webp -> assets/painting/giant.webp
+index.html [img:src] assets/painting/fish.webp -> assets/painting/fish.webp
+index.html [img:src] assets/encounter/envoys.webp -> assets/encounter/envoys.webp
+index.html [img:src] assets/encounter/xinzhui-maids.webp -> assets/encounter/xinzhui-maids.webp
+index.html [img:src] assets/painting/roof.webp -> assets/painting/roof.webp
+index.html [img:src] assets/painting/banquet.webp -> assets/painting/banquet.webp
+index.html [img:src] assets/painting/earth.webp -> assets/painting/earth.webp
+index.html [img:src] assets/painting/giant.webp -> assets/painting/giant.webp
+index.html [img:src] assets/painting/gate-left.webp -> assets/painting/gate-left.webp
+index.html [img:src] assets/painting/dragons.webp -> assets/painting/dragons.webp
+index.html [img:src] assets/painting/gate-right.webp -> assets/painting/gate-right.webp
+index.html [img:src] assets/painting/sun.webp -> assets/painting/sun.webp
+index.html [img:src] assets/painting/moon.webp -> assets/painting/moon.webp
+index.html [img:src] assets/painting/deity.webp -> assets/painting/deity.webp
+index.html [img:src] assets/wheel/cloud-rim.svg -> assets/wheel/cloud-rim.svg
+index.html [a:href] html/realms/encounter.html -> html/realms/encounter.html
+index.html [a:href] html/realms/human.html -> html/realms/human.html
+index.html [a:href] html/realms/underworld.html -> html/realms/underworld.html
+index.html [a:href] html/realms/gate.html -> html/realms/gate.html
+index.html [a:href] html/realms/heaven.html -> html/realms/heaven.html
+index.html [a:href] #decode -> index.html#decode
+index.html [img:src] assets/encounter/xinzhui-maids.webp -> assets/encounter/xinzhui-maids.webp
+index.html [a:href] html/realms/encounter.html -> html/realms/encounter.html
+index.html [img:src] assets/fullframe/puzzle-encounter.webp -> assets/fullframe/puzzle-encounter.webp
+index.html [img:src] assets/painting/banquet.webp -> assets/painting/banquet.webp
+index.html [a:href] html/realms/human.html -> html/realms/human.html
+index.html [img:src] assets/fullframe/puzzle-human.webp -> assets/fullframe/puzzle-human.webp
+index.html [img:src] assets/painting/giant.webp -> assets/painting/giant.webp
+index.html [a:href] html/realms/underworld.html -> html/realms/underworld.html
+index.html [img:src] assets/fullframe/puzzle-underworld.webp -> assets/fullframe/puzzle-underworld.webp
+index.html [img:src] assets/painting/gate-left.webp -> assets/painting/gate-left.webp
+index.html [a:href] html/realms/gate.html -> html/realms/gate.html
+index.html [img:src] assets/fullframe/puzzle-gate.webp -> assets/fullframe/puzzle-gate.webp
+index.html [img:src] assets/painting/sun.webp -> assets/painting/sun.webp
+index.html [a:href] html/realms/heaven.html -> html/realms/heaven.html
+index.html [img:src] assets/fullframe/puzzle-heaven.webp -> assets/fullframe/puzzle-heaven.webp
+index.html [img:src] assets/fullframe/puzzle-heaven.webp -> assets/fullframe/puzzle-heaven.webp
+index.html [img:src] assets/fullframe/puzzle-gate.webp -> assets/fullframe/puzzle-gate.webp
+index.html [img:src] assets/fullframe/puzzle-encounter.webp -> assets/fullframe/puzzle-encounter.webp
+index.html [img:src] assets/fullframe/puzzle-human.webp -> assets/fullframe/puzzle-human.webp
+index.html [img:src] assets/fullframe/puzzle-underworld.webp -> assets/fullframe/puzzle-underworld.webp
+index.html [a:href] html/decode/identify-xinzhui.html -> html/decode/identify-xinzhui.html
+index.html [img:src] assets/backgrounds/encounter-lakeshore.webp -> assets/backgrounds/encounter-lakeshore.webp
+index.html [img:src] assets/encounter/xinzhui-maids.webp -> assets/encounter/xinzhui-maids.webp
+index.html [a:href] html/decode/vessels.html -> html/decode/vessels.html
+index.html [img:src] assets/backgrounds/human.webp -> assets/backgrounds/human.webp
+index.html [img:src] assets/painting/banquet.webp -> assets/painting/banquet.webp
+index.html [a:href] html/decode/giant-hands.html -> html/decode/giant-hands.html
+index.html [img:src] assets/backgrounds/underworld.webp -> assets/backgrounds/underworld.webp
+index.html [img:src] assets/painting/giant.webp -> assets/painting/giant.webp
+index.html [a:href] html/decode/twin-gates.html -> html/decode/twin-gates.html
+index.html [img:src] assets/backgrounds/gate.webp -> assets/backgrounds/gate.webp
+index.html [img:src] assets/painting/gate-left.webp -> assets/painting/gate-left.webp
+index.html [a:href] html/decode/sun-bird.html -> html/decode/sun-bird.html
+index.html [img:src] assets/backgrounds/heaven.webp -> assets/backgrounds/heaven.webp
+index.html [img:src] assets/painting/sun.webp -> assets/painting/sun.webp
+index.html [a:href] #decode-q4 -> index.html#decode-q4
+index.html [a:href] #decode-q5 -> index.html#decode-q5
+index.html [a:href] #decode-q2 -> index.html#decode-q2
+index.html [a:href] #decode-q3 -> index.html#decode-q3
+index.html [a:href] #decode-q1 -> index.html#decode-q1
+index.html [img:src] assets/fullframe/silk-map.webp -> assets/fullframe/silk-map.webp
+index.html [a:href] #realms -> index.html#realms
+打开网站.html [redirect] index.html -> index.html
+打开网站.html [a:href] index.html -> index.html

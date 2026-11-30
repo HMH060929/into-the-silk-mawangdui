@@ -1,0 +1,165 @@
+{
+  "source": "assets/file_0000000026848212a4ac1a156edd9145.gif",
+  "destination": "docs/交互改版-20261130/素材转换/bird-animated-faithful-black.webp",
+  "source_bytes": 572486,
+  "output_bytes": 400112,
+  "source_format": "GIF",
+  "output_format": "WEBP",
+  "source_size": [
+    553,
+    309
+  ],
+  "output_size": [
+    553,
+    309
+  ],
+  "source_frames": 9,
+  "output_frames": 9,
+  "source_loop": 0,
+  "output_loop": 0,
+  "source_duration_ms": [
+    160,
+    160,
+    160,
+    160,
+    160,
+    160,
+    160,
+    160,
+    160
+  ],
+  "output_duration_ms": [
+    160,
+    160,
+    160,
+    160,
+    160,
+    160,
+    160,
+    160,
+    160
+  ],
+  "source_transparency": false,
+  "output_transparency": false,
+  "all_frames_pixel_exact": true,
+  "frame_checks": [
+    {
+      "frame": 0,
+      "duration_ms": 160,
+      "rgba_sha256": "8f74383b367cec5d2fb6f8ae48f3c8bc5ae91509eaf4990817498fd8e5c7bc36",
+      "pixel_exact_match": true,
+      "alpha_extrema": [
+        255,
+        255
+      ]
+    },
+    {
+      "frame": 1,
+      "duration_ms": 160,
+      "rgba_sha256": "56ff7f17a43bdee386a3a541f7097918edc04fa9b8100ce37895f893961bff4c",
+      "pixel_exact_match": true,
+      "alpha_extrema": [
+        255,
+        255
+      ]
+    },
+    {
+      "frame": 2,
+      "duration_ms": 160,
+      "rgba_sha256": "e363b1dc67d0b7de21f76302e85ecfc7741306a2e689d081348072fe869e58f7",
+      "pixel_exact_match": true,
+      "alpha_extrema": [
+        255,
+        255
+      ]
+    },
+    {
+      "frame": 3,
+      "duration_ms": 160,
+      "rgba_sha256": "50a6fa762e29064d1ff52d682823f6f14020339b4f4c987a66f4d9774518dd30",
+      "pixel_exact_match": true,
+      "alpha_extrema": [
+        255,
+        255
+      ]
+    },
+    {
+      "frame": 4,
+      "duration_ms": 160,
+      "rgba_sha256": "be0893bbc4e38ee0f8278b3d2236b0c7f11c6c8078f3e26b2df9ff610e05a1fd",
+      "pixel_exact_match": true,
+      "alpha_extrema": [
+        255,
+        255
+      ]
+    },
+    {
+      "frame": 5,
+      "duration_ms": 160,
+      "rgba_sha256": "41e9e974e3e6d851769533bd10fd48824c69ffe3ab3dc448ac2f3c0371514f4c",
+      "pixel_exact_match": true,
+      "alpha_extrema": [
+        255,
+        255
+      ]
+    },
+    {
+      "frame": 6,
+      "duration_ms": 160,
+      "rgba_sha256": "e9da876a5a62ace27e49fea779a394fa2e1da6db3fb3502750c9afd3bcdb4d49",
+      "pixel_exact_match": true,
+      "alpha_extrema": [
+        255,
+        255
+      ]
+    },
+    {
+      "frame": 7,
+      "duration_ms": 160,
+      "rgba_sha256": "5295d245f51dd205e482d2bca24360ffb569b86808a8835b872d71acb5a50ddd",
+      "pixel_exact_match": true,
+      "alpha_extrema": [
+        255,
+        255
+      ]
+    },
+    {
+      "frame": 8,
+      "duration_ms": 160,
+      "rgba_sha256": "7986394cd819fbca6711a2bdc9de68f1faabc85b9da8e16daf4586143ffd1263",
+      "pixel_exact_match": true,
+      "alpha_extrema": [
+        255,
+        255
+      ]
+    }
+  ],
+  "matching_old_assets": [
+    {
+      "path": "assets/painting/bird.webp",
+      "size": [
+        636,
+        256
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "bytes": 57878
+    },
+    {
+      "path": "assets/mobile/bird.webp",
+      "size": [
+        200,
+        81
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "bytes": 9732
+    }
+  ],
+  "note": "源GIF为不透明黑底。此文件是忠实无损格式转换，未假造源素材的透明通道。",
+  "role": "忠实黑底转换对照，不用于正式网页引用"
+}

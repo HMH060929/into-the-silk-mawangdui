@@ -1,0 +1,45 @@
+鸟形 GIF 与 Animated WebP 转换记录
+
+识别结果
+源文件：assets/file_0000000026848212a4ac1a156edd9145.gif
+实际格式：GIF89a；553×309；9帧；每帧160毫秒；总时长1440毫秒；loop=0（无限循环）。
+源 GIF 没有透明通道，是不透明黑底。先逐像素忠实转换，再根据用户明确选择去除外围黑底。
+视觉匹配的旧图：assets/painting/bird.webp（636×256）和 assets/mobile/bird.webp（200×81）。
+旧图为透明底；卷曲双翼、灰紫羽翼、中央正面鸟形与 GIF 一致。
+全幅帛画、原画局部裁图和拼图碎片是完整图证，不属于本次替换的单独鸟形素材，不应整体替换。
+
+引用记录
+正式 index.html、css/、html/ 与 assets/ 内 SVG 均已搜索。
+匹配到10处替换前引用：第一境 encounter.html 5处，第二境 human.html 5处。
+每页包含2个 picture 的 source(srcset移动版)+img(桌面版)，以及1个局部 img。
+没有首页引用或 CSS background-image 引用。
+具体文件行列和上下文见 bird-reference-inventory.json / 旧图引用清单.txt。
+本子任务未修改 HTML 或 CSS；正式替换与替换后零残留检查由主任务执行。
+
+输出
+正式透明动画：assets/painting/bird-animated.webp
+忠实黑底对照：docs/交互改版-20261130/素材转换/bird-animated-faithful-black.webp
+原 GIF、原静态 WebP 均保留原样。
+两套源引用均应统一指向正式透明动画，不能让 picture 的移动 source 继续使用旧静态图。
+
+处理方法
+每帧单独用 RGB 最大值≤8/255 的边界四连通背景填充建立初始透明区。
+保留不与边缘连通的内部黑色。识别并清除与鸟形分离的源图边缘细线。
+以小尺度轮廓闭合和约2像素黑色轮廓带保护羽翼内部描线。
+仅改变 alpha；不重绘、不改任何保留像素的 RGB、不缩放、不裁剪，也不拿固定静态轮廓截动画。
+WebP 无损编码；逐帧检查尺寸、时间、循环、alpha 和所有可见 RGB。
+
+视觉检查与限制
+全部9帧已分别放到米白纸色和深青背景中检查，细线边框及外围黑矩形已清除。
+源 GIF 部分帧右翼/卷翼原本触及画布边缘；转换保留原画布与边缘有色像素，无新增裁切。
+原帧外不存在的翼尖无法凭格式转换恢复，本次没有臆造或重绘。
+WebP 编码器可能把完全透明像素背后的隐藏 RGB 归零；可见 RGB 和 alpha 一致才是正确显示校验。
+新动画画布比例与旧静态图不同，替换时应保留原有受限容器及 object-fit:contain，避免其他境布局变化。
+
+主要证据
+bird-visual-match.jpg：旧桌面图、旧移动图、新 GIF 首帧三联内容对照。
+bird-transparent-final-all-frames-paper.jpg：全部9帧纸色背景预览。
+bird-transparent-final-all-frames-teal.jpg：全部9帧深青背景预览。
+gif-analysis.json：源 GIF 全帧原始属性。
+animated-webp-conversion.json：忠实黑底版本逐像素验证。
+transparent-webp-conversion.json：最终透明版本编码和逐帧检查。

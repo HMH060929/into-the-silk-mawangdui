@@ -1,0 +1,78 @@
+/* Use native play/pause with a text label where CSS can read playback state. */
+.sound-dock {
+  position: fixed;
+  z-index: 110;
+  inset-block-start: max(1rem, env(safe-area-inset-top));
+  inset-inline-end: max(1rem, env(safe-area-inset-right));
+  width: 7.05rem;
+  height: 2.5rem;
+  box-sizing: border-box;
+  overflow: clip;
+  color: #f0d4a0;
+  background: #13282c;
+  border: 1px solid #bc9865;
+  border-radius: .3rem;
+  box-shadow: inset 0 0 0 2px #e4bd7429, 0 .2rem .75rem #0004;
+}
+.sound-dock-home { inset-inline-end: max(4.25rem, calc(env(safe-area-inset-right) + 3.65rem)); }
+.sound-dock audio {
+  position: absolute;
+  inset: 0 auto auto -2rem;
+  display: block;
+  width: 16rem;
+  max-width: none;
+  height: 2.375rem;
+  color-scheme: dark;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  opacity: 0;
+  transform: scaleX(4);
+  transform-origin: left center;
+}
+.sound-dock::after {
+  content: "播放／关闭音乐";
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+  white-space: nowrap;
+  font: 400 .76rem/1 "Songti SC", "STSong", serif;
+}
+.sound-dock:hover { color: #ffe8bd; border-color: #efca88; background: #223b3d; }
+.sound-dock:active { border-color: #ffe4a6; background: #314b46; }
+.sound-dock:focus-within { outline: 2px solid #f9db9c; outline-offset: 3px; }
+body:has(.menu-toggle:checked) > .sound-dock { visibility: hidden; }
+
+@supports selector(.sound-dock:has(audio:playing)) {
+  .sound-dock::after { content: "点击播放音乐"; }
+  .sound-dock:has(audio:playing) { border-color: #ebc981; }
+  .sound-dock:has(audio:playing)::after { content: "关闭音乐"; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .sound-dock { transition: scale .23s cubic-bezier(.25,.83,.43,1.2), background-color .2s ease, border-color .2s ease; }
+  .sound-dock:active { scale: .95; transition-duration: .08s; }
+}
+
+.listen-page {
+  box-sizing: border-box;
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  margin: 0;
+  padding: 1.25rem;
+  background: radial-gradient(ellipse, #29433c, #102427 72%);
+  color: #f0ddbe;
+  font: 400 1rem/1.7 "Songti SC", "STSong", serif;
+}
+.listen-player { box-sizing: border-box; width: min(100%, 24rem); padding: 1.35rem; border: 1px solid #dfbb8066; }
+.listen-player h1 { margin: 0; color: #dfbb80; font-size: 2rem; font-weight: 400; }
+.listen-player p { margin: .35rem 0 1rem; }
+.listen-player a { display: inline-block; margin-top: 1rem; color: #dfbb80; text-underline-offset: .2em; }
+
+.listen-player audio { display: block; width: 100%; height: 2.5rem; }
+
+@media (min-width: 761px) {
+  .sound-dock-home { inset-inline-end: max(6.2rem, calc(env(safe-area-inset-right) + 5.65rem)); }
+}

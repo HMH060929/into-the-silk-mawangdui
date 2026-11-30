@@ -1,0 +1,2168 @@
+{
+  "original_file_count": 430,
+  "all_original_files_preserved": true,
+  "preservation_errors": [],
+  "snapshot_crc_error": null,
+  "production_file_count": 94,
+  "production_files_changed": [],
+  "files": [
+    {
+      "original": "__MACOSX/._椹帇鍫嗙綉绔欐渶缁堢増",
+      "preserved_at": "backups/macos-metadata/__MACOSX/._椹帇鍫嗙綉绔欐渶缁堢増",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/._.DS_Store",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/._.DS_Store",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/._assets",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/._assets",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/._css",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/._css",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/._fonts",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/._fonts",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/._html",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/._html",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/._index.html",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/._index.html",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._.DS_Store",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._.DS_Store",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._act2-corridor",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._act2-corridor",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._audio",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._audio",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._backgrounds",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._backgrounds",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._encounter",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._encounter",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._fh_part1_bg-Db812tz1.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._fh_part1_bg-Db812tz1.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._fh_part1_bg1-DZKVHInC.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._fh_part1_bg1-DZKVHInC.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._fh_part1_lw3-BDqJUJ3Z.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._fh_part1_lw3-BDqJUJ3Z.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._fh_part1_lw4-BFxUKgky.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._fh_part1_lw4-BFxUKgky.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._fh_part8_yun01-D78p76SP.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._fh_part8_yun01-D78p76SP.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._fh_part8_yun02-BQu_L6bM.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._fh_part8_yun02-BQu_L6bM.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._fullframe",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._fullframe",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._mobile",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._mobile",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._painting",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._painting",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._wheel",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/._wheel",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/act2-corridor/._curtain-left.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/act2-corridor/._curtain-left.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/act2-corridor/._curtain-right.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/act2-corridor/._curtain-right.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/act2-corridor/._offerings.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/act2-corridor/._offerings.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/audio/._silk-loop.m4a",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/audio/._silk-loop.m4a",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/backgrounds/._encounter-lakeshore.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/backgrounds/._encounter-lakeshore.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/backgrounds/._gate.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/backgrounds/._gate.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/backgrounds/._heaven.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/backgrounds/._heaven.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/backgrounds/._human.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/backgrounds/._human.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/backgrounds/._intro.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/backgrounds/._intro.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/backgrounds/._paper-texture-cropped.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/backgrounds/._paper-texture-cropped.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/backgrounds/._underworld.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/backgrounds/._underworld.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/encounter/._envoys.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/encounter/._envoys.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/encounter/._xinzhui-maids.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/encounter/._xinzhui-maids.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/._crop-encounter.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/._crop-encounter.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/._crop-gate.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/._crop-gate.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/._crop-heaven.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/._crop-heaven.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/._crop-human.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/._crop-human.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/._crop-underworld.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/._crop-underworld.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/._puzzle-encounter.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/._puzzle-encounter.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/._puzzle-gate.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/._puzzle-gate.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/._puzzle-heaven.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/._puzzle-heaven.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/._puzzle-human.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/._puzzle-human.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/._puzzle-underworld.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/._puzzle-underworld.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/._silk-linework.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/._silk-linework.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/._silk-map.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/._silk-map.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/._bird.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/._bird.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/._cloud-back.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/._cloud-back.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/._earth.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/._earth.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/._gate-left.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/._gate-left.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/._gate-right.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/._gate-right.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/._giant.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/._giant.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/._rider-left.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/._rider-left.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/._rider-right.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/._rider-right.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/._shore.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/._shore.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._banquet.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._banquet.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._beasts.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._beasts.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._bird.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._bird.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._canopy.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._canopy.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._deity.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._deity.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._dragons.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._dragons.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._earth.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._earth.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._fish.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._fish.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._gate-left.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._gate-left.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._gate-right.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._gate-right.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._giant.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._giant.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._moon.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._moon.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._rider-left.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._rider-left.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._rider-right.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._rider-right.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._roof.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._roof.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._sun.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._sun.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._underworld.webp",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/._underworld.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/wheel/._cloud-rim.svg",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/assets/wheel/._cloud-rim.svg",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._decode-scenery.css",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._decode-scenery.css",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._decode.css",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._decode.css",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._focus-intro.css",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._focus-intro.css",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._home.css",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._home.css",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._ink-navigation.css",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._ink-navigation.css",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._journey.css",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._journey.css",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._motion-polish.css",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._motion-polish.css",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._paper-surface.css",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._paper-surface.css",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._prologue-light.css",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._prologue-light.css",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._realm-coda.css",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._realm-coda.css",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._realm-depth.css",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._realm-depth.css",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._realm-exploration.css",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._realm-exploration.css",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._realm-ink-entry.css",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._realm-ink-entry.css",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._realm-inspection.css",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._realm-inspection.css",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._realm-repair.css",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._realm-repair.css",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._silk-puzzle.css",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._silk-puzzle.css",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._silk-reveal.css",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._silk-reveal.css",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._soundscape.css",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._soundscape.css",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._standalone.css",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._standalone.css",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._story.css",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._story.css",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._wheel.css",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/css/._wheel.css",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/fonts/._painting-subset.woff2",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/fonts/._painting-subset.woff2",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/html/._decode",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/html/._decode",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/html/._realms",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/html/._realms",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/html/decode/._giant-hands.html",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/html/decode/._giant-hands.html",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/html/decode/._identify-xinzhui.html",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/html/decode/._identify-xinzhui.html",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/html/decode/._sun-bird.html",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/html/decode/._sun-bird.html",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/html/decode/._twin-gates.html",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/html/decode/._twin-gates.html",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/html/decode/._vessels.html",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/html/decode/._vessels.html",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/html/realms/._encounter.html",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/html/realms/._encounter.html",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/html/realms/._gate.html",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/html/realms/._gate.html",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/html/realms/._heaven.html",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/html/realms/._heaven.html",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/html/realms/._human.html",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/html/realms/._human.html",
+      "sha256_match": true
+    },
+    {
+      "original": "__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/html/realms/._underworld.html",
+      "preserved_at": "backups/macos-metadata/__MACOSX/椹帇鍫嗙綉绔欐渶缁堢増/html/realms/._underworld.html",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/act2-corridor/curtain-left.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/act2-corridor/curtain-left.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/act2-corridor/curtain-right.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/act2-corridor/curtain-right.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/act2-corridor/offerings.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/act2-corridor/offerings.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/audio/silk-loop.m4a",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/audio/silk-loop.m4a",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/backgrounds/encounter-lakeshore.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/backgrounds/encounter-lakeshore.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/backgrounds/gate.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/backgrounds/gate.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/backgrounds/heaven.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/backgrounds/heaven.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/backgrounds/human.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/backgrounds/human.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/backgrounds/intro.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/backgrounds/intro.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/backgrounds/paper-texture-cropped.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/backgrounds/paper-texture-cropped.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/backgrounds/underworld.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/backgrounds/underworld.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/encounter/envoys.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/encounter/envoys.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/encounter/xinzhui-maids.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/encounter/xinzhui-maids.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/fh_part1_bg-Db812tz1.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/fh_part1_bg-Db812tz1.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/fh_part1_bg1-DZKVHInC.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/fh_part1_bg1-DZKVHInC.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/fh_part1_lw3-BDqJUJ3Z.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/fh_part1_lw3-BDqJUJ3Z.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/fh_part1_lw4-BFxUKgky.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/fh_part1_lw4-BFxUKgky.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/fh_part8_yun02-BQu_L6bM.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/fh_part8_yun02-BQu_L6bM.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/fullframe/crop-encounter.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/fullframe/crop-encounter.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/fullframe/crop-gate.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/fullframe/crop-gate.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/fullframe/crop-heaven.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/fullframe/crop-heaven.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/fullframe/crop-human.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/fullframe/crop-human.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/fullframe/crop-underworld.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/fullframe/crop-underworld.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/fullframe/puzzle-encounter.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/fullframe/puzzle-encounter.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/fullframe/puzzle-gate.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/fullframe/puzzle-gate.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/fullframe/puzzle-heaven.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/fullframe/puzzle-heaven.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/fullframe/puzzle-human.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/fullframe/puzzle-human.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/fullframe/puzzle-underworld.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/fullframe/puzzle-underworld.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/fullframe/silk-linework.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/fullframe/silk-linework.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/fullframe/silk-map.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/fullframe/silk-map.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/mobile/bird.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/mobile/bird.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/mobile/cloud-back.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/mobile/cloud-back.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/mobile/earth.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/mobile/earth.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/mobile/fh_part8_yun01-D78p76SP.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/mobile/fh_part8_yun01-D78p76SP.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/mobile/gate-left.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/mobile/gate-left.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/mobile/gate-right.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/mobile/gate-right.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/mobile/giant.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/mobile/giant.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/mobile/rider-left.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/mobile/rider-left.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/mobile/rider-right.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/mobile/rider-right.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/mobile/shore.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/mobile/shore.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/painting/banquet.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/painting/banquet.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/painting/beasts.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/painting/beasts.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/painting/bird.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/painting/bird.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/painting/canopy.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/painting/canopy.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/painting/deity.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/painting/deity.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/painting/dragons.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/painting/dragons.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/painting/earth.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/painting/earth.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/painting/fish.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/painting/fish.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/painting/gate-left.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/painting/gate-left.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/painting/gate-right.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/painting/gate-right.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/painting/giant.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/painting/giant.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/painting/moon.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/painting/moon.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/painting/rider-left.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/painting/rider-left.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/painting/rider-right.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/painting/rider-right.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/painting/roof.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/painting/roof.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/painting/sun.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/painting/sun.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/painting/underworld.webp",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/painting/underworld.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/assets/wheel/cloud-rim.svg",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/assets/wheel/cloud-rim.svg",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/css/decode-gallery.css",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/css/decode-gallery.css",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/css/decode-scenery.css",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/css/decode-scenery.css",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/css/decode.css",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/css/decode.css",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/css/exhibition-polish.css",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/css/exhibition-polish.css",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/css/focus-intro.css",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/css/focus-intro.css",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/css/home.css",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/css/home.css",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/css/ink-navigation.css",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/css/ink-navigation.css",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/css/journey.css",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/css/journey.css",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/css/motion-polish.css",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/css/motion-polish.css",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/css/paper-surface.css",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/css/paper-surface.css",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/css/prologue-light.css",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/css/prologue-light.css",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/css/realm-coda.css",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/css/realm-coda.css",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/css/realm-depth.css",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/css/realm-depth.css",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/css/realm-exploration.css",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/css/realm-exploration.css",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/css/realm-ink-entry.css",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/css/realm-ink-entry.css",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/css/realm-inspection.css",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/css/realm-inspection.css",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/css/realm-repair.css",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/css/realm-repair.css",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/css/silk-puzzle.css",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/css/silk-puzzle.css",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/css/silk-reveal.css",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/css/silk-reveal.css",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/css/soundscape.css",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/css/soundscape.css",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/css/standalone.css",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/css/standalone.css",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/css/story.css",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/css/story.css",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/css/three-realms.css",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/css/three-realms.css",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/css/wheel.css",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/css/wheel.css",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/fonts/painting-subset.woff2",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/fonts/painting-subset.woff2",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/html/decode/giant-hands.html",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/html/decode/giant-hands.html",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/html/decode/identify-xinzhui.html",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/html/decode/identify-xinzhui.html",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/html/decode/sun-bird.html",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/html/decode/sun-bird.html",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/html/decode/twin-gates.html",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/html/decode/twin-gates.html",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/html/decode/vessels.html",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/html/decode/vessels.html",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/html/realms/encounter.html",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/html/realms/encounter.html",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/html/realms/gate.html",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/html/realms/gate.html",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/html/realms/heaven.html",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/html/realms/heaven.html",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/html/realms/human.html",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/html/realms/human.html",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/html/realms/underworld.html",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/html/realms/underworld.html",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/一帛入梦/index.html",
+      "preserved_at": "backups/source-history/嵌套交付项目/一帛入梦/index.html",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成/交付说明.txt",
+      "preserved_at": "backups/source-history/嵌套交付项目/交付说明.txt",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦-改版完成.zip",
+      "preserved_at": "backups/一帛入梦-改版完成.zip",
+      "sha256_match": true
+    },
+    {
+      "original": "一帛入梦｜27.mp4",
+      "preserved_at": "reference/videos/06-原版一帛入梦.mp4",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/browser-results.json",
+      "preserved_at": "docs/交付检查/browser-results.json",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/browser_check.py",
+      "preserved_at": "docs/交付检查/browser_check.py",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/check_preservation.py",
+      "preserved_at": "docs/交付检查/check_preservation.py",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/check_static.py",
+      "preserved_at": "docs/交付检查/check_static.py",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/debug_wheel.py",
+      "preserved_at": "docs/交付检查/debug_wheel.py",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/extract_frames.py",
+      "preserved_at": "docs/交付检查/extract_frames.py",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/final-layout-results.json",
+      "preserved_at": "docs/交付检查/final-layout-results.json",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/final_layout_check.py",
+      "preserved_at": "docs/交付检查/final_layout_check.py",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/finalize_evidence.py",
+      "preserved_at": "docs/交付检查/finalize_evidence.py",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/inspect_assets.py",
+      "preserved_at": "docs/交付检查/inspect_assets.py",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/interaction-results.json",
+      "preserved_at": "docs/交付检查/interaction-results.json",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/interaction_check.py",
+      "preserved_at": "docs/交付检查/interaction_check.py",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/package_delivery.py",
+      "preserved_at": "docs/交付检查/package_delivery.py",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/polish.py",
+      "preserved_at": "docs/交付检查/polish.py",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/preservation-results.json",
+      "preserved_at": "docs/交付检查/preservation-results.json",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/progress-results.json",
+      "preserved_at": "docs/交付检查/progress-results.json",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/progress_check.py",
+      "preserved_at": "docs/交付检查/progress_check.py",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/puzzle_recheck.py",
+      "preserved_at": "docs/交付检查/puzzle_recheck.py",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/static-check.json",
+      "preserved_at": "docs/交付检查/static-check.json",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/upgrade.py",
+      "preserved_at": "docs/交付检查/upgrade.py",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/关键帧/ref-24.webp",
+      "preserved_at": "reference/screenshots/旧版视频关键帧/ref-24.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/关键帧/ref-27.webp",
+      "preserved_at": "reference/screenshots/旧版视频关键帧/ref-27.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/关键帧/ref-33.5.webp",
+      "preserved_at": "reference/screenshots/旧版视频关键帧/ref-33.5.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/关键帧/ref-35.webp",
+      "preserved_at": "reference/screenshots/旧版视频关键帧/ref-35.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/关键帧/video1-00.webp",
+      "preserved_at": "reference/screenshots/旧版视频关键帧/video1-00.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/关键帧/video1-01.webp",
+      "preserved_at": "reference/screenshots/旧版视频关键帧/video1-01.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/关键帧/video1-02.webp",
+      "preserved_at": "reference/screenshots/旧版视频关键帧/video1-02.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/关键帧/video1-03.webp",
+      "preserved_at": "reference/screenshots/旧版视频关键帧/video1-03.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/关键帧/video1-04.webp",
+      "preserved_at": "reference/screenshots/旧版视频关键帧/video1-04.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/关键帧/video1-05.webp",
+      "preserved_at": "reference/screenshots/旧版视频关键帧/video1-05.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/关键帧/video1-06.webp",
+      "preserved_at": "reference/screenshots/旧版视频关键帧/video1-06.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/关键帧/video1-07.webp",
+      "preserved_at": "reference/screenshots/旧版视频关键帧/video1-07.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/关键帧/video1-08.webp",
+      "preserved_at": "reference/screenshots/旧版视频关键帧/video1-08.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/关键帧/video1-09.webp",
+      "preserved_at": "reference/screenshots/旧版视频关键帧/video1-09.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/关键帧/video1-10.webp",
+      "preserved_at": "reference/screenshots/旧版视频关键帧/video1-10.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/关键帧/video1-11.webp",
+      "preserved_at": "reference/screenshots/旧版视频关键帧/video1-11.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/关键帧/video1-12.webp",
+      "preserved_at": "reference/screenshots/旧版视频关键帧/video1-12.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/关键帧/video1-13.webp",
+      "preserved_at": "reference/screenshots/旧版视频关键帧/video1-13.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/关键帧/video1-14.webp",
+      "preserved_at": "reference/screenshots/旧版视频关键帧/video1-14.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/关键帧/video1-15.webp",
+      "preserved_at": "reference/screenshots/旧版视频关键帧/video1-15.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/关键帧/video1-16.webp",
+      "preserved_at": "reference/screenshots/旧版视频关键帧/video1-16.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/关键帧/video1-17.webp",
+      "preserved_at": "reference/screenshots/旧版视频关键帧/video1-17.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/关键帧/video1-18.webp",
+      "preserved_at": "reference/screenshots/旧版视频关键帧/video1-18.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/关键帧/video1-19.webp",
+      "preserved_at": "reference/screenshots/旧版视频关键帧/video1-19.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/关键帧/video1-contact.webp",
+      "preserved_at": "reference/screenshots/旧版视频关键帧/video1-contact.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/关键帧/video2-00.webp",
+      "preserved_at": "reference/screenshots/旧版视频关键帧/video2-00.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/关键帧/video2-01.webp",
+      "preserved_at": "reference/screenshots/旧版视频关键帧/video2-01.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/关键帧/video2-02.webp",
+      "preserved_at": "reference/screenshots/旧版视频关键帧/video2-02.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/关键帧/video2-03.webp",
+      "preserved_at": "reference/screenshots/旧版视频关键帧/video2-03.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/关键帧/video2-04.webp",
+      "preserved_at": "reference/screenshots/旧版视频关键帧/video2-04.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/关键帧/video2-05.webp",
+      "preserved_at": "reference/screenshots/旧版视频关键帧/video2-05.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/关键帧/video2-06.webp",
+      "preserved_at": "reference/screenshots/旧版视频关键帧/video2-06.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/关键帧/video2-07.webp",
+      "preserved_at": "reference/screenshots/旧版视频关键帧/video2-07.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/关键帧/video2-08.webp",
+      "preserved_at": "reference/screenshots/旧版视频关键帧/video2-08.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/关键帧/video2-09.webp",
+      "preserved_at": "reference/screenshots/旧版视频关键帧/video2-09.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/关键帧/video2-10.webp",
+      "preserved_at": "reference/screenshots/旧版视频关键帧/video2-10.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/关键帧/video2-11.webp",
+      "preserved_at": "reference/screenshots/旧版视频关键帧/video2-11.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/关键帧/video2-12.webp",
+      "preserved_at": "reference/screenshots/旧版视频关键帧/video2-12.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/关键帧/video2-13.webp",
+      "preserved_at": "reference/screenshots/旧版视频关键帧/video2-13.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/关键帧/video2-14.webp",
+      "preserved_at": "reference/screenshots/旧版视频关键帧/video2-14.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/关键帧/video2-15.webp",
+      "preserved_at": "reference/screenshots/旧版视频关键帧/video2-15.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/关键帧/video2-16.webp",
+      "preserved_at": "reference/screenshots/旧版视频关键帧/video2-16.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/关键帧/video2-17.webp",
+      "preserved_at": "reference/screenshots/旧版视频关键帧/video2-17.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/关键帧/video2-18.webp",
+      "preserved_at": "reference/screenshots/旧版视频关键帧/video2-18.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/关键帧/video2-19.webp",
+      "preserved_at": "reference/screenshots/旧版视频关键帧/video2-19.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/关键帧/video2-contact.webp",
+      "preserved_at": "reference/screenshots/旧版视频关键帧/video2-contact.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/1440-color-repair.webp",
+      "preserved_at": "docs/交付检查/截图/1440-color-repair.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/1440-decode-centered-final.webp",
+      "preserved_at": "docs/交付检查/截图/1440-decode-centered-final.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/1440-decode-final.webp",
+      "preserved_at": "docs/交付检查/截图/1440-decode-final.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/1440-decode-last.webp",
+      "preserved_at": "docs/交付检查/截图/1440-decode-last.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/1440-decode.webp",
+      "preserved_at": "docs/交付检查/截图/1440-decode.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/1440-home.webp",
+      "preserved_at": "docs/交付检查/截图/1440-home.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/1440-repair-final.webp",
+      "preserved_at": "docs/交付检查/截图/1440-repair-final.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/1440-silk-puzzle.webp",
+      "preserved_at": "docs/交付检查/截图/1440-silk-puzzle.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/1440-sun-bird.webp",
+      "preserved_at": "docs/交付检查/截图/1440-sun-bird.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/1440-three-depth.webp",
+      "preserved_at": "docs/交付检查/截图/1440-three-depth.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/1440-three-final.webp",
+      "preserved_at": "docs/交付检查/截图/1440-three-final.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/1440-three-life.webp",
+      "preserved_at": "docs/交付检查/截图/1440-three-life.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/1440-three-sky.webp",
+      "preserved_at": "docs/交付检查/截图/1440-three-sky.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/390-color-repair.webp",
+      "preserved_at": "docs/交付检查/截图/390-color-repair.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/390-decode-centered-final.webp",
+      "preserved_at": "docs/交付检查/截图/390-decode-centered-final.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/390-decode-final.webp",
+      "preserved_at": "docs/交付检查/截图/390-decode-final.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/390-decode-last.webp",
+      "preserved_at": "docs/交付检查/截图/390-decode-last.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/390-decode.webp",
+      "preserved_at": "docs/交付检查/截图/390-decode.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/390-encounter-completed.webp",
+      "preserved_at": "docs/交付检查/截图/390-encounter-completed.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/390-gate-completed.webp",
+      "preserved_at": "docs/交付检查/截图/390-gate-completed.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/390-heaven-completed.webp",
+      "preserved_at": "docs/交付检查/截图/390-heaven-completed.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/390-home.webp",
+      "preserved_at": "docs/交付检查/截图/390-home.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/390-human-completed.webp",
+      "preserved_at": "docs/交付检查/截图/390-human-completed.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/390-no-scroll-timeline.webp",
+      "preserved_at": "docs/交付检查/截图/390-no-scroll-timeline.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/390-puzzle-completed.webp",
+      "preserved_at": "docs/交付检查/截图/390-puzzle-completed.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/390-reduced-motion.webp",
+      "preserved_at": "docs/交付检查/截图/390-reduced-motion.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/390-repair-final.webp",
+      "preserved_at": "docs/交付检查/截图/390-repair-final.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/390-silk-puzzle.webp",
+      "preserved_at": "docs/交付检查/截图/390-silk-puzzle.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/390-sun-bird.webp",
+      "preserved_at": "docs/交付检查/截图/390-sun-bird.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/390-three-depth.webp",
+      "preserved_at": "docs/交付检查/截图/390-three-depth.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/390-three-final.webp",
+      "preserved_at": "docs/交付检查/截图/390-three-final.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/390-three-life.webp",
+      "preserved_at": "docs/交付检查/截图/390-three-life.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/390-three-sky.webp",
+      "preserved_at": "docs/交付检查/截图/390-three-sky.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/390-underworld-completed.webp",
+      "preserved_at": "docs/交付检查/截图/390-underworld-completed.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/768-color-repair.webp",
+      "preserved_at": "docs/交付检查/截图/768-color-repair.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/768-decode-centered-final.webp",
+      "preserved_at": "docs/交付检查/截图/768-decode-centered-final.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/768-decode-final.webp",
+      "preserved_at": "docs/交付检查/截图/768-decode-final.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/768-decode-last.webp",
+      "preserved_at": "docs/交付检查/截图/768-decode-last.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/768-decode.webp",
+      "preserved_at": "docs/交付检查/截图/768-decode.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/768-home.webp",
+      "preserved_at": "docs/交付检查/截图/768-home.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/768-repair-final.webp",
+      "preserved_at": "docs/交付检查/截图/768-repair-final.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/768-silk-puzzle.webp",
+      "preserved_at": "docs/交付检查/截图/768-silk-puzzle.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/768-sun-bird.webp",
+      "preserved_at": "docs/交付检查/截图/768-sun-bird.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/768-three-depth.webp",
+      "preserved_at": "docs/交付检查/截图/768-three-depth.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/768-three-final.webp",
+      "preserved_at": "docs/交付检查/截图/768-three-final.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/768-three-life.webp",
+      "preserved_at": "docs/交付检查/截图/768-three-life.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/768-three-sky.webp",
+      "preserved_at": "docs/交付检查/截图/768-three-sky.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/wheel-0.webp",
+      "preserved_at": "docs/交付检查/截图/wheel-0.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/wheel-1.webp",
+      "preserved_at": "docs/交付检查/截图/wheel-1.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/wheel-2.webp",
+      "preserved_at": "docs/交付检查/截图/wheel-2.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/wheel-3.webp",
+      "preserved_at": "docs/交付检查/截图/wheel-3.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/截图/wheel-4.webp",
+      "preserved_at": "docs/交付检查/截图/wheel-4.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/文件变更清单.json",
+      "preserved_at": "docs/交付检查/文件变更清单.json",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查/素材预览.webp",
+      "preserved_at": "docs/交付检查/素材预览.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "交付检查-截图与测试.zip",
+      "preserved_at": "backups/交付检查-截图与测试.zip",
+      "sha256_match": true
+    },
+    {
+      "original": "交付说明.txt",
+      "preserved_at": "docs/交付说明.txt",
+      "sha256_match": true
+    },
+    {
+      "original": "原版完整备份-20261128.zip",
+      "preserved_at": "backups/原版完整备份-20261128.zip",
+      "sha256_match": true
+    },
+    {
+      "original": "打开网站.html",
+      "preserved_at": "backups/原打开网站.html",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/.DS_Store",
+      "preserved_at": "backups/source-history/原运行项目/.DS_Store",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/.DS_Store",
+      "preserved_at": "backups/source-history/原运行项目/assets/.DS_Store",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/act2-corridor/curtain-left.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/act2-corridor/curtain-left.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/act2-corridor/curtain-right.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/act2-corridor/curtain-right.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/act2-corridor/offerings.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/act2-corridor/offerings.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/audio/silk-loop.m4a",
+      "preserved_at": "backups/source-history/原运行项目/assets/audio/silk-loop.m4a",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/backgrounds/encounter-lakeshore.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/backgrounds/encounter-lakeshore.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/backgrounds/gate.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/backgrounds/gate.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/backgrounds/heaven.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/backgrounds/heaven.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/backgrounds/human.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/backgrounds/human.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/backgrounds/intro.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/backgrounds/intro.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/backgrounds/paper-texture-cropped.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/backgrounds/paper-texture-cropped.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/backgrounds/underworld.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/backgrounds/underworld.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/encounter/envoys.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/encounter/envoys.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/encounter/xinzhui-maids.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/encounter/xinzhui-maids.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fh_part1_bg-Db812tz1.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/fh_part1_bg-Db812tz1.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fh_part1_bg1-DZKVHInC.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/fh_part1_bg1-DZKVHInC.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fh_part1_lw3-BDqJUJ3Z.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/fh_part1_lw3-BDqJUJ3Z.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fh_part1_lw4-BFxUKgky.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/fh_part1_lw4-BFxUKgky.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fh_part8_yun01-D78p76SP.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/fh_part8_yun01-D78p76SP.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fh_part8_yun02-BQu_L6bM.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/fh_part8_yun02-BQu_L6bM.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/crop-encounter.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/fullframe/crop-encounter.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/crop-gate.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/fullframe/crop-gate.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/crop-heaven.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/fullframe/crop-heaven.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/crop-human.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/fullframe/crop-human.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/crop-underworld.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/fullframe/crop-underworld.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/puzzle-encounter.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/fullframe/puzzle-encounter.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/puzzle-gate.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/fullframe/puzzle-gate.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/puzzle-heaven.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/fullframe/puzzle-heaven.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/puzzle-human.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/fullframe/puzzle-human.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/puzzle-underworld.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/fullframe/puzzle-underworld.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/silk-linework.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/fullframe/silk-linework.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/fullframe/silk-map.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/fullframe/silk-map.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/bird.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/mobile/bird.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/cloud-back.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/mobile/cloud-back.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/earth.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/mobile/earth.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/gate-left.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/mobile/gate-left.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/gate-right.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/mobile/gate-right.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/giant.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/mobile/giant.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/rider-left.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/mobile/rider-left.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/rider-right.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/mobile/rider-right.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/mobile/shore.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/mobile/shore.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/banquet.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/painting/banquet.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/beasts.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/painting/beasts.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/bird.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/painting/bird.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/canopy.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/painting/canopy.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/deity.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/painting/deity.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/dragons.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/painting/dragons.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/earth.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/painting/earth.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/fish.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/painting/fish.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/gate-left.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/painting/gate-left.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/gate-right.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/painting/gate-right.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/giant.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/painting/giant.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/moon.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/painting/moon.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/rider-left.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/painting/rider-left.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/rider-right.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/painting/rider-right.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/roof.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/painting/roof.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/sun.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/painting/sun.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/painting/underworld.webp",
+      "preserved_at": "backups/source-history/原运行项目/assets/painting/underworld.webp",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/assets/wheel/cloud-rim.svg",
+      "preserved_at": "backups/source-history/原运行项目/assets/wheel/cloud-rim.svg",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/css/decode-gallery.css",
+      "preserved_at": "backups/source-history/原运行项目/css/decode-gallery.css",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/css/decode-scenery.css",
+      "preserved_at": "backups/source-history/原运行项目/css/decode-scenery.css",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/css/decode.css",
+      "preserved_at": "backups/source-history/原运行项目/css/decode.css",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/css/exhibition-polish.css",
+      "preserved_at": "backups/source-history/原运行项目/css/exhibition-polish.css",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/css/focus-intro.css",
+      "preserved_at": "backups/source-history/原运行项目/css/focus-intro.css",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/css/home.css",
+      "preserved_at": "backups/source-history/原运行项目/css/home.css",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/css/ink-navigation.css",
+      "preserved_at": "backups/source-history/原运行项目/css/ink-navigation.css",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/css/journey.css",
+      "preserved_at": "backups/source-history/原运行项目/css/journey.css",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/css/motion-polish.css",
+      "preserved_at": "backups/source-history/原运行项目/css/motion-polish.css",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/css/paper-surface.css",
+      "preserved_at": "backups/source-history/原运行项目/css/paper-surface.css",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/css/prologue-light.css",
+      "preserved_at": "backups/source-history/原运行项目/css/prologue-light.css",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/css/realm-coda.css",
+      "preserved_at": "backups/source-history/原运行项目/css/realm-coda.css",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/css/realm-depth.css",
+      "preserved_at": "backups/source-history/原运行项目/css/realm-depth.css",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/css/realm-exploration.css",
+      "preserved_at": "backups/source-history/原运行项目/css/realm-exploration.css",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/css/realm-ink-entry.css",
+      "preserved_at": "backups/source-history/原运行项目/css/realm-ink-entry.css",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/css/realm-inspection.css",
+      "preserved_at": "backups/source-history/原运行项目/css/realm-inspection.css",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/css/realm-repair.css",
+      "preserved_at": "backups/source-history/原运行项目/css/realm-repair.css",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/css/silk-puzzle.css",
+      "preserved_at": "backups/source-history/原运行项目/css/silk-puzzle.css",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/css/silk-reveal.css",
+      "preserved_at": "backups/source-history/原运行项目/css/silk-reveal.css",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/css/soundscape.css",
+      "preserved_at": "backups/source-history/原运行项目/css/soundscape.css",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/css/standalone.css",
+      "preserved_at": "backups/source-history/原运行项目/css/standalone.css",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/css/story.css",
+      "preserved_at": "backups/source-history/原运行项目/css/story.css",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/css/three-realms.css",
+      "preserved_at": "backups/source-history/原运行项目/css/three-realms.css",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/css/wheel.css",
+      "preserved_at": "backups/source-history/原运行项目/css/wheel.css",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/fonts/painting-subset.woff2",
+      "preserved_at": "backups/source-history/原运行项目/fonts/painting-subset.woff2",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/html/decode/giant-hands.html",
+      "preserved_at": "backups/source-history/原运行项目/html/decode/giant-hands.html",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/html/decode/identify-xinzhui.html",
+      "preserved_at": "backups/source-history/原运行项目/html/decode/identify-xinzhui.html",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/html/decode/sun-bird.html",
+      "preserved_at": "backups/source-history/原运行项目/html/decode/sun-bird.html",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/html/decode/twin-gates.html",
+      "preserved_at": "backups/source-history/原运行项目/html/decode/twin-gates.html",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/html/decode/vessels.html",
+      "preserved_at": "backups/source-history/原运行项目/html/decode/vessels.html",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/html/realms/encounter.html",
+      "preserved_at": "backups/source-history/原运行项目/html/realms/encounter.html",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/html/realms/gate.html",
+      "preserved_at": "backups/source-history/原运行项目/html/realms/gate.html",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/html/realms/heaven.html",
+      "preserved_at": "backups/source-history/原运行项目/html/realms/heaven.html",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/html/realms/human.html",
+      "preserved_at": "backups/source-history/原运行项目/html/realms/human.html",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/html/realms/underworld.html",
+      "preserved_at": "backups/source-history/原运行项目/html/realms/underworld.html",
+      "sha256_match": true
+    },
+    {
+      "original": "椹帇鍫嗙綉绔欐渶缁堢増/index.html",
+      "preserved_at": "backups/source-history/原运行项目/index.html",
+      "sha256_match": true
+    },
+    {
+      "original": "汉梦 · 马王堆｜27号.mp4",
+      "preserved_at": "reference/videos/07-汉梦交互参考.mp4",
+      "sha256_match": true
+    },
+    {
+      "original": "示范111-29 14-27-40.mp4",
+      "preserved_at": "reference/videos/02-示范1.mp4",
+      "sha256_match": true
+    },
+    {
+      "original": "示范2 2026-11-29 14-29-03.mp4",
+      "preserved_at": "reference/videos/04-示范2.mp4",
+      "sha256_match": true
+    },
+    {
+      "original": "问题1 2026-11-29 14-22-22.mp4",
+      "preserved_at": "reference/videos/01-问题1.mp4",
+      "sha256_match": true
+    },
+    {
+      "original": "问题2 2026-11-29 14-25-31.mp4",
+      "preserved_at": "reference/videos/03-问题2.mp4",
+      "sha256_match": true
+    },
+    {
+      "original": "五境内容.mp4",
+      "preserved_at": "reference/videos/05-五境内容.mp4",
+      "sha256_match": true
+    }
+  ],
+  "supplemental_original_file_count": 1,
+  "total_preserved_original_files": 431,
+  "supplemental_backup": "backups\\新增五境视频原始备份-20261129.zip"
+}

@@ -1,0 +1,18 @@
+[32mServing "D:\桌面C\交互课程\汉梦\马王堆网站最终版 - 修改" at http://127.0.0.1:8766[39m
+[36mReady for changes[39m
+[36mChange detected[39m assets\file_0000000026848212a4ac1a156edd9145.gif
+[31mERROR:[39m Error: EBUSY: resource busy or locked, watch 'assets\第一境 2026-11-30 15-57-27.mp4'
+    at FSWatcher.<computed> (node:internal/fs/watchers:323:19)
+    at Object.watch (node:fs:2608:36)
+    at createFsWatchInstance (C:\Users\honor\.vscode\extensions\ritwickdey.liveserver-5.7.10\node_modules\chokidar\lib\nodefs-handler.js:119:15)
+    at setFsWatchListener (C:\Users\honor\.vscode\extensions\ritwickdey.liveserver-5.7.10\node_modules\chokidar\lib\nodefs-handler.js:166:15)
+    at NodeFsHandler._watchWithNodeFs (C:\Users\honor\.vscode\extensions\ritwickdey.liveserver-5.7.10\node_modules\chokidar\lib\nodefs-handler.js:331:14)
+    at NodeFsHandler._handleFile (C:\Users\honor\.vscode\extensions\ritwickdey.liveserver-5.7.10\node_modules\chokidar\lib\nodefs-handler.js:395:23)
+    at NodeFsHandler._addToNodeFs (C:\Users\honor\.vscode\extensions\ritwickdey.liveserver-5.7.10\node_modules\chokidar\lib\nodefs-handler.js:637:21) {
+  errno: -4082,
+  syscall: 'watch',
+  code: 'EBUSY',
+  path: 'assets\\第一境 2026-11-30 15-57-27.mp4',
+  filename: 'assets\\第一境 2026-11-30 15-57-27.mp4'
+}
+[36mChange detected[39m assets\第一境 2026-11-30 15-57-27.mp4

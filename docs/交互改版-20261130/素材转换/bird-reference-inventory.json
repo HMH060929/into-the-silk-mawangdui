@@ -1,0 +1,95 @@
+{
+  "count": 10,
+  "references": [
+    {
+      "file": "html/realms/encounter.html",
+      "line": 57,
+      "column": 1383,
+      "reference": "../../assets/mobile/bird.webp",
+      "old_asset": "assets/mobile/bird.webp",
+      "new_asset": "assets/painting/bird-animated.webp",
+      "context": "abel=\"查看鸟形图像\"><picture><source media=\"(max-width:760px)\" srcset=\"../../assets/mobile/bird.webp\" type=\"image/webp\"><img src=\"../../assets/painting/bird.webp\" alt=\"人间上方展翼的鸟形图像\"></picture"
+    },
+    {
+      "file": "html/realms/encounter.html",
+      "line": 57,
+      "column": 1442,
+      "reference": "../../assets/painting/bird.webp",
+      "old_asset": "assets/painting/bird.webp",
+      "new_asset": "assets/painting/bird-animated.webp",
+      "context": "cset=\"../../assets/mobile/bird.webp\" type=\"image/webp\"><img src=\"../../assets/painting/bird.webp\" alt=\"人间上方展翼的鸟形图像\"></picture></label></div><div class=\"people\"><div class=\"layer envoys f"
+    },
+    {
+      "file": "html/realms/encounter.html",
+      "line": 80,
+      "column": 86,
+      "reference": "../../assets/mobile/bird.webp",
+      "old_asset": "assets/mobile/bird.webp",
+      "new_asset": "assets/painting/bird-animated.webp",
+      "context": "reveal-image\"><picture><source media=\"(max-width:760px)\" srcset=\"../../assets/mobile/bird.webp\"><img src=\"../../assets/painting/bird.webp\" alt=\"\" loading=\"lazy\" decoding=\"async\"></pict"
+    },
+    {
+      "file": "html/realms/encounter.html",
+      "line": 80,
+      "column": 127,
+      "reference": "../../assets/painting/bird.webp",
+      "old_asset": "assets/painting/bird.webp",
+      "new_asset": "assets/painting/bird-animated.webp",
+      "context": "x-width:760px)\" srcset=\"../../assets/mobile/bird.webp\"><img src=\"../../assets/painting/bird.webp\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture></div>\n        <figcaption><a href=\"#en"
+    },
+    {
+      "file": "html/realms/encounter.html",
+      "line": 159,
+      "column": 43,
+      "reference": "../../assets/painting/bird.webp",
+      "old_asset": "assets/painting/bird.webp",
+      "new_asset": "assets/painting/bird-animated.webp",
+      "context": "e class=\"explore-art\">\n        <img class=\"explore-subject\" src=\"../../assets/painting/bird.webp\" alt=\"展翼鸟形，帛画局部\" loading=\"lazy\" decoding=\"async\">\n      </figure>\n      <div class=\"explo"
+    },
+    {
+      "file": "html/realms/human.html",
+      "line": 56,
+      "column": 2152,
+      "reference": "../../assets/mobile/bird.webp",
+      "old_asset": "assets/mobile/bird.webp",
+      "new_asset": "assets/painting/bird-animated.webp",
+      "context": "bel=\"查看人鸟形图像\"><picture><source media=\"(max-width:760px)\" srcset=\"../../assets/mobile/bird.webp\" type=\"image/webp\"><img src=\"../../assets/painting/bird.webp\" alt=\"展翼的鸟形图像\"></picture></l"
+    },
+    {
+      "file": "html/realms/human.html",
+      "line": 56,
+      "column": 2211,
+      "reference": "../../assets/painting/bird.webp",
+      "old_asset": "assets/painting/bird.webp",
+      "new_asset": "assets/painting/bird-animated.webp",
+      "context": "cset=\"../../assets/mobile/bird.webp\" type=\"image/webp\"><img src=\"../../assets/painting/bird.webp\" alt=\"展翼的鸟形图像\"></picture></label></div><span class=\"art-ground\"></span></div><details cla"
+    },
+    {
+      "file": "html/realms/human.html",
+      "line": 74,
+      "column": 86,
+      "reference": "../../assets/mobile/bird.webp",
+      "old_asset": "assets/mobile/bird.webp",
+      "new_asset": "assets/painting/bird-animated.webp",
+      "context": "reveal-image\"><picture><source media=\"(max-width:760px)\" srcset=\"../../assets/mobile/bird.webp\"><img src=\"../../assets/painting/bird.webp\" alt=\"\" loading=\"lazy\" decoding=\"async\"></pict"
+    },
+    {
+      "file": "html/realms/human.html",
+      "line": 74,
+      "column": 127,
+      "reference": "../../assets/painting/bird.webp",
+      "old_asset": "assets/painting/bird.webp",
+      "new_asset": "assets/painting/bird-animated.webp",
+      "context": "x-width:760px)\" srcset=\"../../assets/mobile/bird.webp\"><img src=\"../../assets/painting/bird.webp\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture></div>\n        <figcaption><a href=\"#hu"
+    },
+    {
+      "file": "html/realms/human.html",
+      "line": 140,
+      "column": 43,
+      "reference": "../../assets/painting/bird.webp",
+      "old_asset": "assets/painting/bird.webp",
+      "new_asset": "assets/painting/bird-animated.webp",
+      "context": "e class=\"explore-art\">\n        <img class=\"explore-subject\" src=\"../../assets/painting/bird.webp\" alt=\"展翼的人鸟形图像，帛画局部\" loading=\"lazy\" decoding=\"async\">\n      </figure>\n      <div class=\"e"
+    }
+  ]
+}

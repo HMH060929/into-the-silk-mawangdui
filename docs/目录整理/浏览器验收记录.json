@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-29",
+  "base_url": "http://127.0.0.1:8766",
+  "home": {
+    "title": "一帛入梦｜马王堆 T 形帛画",
+    "visual_checked": true,
+    "stylesheet_count": 13,
+    "h1_font": "Painting, \"Songti SC\", STSong, serif",
+    "h1_size": "110px",
+    "loaded_img_elements": 29,
+    "broken_images": [],
+    "audio": {"duration": 36.096, "readyState": 4, "error": null}
+  },
+  "gate_detail": {
+    "url": "http://127.0.0.1:8766/html/realms/gate.html",
+    "visual_checked": true,
+    "cloud_asset_loaded": true,
+    "font_status": "loaded",
+    "painting_font_check": true,
+    "broken_images": [],
+    "pending_image_elements": 4,
+    "all_pending_images_use_lazy_loading": true
+  },
+  "vessels_detail": {
+    "url": "http://127.0.0.1:8766/html/decode/vessels.html",
+    "visual_checked": true,
+    "broken_images": [],
+    "font_status": "loaded",
+    "return_home_link_verified_url": "http://127.0.0.1:8766/index.html"
+  },
+  "launcher_redirect_verified_url": "http://127.0.0.1:8766/index.html",
+  "final_browser_page": "http://127.0.0.1:8766/index.html",
+  "scope": "Browser spot checks plus complete local/HTTP resource audit. Lazy images were not forced eager; all corresponding files were separately checked over HTTP and decoded."
+}
