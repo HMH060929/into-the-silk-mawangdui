@@ -1,0 +1,49 @@
+一帛入梦 · 图片资产上传准备报告
+
+{
+  "project": "D:\\桌面C\\交互课程\\汉梦\\into-the-silk-mawangdui",
+  "upload_directory": "D:\\桌面C\\交互课程\\汉梦\\into-the-silk-mawangdui\\cloudinary-upload",
+  "total_images_in_current_project": 312,
+  "website_used_images": 82,
+  "prepared_unused_images": 39,
+  "inactive_css_only": 0,
+  "reference_screenshot_archive_images": 191,
+  "needs_review": 0,
+  "original_webp_reused": 78,
+  "png_to_webp": 0,
+  "jpg_to_webp": 0,
+  "other_conversions": 0,
+  "svg_uploads": 4,
+  "svg_project_total": 4,
+  "transparent_raster_uploads": 70,
+  "animated_uploads": 16,
+  "exact_duplicate_groups": 3,
+  "exact_duplicate_extra_files": 3,
+  "suspected_duplicate_pairs": 98,
+  "missing_images": 0,
+  "upload_bytes_before": 28555702,
+  "upload_bytes_after": 28555702,
+  "size_change_bytes": 0,
+  "category_counts": {
+    "second-realm": 12,
+    "common": 26,
+    "painting-decode": 3,
+    "first-realm": 17,
+    "fourth-realm": 12,
+    "fifth-realm": 6,
+    "third-realm": 6
+  },
+  "source_files_unchanged": true,
+  "html_css_svg_font_files_unchanged": true,
+  "git_branches_unchanged": true,
+  "cloudinary_upload_performed": false,
+  "website_links_replaced": 0,
+  "data_uri_svg_note": "Inline SVG icons remain embedded; no separate upload needed."
+}
+
+上传方式：仅将 cloudinary-upload 下的图片按现有分类上传到 Cloudinary 的 yiborumeng 对应目录。不要上传项目根目录、管理 CSV、.env、文档或备份。
+文件名对应 asset_id；保留目录结构，Cloudinary 实际 public_id 以平台返回为准。
+上传后在 cloudinary-url-map.csv 填入每张图的真实 cloudinary_secure_url，并将 upload_status 改为 uploaded；保持 asset_id 不变，将该表交回。
+SVG 保留矢量；16 张动画 WebP 未转为静态。正式网页源文件未做任何修改。
+未使用与参考素材见 unused-assets-review.csv；疑似相似项仅供人工确认，不自动合并。
+此前找回的 30 张场景 PNG 仍在仓库外备份目录，不计入本项目当前图片总数，未混入正式上传包。

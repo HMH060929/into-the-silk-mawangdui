@@ -1,0 +1,102 @@
+﻿kind,files,distance,sha256,action
+exact_sha256,docs/交互改版-20261130/参考分析/02-示范1-08.85s.jpg;docs/交互改版-20261130/参考分析/02-示范1-09.63s.jpg,0,5bba854f1c98e12c80039e8bebf52eb584f58cbebe8287918eae7aa60c968c14,retain_originals
+exact_sha256,docs/交互改版-20261130/参考分析/03-问题2-00.96s.jpg;docs/交互改版-20261130/参考分析/03-问题2-01.92s.jpg,0,090878cee1cf1e6b4c5b63a7ea396bd86e0c0a6dd76a00f932ad02bf390ce2fc,retain_originals
+exact_sha256,docs/交互改版-20261130/参考分析/04-示范2-03.39s.jpg;docs/交互改版-20261130/参考分析/示范2连续运动-3.4s.jpg,0,342ab8756e471c03a7820e2d533f3e9e3399d347549096f17cf6c0fa735f13cd,retain_originals
+possible_visual_match,assets/decode/explorer/giant-hands-subject.webp;assets/painting/giant-animated.webp,0,,manual_review_only
+possible_visual_match,assets/decode/explorer/identify-xinzhui-subject.webp;assets/encounter/xinzhui-maids-animated.webp,0,,manual_review_only
+possible_visual_match,assets/decode/explorer/vessels-subject.webp;assets/painting/banquet-animated.webp,0,,manual_review_only
+possible_visual_match,assets/fh_part1_bg1-DZKVHInC.webp;assets/mobile/shore.webp,0,,manual_review_only
+possible_visual_match,assets/fh_part8_yun01-D78p76SP.webp;assets/mobile/cloud-back.webp,1,,manual_review_only
+possible_visual_match,assets/file_0000000026848212a4ac1a156edd9145.gif;docs/交互改版-20261130/素材转换/bird-animated-faithful-black.webp,0,,manual_review_only
+possible_visual_match,assets/mobile/bird.webp;assets/painting/bird.webp,0,,manual_review_only
+possible_visual_match,assets/mobile/earth.webp;assets/painting/earth.webp,0,,manual_review_only
+possible_visual_match,assets/mobile/gate-left.webp;assets/painting/gate-left.webp,0,,manual_review_only
+possible_visual_match,assets/mobile/gate-right.webp;assets/painting/gate-right.webp,0,,manual_review_only
+possible_visual_match,assets/mobile/giant.webp;assets/painting/giant.webp,1,,manual_review_only
+possible_visual_match,assets/mobile/rider-left.webp;assets/painting/rider-left.webp,0,,manual_review_only
+possible_visual_match,assets/mobile/rider-right.webp;assets/painting/rider-right.webp,0,,manual_review_only
+possible_visual_match,assets/realms/fifth/title-riyue-calligraphy.png;assets/realms/fifth/title-riyue-calligraphy.webp,0,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/01-问题1-00.00s.jpg;docs/交互改版-20261130/参考分析/01-问题1-00.81s.jpg,0,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/01-问题1-00.00s.jpg;docs/交互改版-20261130/参考分析/01-问题1-01.62s.jpg,0,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/01-问题1-00.00s.jpg;docs/交互改版-20261130/参考分析/01-问题1-02.43s.jpg,1,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/01-问题1-00.81s.jpg;docs/交互改版-20261130/参考分析/01-问题1-01.62s.jpg,0,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/01-问题1-00.81s.jpg;docs/交互改版-20261130/参考分析/01-问题1-02.43s.jpg,1,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/01-问题1-01.62s.jpg;docs/交互改版-20261130/参考分析/01-问题1-02.43s.jpg,1,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/01-问题1-06.48s.jpg;docs/交互改版-20261130/参考分析/01-问题1-07.29s.jpg,1,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/01-问题1-06.48s.jpg;docs/交互改版-20261130/参考分析/01-问题1-08.10s.jpg,1,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/01-问题1-06.48s.jpg;docs/交互改版-20261130/参考分析/01-问题1-08.81s.jpg,0,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/01-问题1-07.29s.jpg;docs/交互改版-20261130/参考分析/01-问题1-08.10s.jpg,0,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/01-问题1-07.29s.jpg;docs/交互改版-20261130/参考分析/01-问题1-08.81s.jpg,1,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/01-问题1-08.10s.jpg;docs/交互改版-20261130/参考分析/01-问题1-08.81s.jpg,1,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/02-示范1-00.00s.jpg;docs/交互改版-20261130/参考分析/02-示范1-00.88s.jpg,0,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/02-示范1-00.00s.jpg;docs/交互改版-20261130/参考分析/02-示范1-01.77s.jpg,0,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/02-示范1-00.00s.jpg;docs/交互改版-20261130/参考分析/02-示范1-02.65s.jpg,1,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/02-示范1-00.00s.jpg;docs/交互改版-20261130/参考分析/02-示范1-03.54s.jpg,0,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/02-示范1-00.88s.jpg;docs/交互改版-20261130/参考分析/02-示范1-01.77s.jpg,0,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/02-示范1-00.88s.jpg;docs/交互改版-20261130/参考分析/02-示范1-02.65s.jpg,1,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/02-示范1-00.88s.jpg;docs/交互改版-20261130/参考分析/02-示范1-03.54s.jpg,0,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/02-示范1-01.77s.jpg;docs/交互改版-20261130/参考分析/02-示范1-02.65s.jpg,1,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/02-示范1-01.77s.jpg;docs/交互改版-20261130/参考分析/02-示范1-03.54s.jpg,0,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/02-示范1-02.65s.jpg;docs/交互改版-20261130/参考分析/02-示范1-03.54s.jpg,1,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/03-问题2-00.00s.jpg;docs/交互改版-20261130/参考分析/03-问题2-00.96s.jpg,2,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/03-问题2-00.00s.jpg;docs/交互改版-20261130/参考分析/03-问题2-01.92s.jpg,2,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/03-问题2-00.00s.jpg;docs/交互改版-20261130/参考分析/03-问题2-02.89s.jpg,1,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/03-问题2-00.00s.jpg;docs/交互改版-20261130/参考分析/03-问题2-03.85s.jpg,1,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/03-问题2-02.89s.jpg;docs/交互改版-20261130/参考分析/03-问题2-03.85s.jpg,0,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/03-问题2-09.62s.jpg;docs/交互改版-20261130/参考分析/03-问题2-10.48s.jpg,1,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/04-示范2-00.00s.jpg;docs/交互改版-20261130/参考分析/04-示范2-01.13s.jpg,1,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/04-示范2-00.00s.jpg;docs/交互改版-20261130/参考分析/04-示范2-02.26s.jpg,2,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/04-示范2-00.00s.jpg;docs/交互改版-20261130/参考分析/示范2连续运动-2.6s.jpg,2,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/04-示范2-00.00s.jpg;docs/交互改版-20261130/参考分析/示范2连续运动-2.8s.jpg,1,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/04-示范2-01.13s.jpg;docs/交互改版-20261130/参考分析/04-示范2-02.26s.jpg,1,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/04-示范2-01.13s.jpg;docs/交互改版-20261130/参考分析/示范2连续运动-2.6s.jpg,1,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/04-示范2-01.13s.jpg;docs/交互改版-20261130/参考分析/示范2连续运动-2.8s.jpg,0,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/04-示范2-02.26s.jpg;docs/交互改版-20261130/参考分析/示范2连续运动-2.6s.jpg,0,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/04-示范2-02.26s.jpg;docs/交互改版-20261130/参考分析/示范2连续运动-2.8s.jpg,1,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/04-示范2-04.52s.jpg;docs/交互改版-20261130/参考分析/示范2连续运动-4.4s.jpg,2,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/04-示范2-10.17s.jpg;docs/交互改版-20261130/参考分析/示范2连续运动-4.8s.jpg,2,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/04-示范2-11.30s.jpg;docs/交互改版-20261130/参考分析/04-示范2-12.33s.jpg,1,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/示范2连续运动-2.6s.jpg;docs/交互改版-20261130/参考分析/示范2连续运动-2.8s.jpg,1,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/第一境 2026-11-30 15-57-27-00.20s.jpg;docs/交互改版-20261130/参考分析/第一境 2026-11-30 15-57-27-02.00s.jpg,0,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/第一境 2026-11-30 15-57-27-00.20s.jpg;docs/交互改版-20261130/参考分析/第一境 2026-11-30 15-57-27-04.00s.jpg,2,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/第一境 2026-11-30 15-57-27-02.00s.jpg;docs/交互改版-20261130/参考分析/第一境 2026-11-30 15-57-27-04.00s.jpg,2,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/第一境 2026-11-30 15-57-27-08.00s.jpg;docs/交互改版-20261130/参考分析/第一境 2026-11-30 15-57-27-10.00s.jpg,0,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/第一境 2026-11-30 15-57-27-08.00s.jpg;docs/交互改版-20261130/参考分析/第一境 2026-11-30 15-57-27-12.00s.jpg,0,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/第一境 2026-11-30 15-57-27-08.00s.jpg;docs/交互改版-20261130/参考分析/第一境 2026-11-30 15-57-27-14.00s.jpg,0,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/第一境 2026-11-30 15-57-27-08.00s.jpg;docs/交互改版-20261130/参考分析/第一境 2026-11-30 15-57-27-16.00s.jpg,0,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/第一境 2026-11-30 15-57-27-08.00s.jpg;docs/交互改版-20261130/参考分析/第一境 2026-11-30 15-57-27-18.00s.jpg,0,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/第一境 2026-11-30 15-57-27-08.00s.jpg;docs/交互改版-20261130/参考分析/第一境 2026-11-30 15-57-27-20.00s.jpg,0,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/第一境 2026-11-30 15-57-27-10.00s.jpg;docs/交互改版-20261130/参考分析/第一境 2026-11-30 15-57-27-12.00s.jpg,0,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/第一境 2026-11-30 15-57-27-10.00s.jpg;docs/交互改版-20261130/参考分析/第一境 2026-11-30 15-57-27-14.00s.jpg,0,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/第一境 2026-11-30 15-57-27-10.00s.jpg;docs/交互改版-20261130/参考分析/第一境 2026-11-30 15-57-27-16.00s.jpg,0,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/第一境 2026-11-30 15-57-27-10.00s.jpg;docs/交互改版-20261130/参考分析/第一境 2026-11-30 15-57-27-18.00s.jpg,0,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/第一境 2026-11-30 15-57-27-10.00s.jpg;docs/交互改版-20261130/参考分析/第一境 2026-11-30 15-57-27-20.00s.jpg,0,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/第一境 2026-11-30 15-57-27-12.00s.jpg;docs/交互改版-20261130/参考分析/第一境 2026-11-30 15-57-27-14.00s.jpg,0,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/第一境 2026-11-30 15-57-27-12.00s.jpg;docs/交互改版-20261130/参考分析/第一境 2026-11-30 15-57-27-16.00s.jpg,0,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/第一境 2026-11-30 15-57-27-12.00s.jpg;docs/交互改版-20261130/参考分析/第一境 2026-11-30 15-57-27-18.00s.jpg,0,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/第一境 2026-11-30 15-57-27-12.00s.jpg;docs/交互改版-20261130/参考分析/第一境 2026-11-30 15-57-27-20.00s.jpg,0,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/第一境 2026-11-30 15-57-27-14.00s.jpg;docs/交互改版-20261130/参考分析/第一境 2026-11-30 15-57-27-16.00s.jpg,0,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/第一境 2026-11-30 15-57-27-14.00s.jpg;docs/交互改版-20261130/参考分析/第一境 2026-11-30 15-57-27-18.00s.jpg,0,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/第一境 2026-11-30 15-57-27-14.00s.jpg;docs/交互改版-20261130/参考分析/第一境 2026-11-30 15-57-27-20.00s.jpg,0,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/第一境 2026-11-30 15-57-27-16.00s.jpg;docs/交互改版-20261130/参考分析/第一境 2026-11-30 15-57-27-18.00s.jpg,0,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/第一境 2026-11-30 15-57-27-16.00s.jpg;docs/交互改版-20261130/参考分析/第一境 2026-11-30 15-57-27-20.00s.jpg,0,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/参考分析/第一境 2026-11-30 15-57-27-18.00s.jpg;docs/交互改版-20261130/参考分析/第一境 2026-11-30 15-57-27-20.00s.jpg,0,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/素材转换/bird-animated-final-encoded.webp;docs/交互改版-20261130/素材转换/transparent-final-frame-0.png,0,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/素材转换/bird-animated-final-encoded.webp;docs/交互改版-20261130/素材转换/transparent-processed-0.png,1,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/素材转换/bird-transparent-all-frames-paper-v2.jpg;docs/交互改版-20261130/素材转换/bird-transparent-all-frames-paper.jpg,1,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/素材转换/bird-transparent-all-frames-teal-v2.jpg;docs/交互改版-20261130/素材转换/bird-transparent-all-frames-teal.jpg,2,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/素材转换/bird-transparent-all-frames-teal-v2.jpg;docs/交互改版-20261130/素材转换/bird-transparent-final-all-frames-teal.jpg,1,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/素材转换/transparent-final-frame-0.png;docs/交互改版-20261130/素材转换/transparent-processed-0.png,1,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/素材转换/transparent-final-frame-1.png;docs/交互改版-20261130/素材转换/transparent-final-frame-7.png,1,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/素材转换/transparent-final-frame-1.png;docs/交互改版-20261130/素材转换/transparent-final-frame-8.png,1,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/素材转换/transparent-final-frame-1.png;docs/交互改版-20261130/素材转换/transparent-processed-1.png,2,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/素材转换/transparent-final-frame-1.png;docs/交互改版-20261130/素材转换/transparent-processed-8.png,2,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/素材转换/transparent-final-frame-2.png;docs/交互改版-20261130/素材转换/transparent-final-frame-6.png,1,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/素材转换/transparent-final-frame-2.png;docs/交互改版-20261130/素材转换/transparent-processed-2.png,1,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/素材转换/transparent-final-frame-4.png;docs/交互改版-20261130/素材转换/transparent-processed-4.png,1,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/素材转换/transparent-final-frame-6.png;docs/交互改版-20261130/素材转换/transparent-processed-2.png,2,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/素材转换/transparent-final-frame-7.png;docs/交互改版-20261130/素材转换/transparent-final-frame-8.png,2,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/素材转换/transparent-final-frame-7.png;docs/交互改版-20261130/素材转换/transparent-processed-8.png,1,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/素材转换/transparent-final-frame-8.png;docs/交互改版-20261130/素材转换/transparent-processed-8.png,1,,manual_review_only
+possible_visual_match,docs/交互改版-20261130/素材转换/transparent-processed-6.png;docs/交互改版-20261130/素材转换/transparent-processed-7.png,2,,manual_review_only
+possible_visual_match,docs/交付检查/截图/390-no-scroll-timeline.webp;docs/交付检查/截图/390-reduced-motion.webp,0,,manual_review_only
