@@ -1,0 +1,6387 @@
+{
+  "root": "D:\\桌面C\\交互课程\\汉梦\\into-the-silk-mawangdui",
+  "http_base": null,
+  "file_count": 183,
+  "types": {
+    ".webp": 98,
+    ".json": 1,
+    ".m4a": 1,
+    ".svg": 4,
+    ".gif": 1,
+    ".png": 9,
+    ".css": 50,
+    ".ttf": 3,
+    ".txt": 3,
+    ".woff2": 1,
+    ".html": 12
+  },
+  "reference_count": 778,
+  "errors": [],
+  "pages": {
+    "html/decode/giant-hands.html": {
+      "stylesheets": [
+        "../../css/decode.css",
+        "../../css/decode-scenery.css",
+        "../../css/ink-navigation.css",
+        "../../css/journey.css",
+        "../../css/soundscape.css",
+        "../../css/exhibition-polish.css",
+        "../../css/decode-giant-hands.css",
+        "../../css/decode-explorer.css",
+        "../../css/decode-narrative.css",
+        "../../css/vertical-readers.css",
+        "../../css/decode-jade.css",
+        "../../css/exhibition-system.css",
+        "../../css/exhibition-decode-system.css",
+        "../../css/decode-scroll-stories.css"
+      ],
+      "ids": [
+        "atlas",
+        "clue-gesture",
+        "clue-platform",
+        "clues",
+        "decode-scroll-story",
+        "dx-title",
+        "interpretation",
+        "main-content",
+        "revisit",
+        "top"
+      ]
+    },
+    "html/decode/identify-xinzhui.html": {
+      "stylesheets": [
+        "../../css/decode.css",
+        "../../css/decode-scenery.css",
+        "../../css/ink-navigation.css",
+        "../../css/journey.css",
+        "../../css/soundscape.css",
+        "../../css/exhibition-polish.css",
+        "../../css/decode-explorer.css",
+        "../../css/decode-narrative.css",
+        "../../css/vertical-readers.css",
+        "../../css/decode-jade.css",
+        "../../css/exhibition-system.css",
+        "../../css/exhibition-decode-system.css",
+        "../../css/decode-scroll-stories.css"
+      ],
+      "ids": [
+        "decode-scroll-story",
+        "dx-title",
+        "main-content",
+        "top"
+      ]
+    },
+    "html/decode/sun-bird.html": {
+      "stylesheets": [
+        "../../css/decode.css",
+        "../../css/decode-scenery.css",
+        "../../css/ink-navigation.css",
+        "../../css/journey.css",
+        "../../css/soundscape.css",
+        "../../css/exhibition-polish.css",
+        "../../css/decode-explorer.css",
+        "../../css/decode-narrative.css",
+        "../../css/vertical-readers.css",
+        "../../css/decode-jade.css",
+        "../../css/exhibition-system.css",
+        "../../css/exhibition-decode-system.css",
+        "../../css/decode-scroll-stories.css"
+      ],
+      "ids": [
+        "decode-scroll-story",
+        "dx-title",
+        "main-content",
+        "top"
+      ]
+    },
+    "html/decode/twin-gates.html": {
+      "stylesheets": [
+        "../../css/decode.css",
+        "../../css/decode-scenery.css",
+        "../../css/ink-navigation.css",
+        "../../css/journey.css",
+        "../../css/soundscape.css",
+        "../../css/exhibition-polish.css",
+        "../../css/decode-explorer.css",
+        "../../css/decode-narrative.css",
+        "../../css/vertical-readers.css",
+        "../../css/decode-jade.css",
+        "../../css/exhibition-system.css",
+        "../../css/exhibition-decode-system.css",
+        "../../css/decode-scroll-stories.css"
+      ],
+      "ids": [
+        "decode-scroll-story",
+        "dx-title",
+        "main-content",
+        "top"
+      ]
+    },
+    "html/decode/vessels.html": {
+      "stylesheets": [
+        "../../css/decode.css",
+        "../../css/decode-scenery.css",
+        "../../css/ink-navigation.css",
+        "../../css/journey.css",
+        "../../css/soundscape.css",
+        "../../css/exhibition-polish.css",
+        "../../css/decode-explorer.css",
+        "../../css/decode-narrative.css",
+        "../../css/decode-vessels-scroll.css",
+        "../../css/vertical-readers.css",
+        "../../css/decode-jade.css",
+        "../../css/exhibition-system.css",
+        "../../css/exhibition-decode-system.css"
+      ],
+      "ids": [
+        "main-content",
+        "top",
+        "vessel-choice-0",
+        "vessel-choice-1",
+        "vessel-choice-2",
+        "vessel-choice-3",
+        "vessel-choice-4",
+        "vessels-atlas",
+        "vessels-atlas-title",
+        "vessels-step-1",
+        "vessels-step-2",
+        "vessels-step-3",
+        "vessels-step-4",
+        "vessels-whole",
+        "vs-art-title",
+        "vs-lens-clip"
+      ]
+    },
+    "html/realms/encounter.html": {
+      "stylesheets": [
+        "../../css/story.css",
+        "../../css/standalone.css",
+        "../../css/focus-intro.css",
+        "../../css/realm-coda.css",
+        "../../css/realm-depth.css",
+        "../../css/motion-polish.css",
+        "../../css/realm-ink-entry.css",
+        "../../css/ink-navigation.css?v=3",
+        "../../css/realm-inspection.css?v=4",
+        "../../css/realm-exploration.css",
+        "../../css/realm-repair.css",
+        "../../css/journey.css",
+        "../../css/soundscape.css",
+        "../../css/exhibition-polish.css",
+        "../../css/realm-compositions.css",
+        "../../css/realm-reference.css",
+        "../../css/encounter-atmosphere.css",
+        "../../css/realms-upgrade.css",
+        "../../css/vertical-readers.css",
+        "../../css/realm-entry-surface.css",
+        "../../css/encounter-horizontal.css",
+        "../../css/encounter-compositions.css",
+        "../../css/exhibition-system.css",
+        "../../css/exhibition-realms-system.css",
+        "../../css/encounter-scroll-story.css"
+      ],
+      "ids": [
+        "encounter",
+        "encounter-crop",
+        "encounter-location",
+        "encounter-object-1",
+        "encounter-object-2",
+        "encounter-object-3",
+        "encounter-object-4",
+        "encounter-reading-1",
+        "encounter-reading-2",
+        "encounter-reading-3",
+        "encounter-repair",
+        "encounter-repair-title",
+        "encounter-title",
+        "encounter-trace-title",
+        "f1-birds-caption",
+        "f1-composition-title",
+        "seat-envoys",
+        "seat-xinzhui",
+        "select-envoys",
+        "select-xinzhui",
+        "top",
+        "wrong-left",
+        "wrong-right"
+      ]
+    },
+    "html/realms/gate.html": {
+      "stylesheets": [
+        "../../css/story.css",
+        "../../css/standalone.css",
+        "../../css/focus-intro.css",
+        "../../css/realm-coda.css",
+        "../../css/realm-depth.css",
+        "../../css/motion-polish.css",
+        "../../css/realm-ink-entry.css",
+        "../../css/ink-navigation.css?v=3",
+        "../../css/realm-inspection.css?v=4",
+        "../../css/realm-exploration.css",
+        "../../css/realm-repair.css",
+        "../../css/journey.css",
+        "../../css/soundscape.css",
+        "../../css/exhibition-polish.css",
+        "../../css/realm-compositions.css",
+        "../../css/realm-reference.css",
+        "../../css/realms-upgrade.css",
+        "../../css/vertical-readers.css",
+        "../../css/realm-entry-surface.css",
+        "../../css/exhibition-system.css",
+        "../../css/exhibition-realms-system.css",
+        "../../css/realm-scroll-stories.css",
+        "../../css/gate-opening.css"
+      ],
+      "ids": [
+        "gate",
+        "gate-crop",
+        "gate-heading",
+        "gate-light-title",
+        "gate-location",
+        "gate-object-1",
+        "gate-object-2",
+        "gate-object-3",
+        "gate-object-4",
+        "gate-object-5",
+        "gate-passage",
+        "gate-reading-1",
+        "gate-reading-2",
+        "gate-reading-3",
+        "gate-repair",
+        "gate-repair-title",
+        "gate-title",
+        "light-left",
+        "light-right",
+        "top"
+      ]
+    },
+    "html/realms/heaven.html": {
+      "stylesheets": [
+        "../../css/story.css",
+        "../../css/standalone.css",
+        "../../css/focus-intro.css",
+        "../../css/realm-coda.css",
+        "../../css/realm-depth.css",
+        "../../css/motion-polish.css",
+        "../../css/realm-ink-entry.css",
+        "../../css/ink-navigation.css?v=3",
+        "../../css/realm-inspection.css?v=4",
+        "../../css/realm-exploration.css",
+        "../../css/realm-repair.css",
+        "../../css/journey.css",
+        "../../css/soundscape.css",
+        "../../css/exhibition-polish.css",
+        "../../css/realm-compositions.css",
+        "../../css/realm-reference.css",
+        "../../css/realms-upgrade.css",
+        "../../css/vertical-readers.css",
+        "../../css/realm-entry-surface.css",
+        "../../css/exhibition-system.css",
+        "../../css/exhibition-realms-system.css",
+        "../../css/heaven-calligraphy.css",
+        "../../css/museum-narratives.css"
+      ],
+      "ids": [
+        "heaven",
+        "heaven-crop",
+        "heaven-location",
+        "heaven-object-1",
+        "heaven-object-2",
+        "heaven-object-3",
+        "heaven-reading-1",
+        "heaven-reading-2",
+        "heaven-reading-3",
+        "heaven-reading-4",
+        "heaven-repair",
+        "heaven-repair-title",
+        "heaven-sky-story",
+        "heaven-sky-story-title",
+        "heaven-title",
+        "paint-deity",
+        "paint-miss-deity",
+        "paint-miss-moon",
+        "paint-miss-sun",
+        "paint-moon",
+        "paint-sun",
+        "pigment-blue",
+        "pigment-ochre",
+        "pigment-pale",
+        "pigment-red",
+        "sky-explore",
+        "top"
+      ]
+    },
+    "html/realms/human.html": {
+      "stylesheets": [
+        "../../css/story.css",
+        "../../css/standalone.css",
+        "../../css/focus-intro.css",
+        "../../css/realm-coda.css",
+        "../../css/realm-depth.css",
+        "../../css/motion-polish.css",
+        "../../css/realm-ink-entry.css",
+        "../../css/ink-navigation.css?v=3",
+        "../../css/realm-inspection.css?v=4",
+        "../../css/realm-exploration.css",
+        "../../css/realm-repair.css",
+        "../../css/journey.css",
+        "../../css/soundscape.css",
+        "../../css/exhibition-polish.css",
+        "../../css/realm-compositions.css",
+        "../../css/realm-reference.css",
+        "../../css/realms-upgrade.css",
+        "../../css/vertical-readers.css",
+        "../../css/realm-entry-surface.css",
+        "../../css/exhibition-system.css",
+        "../../css/exhibition-realms-system.css",
+        "../../css/reading-spacing.css",
+        "../../css/human-golden-scroll.css",
+        "../../css/museum-narratives.css",
+        "../../css/human-scene-assets.css"
+      ],
+      "ids": [
+        "dust-miss-1",
+        "dust-miss-2",
+        "dust-miss-3",
+        "dust-miss-4",
+        "dust-miss-5",
+        "dust-miss-6",
+        "dust-miss-7",
+        "dust-miss-8",
+        "dust-miss-9",
+        "dust-observer",
+        "dust-offering",
+        "dust-vessel",
+        "f2-golden-title",
+        "human",
+        "human-crop",
+        "human-golden-scroll",
+        "human-life-story",
+        "human-life-story-title",
+        "human-location",
+        "human-object-1",
+        "human-object-2",
+        "human-object-3",
+        "human-reading-1",
+        "human-reading-2",
+        "human-reading-3",
+        "human-repair",
+        "human-repair-title",
+        "human-scene-15",
+        "human-scene-20",
+        "human-title",
+        "ritual-explore",
+        "top"
+      ]
+    },
+    "html/realms/underworld.html": {
+      "stylesheets": [
+        "../../css/story.css",
+        "../../css/standalone.css",
+        "../../css/focus-intro.css",
+        "../../css/realm-coda.css",
+        "../../css/realm-depth.css",
+        "../../css/motion-polish.css",
+        "../../css/realm-ink-entry.css",
+        "../../css/ink-navigation.css?v=3",
+        "../../css/realm-inspection.css?v=4",
+        "../../css/realm-exploration.css",
+        "../../css/realm-repair.css",
+        "../../css/journey.css",
+        "../../css/soundscape.css",
+        "../../css/exhibition-polish.css",
+        "../../css/realm-compositions.css",
+        "../../css/realm-reference.css",
+        "../../css/realms-upgrade.css",
+        "../../css/vertical-readers.css",
+        "../../css/realm-entry-surface.css",
+        "../../css/exhibition-system.css",
+        "../../css/exhibition-realms-system.css",
+        "../../css/realm-scroll-stories.css"
+      ],
+      "ids": [
+        "stack-fit-earth",
+        "stack-fit-fish",
+        "stack-fit-giant",
+        "stack-miss-bottom",
+        "stack-miss-middle",
+        "stack-miss-top",
+        "stack-pick-earth",
+        "stack-pick-fish",
+        "stack-pick-giant",
+        "top",
+        "underworld",
+        "underworld-crop",
+        "underworld-depth",
+        "underworld-location",
+        "underworld-object-1",
+        "underworld-object-2",
+        "underworld-object-3",
+        "underworld-object-4",
+        "underworld-reading-1",
+        "underworld-reading-2",
+        "underworld-reading-3",
+        "underworld-repair",
+        "underworld-repair-title",
+        "underworld-title"
+      ]
+    },
+    "index.html": {
+      "stylesheets": [
+        "css/home.css",
+        "css/wheel.css",
+        "css/prologue-light.css",
+        "css/motion-polish.css",
+        "css/paper-surface.css?v=3",
+        "css/ink-navigation.css?v=3",
+        "css/silk-reveal.css?v=3",
+        "css/silk-puzzle.css",
+        "css/journey.css",
+        "css/soundscape.css",
+        "css/three-realms.css",
+        "css/decode-gallery.css",
+        "css/realm-reference.css",
+        "css/exhibition-system.css",
+        "css/exhibition-home-system.css"
+      ],
+      "ids": [
+        "decode",
+        "decode-instruction",
+        "decode-q1",
+        "decode-q2",
+        "decode-q3",
+        "decode-q4",
+        "decode-q5",
+        "epilogue",
+        "fit-encounter",
+        "fit-gate",
+        "fit-heaven",
+        "fit-human",
+        "fit-underworld",
+        "main-content",
+        "pick-encounter",
+        "pick-gate",
+        "pick-heaven",
+        "pick-human",
+        "pick-underworld",
+        "prologue",
+        "prologue-beats",
+        "puzzle-from-encounter",
+        "puzzle-from-gate",
+        "puzzle-from-heaven",
+        "puzzle-from-human",
+        "puzzle-from-underworld",
+        "realm-encounter",
+        "realm-gate",
+        "realm-heaven",
+        "realm-human",
+        "realm-underworld",
+        "realms",
+        "review-encounter",
+        "review-gate",
+        "review-heaven",
+        "review-human",
+        "review-miss-encounter",
+        "review-miss-gate",
+        "review-miss-heaven",
+        "review-miss-human",
+        "review-miss-underworld",
+        "review-title-encounter",
+        "review-title-gate",
+        "review-title-heaven",
+        "review-title-human",
+        "review-title-underworld",
+        "review-underworld",
+        "silk-puzzle",
+        "silk-puzzle-title",
+        "three-depth",
+        "three-depth-title",
+        "three-life",
+        "three-life-title",
+        "three-realms",
+        "three-realms-title",
+        "three-sky",
+        "three-sky-title",
+        "top",
+        "unlock-encounter",
+        "unlock-gate",
+        "unlock-heaven",
+        "unlock-human",
+        "unlock-underworld"
+      ]
+    },
+    "打开网站.html": {
+      "stylesheets": [],
+      "ids": []
+    }
+  },
+  "css_dependencies": {
+    "css/decode-gallery.css": [
+      "assets/backgrounds/encounter-lakeshore.webp"
+    ],
+    "css/decode-giant-hands.css": [
+      "assets/backgrounds/paper-texture-cropped.webp",
+      "assets/backgrounds/underworld.webp",
+      "assets/decode/giant-hands/silk-grain.svg"
+    ],
+    "css/decode-jade.css": [
+      "assets/backgrounds/paper-texture-cropped.webp"
+    ],
+    "css/decode-narrative.css": [
+      "assets/backgrounds/paper-texture-cropped.webp"
+    ],
+    "css/decode-scenery.css": [
+      "assets/backgrounds/encounter-lakeshore.webp",
+      "assets/backgrounds/gate.webp",
+      "assets/backgrounds/heaven.webp",
+      "assets/backgrounds/human.webp",
+      "assets/backgrounds/underworld.webp"
+    ],
+    "css/decode.css": [
+      "fonts/painting-subset.woff2"
+    ],
+    "css/encounter-atmosphere.css": [
+      "assets/backgrounds/paper-texture-cropped.webp",
+      "assets/encounter/f1-decoration-01.webp"
+    ],
+    "css/exhibition-system.css": [
+      "fonts/exhibition/eb-garamond.ttf",
+      "fonts/exhibition/inter.ttf",
+      "fonts/exhibition/noto-serif-sc.ttf"
+    ],
+    "css/focus-intro.css": [
+      "assets/backgrounds/encounter-lakeshore.webp",
+      "assets/fh_part8_yun02-BQu_L6bM.webp",
+      "assets/mobile/cloud-back.webp"
+    ],
+    "css/gate-opening.css": [
+      "assets/backgrounds/paper-texture-cropped.webp"
+    ],
+    "css/heaven-calligraphy.css": [
+      "assets/realms/fifth/title-riyue-calligraphy.webp"
+    ],
+    "css/home.css": [
+      "assets/backgrounds/heaven.webp",
+      "assets/backgrounds/intro.webp",
+      "fonts/painting-subset.woff2"
+    ],
+    "css/paper-surface.css": [
+      "assets/backgrounds/paper-texture-cropped.webp",
+      "assets/fullframe/silk-map.webp"
+    ],
+    "css/prologue-light.css": [
+      "assets/fullframe/silk-map.webp"
+    ],
+    "css/realm-compositions.css": [
+      "assets/backgrounds/paper-texture-cropped.webp",
+      "assets/ink-branch.svg"
+    ],
+    "css/realm-entry-surface.css": [
+      "assets/backgrounds/paper-texture-cropped.webp"
+    ],
+    "css/realm-ink-entry.css": [
+      "assets/backgrounds/paper-texture-cropped.webp"
+    ],
+    "css/realm-reference.css": [
+      "assets/ink-branch.svg",
+      "assets/realms/realm-landscape.svg"
+    ],
+    "css/silk-reveal.css": [
+      "assets/backgrounds/paper-texture-cropped.webp",
+      "assets/fullframe/silk-linework.webp",
+      "assets/fullframe/silk-map.webp"
+    ],
+    "css/standalone.css": [
+      "assets/backgrounds/encounter-lakeshore.webp",
+      "assets/backgrounds/gate.webp",
+      "assets/backgrounds/heaven.webp",
+      "assets/backgrounds/human.webp",
+      "assets/backgrounds/underworld.webp"
+    ],
+    "css/story.css": [
+      "assets/backgrounds/encounter-lakeshore.webp",
+      "assets/backgrounds/gate.webp",
+      "assets/backgrounds/heaven.webp",
+      "assets/backgrounds/human.webp",
+      "assets/backgrounds/intro.webp",
+      "assets/backgrounds/underworld.webp",
+      "assets/fh_part1_bg-Db812tz1.webp",
+      "fonts/painting-subset.woff2"
+    ],
+    "css/three-realms.css": [
+      "assets/fullframe/silk-map.webp"
+    ],
+    "css/wheel.css": [
+      "assets/backgrounds/encounter-lakeshore.webp",
+      "assets/backgrounds/gate.webp",
+      "assets/backgrounds/heaven.webp",
+      "assets/backgrounds/human.webp",
+      "assets/backgrounds/underworld.webp"
+    ]
+  },
+  "references": [
+    {
+      "source": "assets/decode/giant-hands/silk-grain.svg",
+      "kind": "css:url",
+      "ref": "#grain",
+      "target": "assets/decode/giant-hands/silk-grain.svg",
+      "fragment": "grain"
+    },
+    {
+      "source": "assets/realms/realm-landscape.svg",
+      "kind": "css:url",
+      "ref": "#mist",
+      "target": "assets/realms/realm-landscape.svg",
+      "fragment": "mist"
+    },
+    {
+      "source": "assets/wheel/cloud-rim.svg",
+      "kind": "svg:href",
+      "ref": "#cloud",
+      "target": "assets/wheel/cloud-rim.svg",
+      "fragment": "cloud"
+    },
+    {
+      "source": "assets/wheel/cloud-rim.svg",
+      "kind": "svg:href",
+      "ref": "#cloud",
+      "target": "assets/wheel/cloud-rim.svg",
+      "fragment": "cloud"
+    },
+    {
+      "source": "assets/wheel/cloud-rim.svg",
+      "kind": "svg:href",
+      "ref": "#cloud",
+      "target": "assets/wheel/cloud-rim.svg",
+      "fragment": "cloud"
+    },
+    {
+      "source": "assets/wheel/cloud-rim.svg",
+      "kind": "svg:href",
+      "ref": "#cloud",
+      "target": "assets/wheel/cloud-rim.svg",
+      "fragment": "cloud"
+    },
+    {
+      "source": "assets/wheel/cloud-rim.svg",
+      "kind": "svg:href",
+      "ref": "#cloud",
+      "target": "assets/wheel/cloud-rim.svg",
+      "fragment": "cloud"
+    },
+    {
+      "source": "assets/wheel/cloud-rim.svg",
+      "kind": "svg:href",
+      "ref": "#cloud",
+      "target": "assets/wheel/cloud-rim.svg",
+      "fragment": "cloud"
+    },
+    {
+      "source": "assets/wheel/cloud-rim.svg",
+      "kind": "svg:href",
+      "ref": "#cloud",
+      "target": "assets/wheel/cloud-rim.svg",
+      "fragment": "cloud"
+    },
+    {
+      "source": "assets/wheel/cloud-rim.svg",
+      "kind": "svg:href",
+      "ref": "#cloud",
+      "target": "assets/wheel/cloud-rim.svg",
+      "fragment": "cloud"
+    },
+    {
+      "source": "assets/wheel/cloud-rim.svg",
+      "kind": "svg:href",
+      "ref": "#cloud",
+      "target": "assets/wheel/cloud-rim.svg",
+      "fragment": "cloud"
+    },
+    {
+      "source": "assets/wheel/cloud-rim.svg",
+      "kind": "svg:href",
+      "ref": "#cloud",
+      "target": "assets/wheel/cloud-rim.svg",
+      "fragment": "cloud"
+    },
+    {
+      "source": "assets/wheel/cloud-rim.svg",
+      "kind": "svg:href",
+      "ref": "#cloud",
+      "target": "assets/wheel/cloud-rim.svg",
+      "fragment": "cloud"
+    },
+    {
+      "source": "assets/wheel/cloud-rim.svg",
+      "kind": "svg:href",
+      "ref": "#cloud",
+      "target": "assets/wheel/cloud-rim.svg",
+      "fragment": "cloud"
+    },
+    {
+      "source": "assets/wheel/cloud-rim.svg",
+      "kind": "svg:href",
+      "ref": "#cloud",
+      "target": "assets/wheel/cloud-rim.svg",
+      "fragment": "cloud"
+    },
+    {
+      "source": "assets/wheel/cloud-rim.svg",
+      "kind": "svg:href",
+      "ref": "#cloud",
+      "target": "assets/wheel/cloud-rim.svg",
+      "fragment": "cloud"
+    },
+    {
+      "source": "assets/wheel/cloud-rim.svg",
+      "kind": "svg:href",
+      "ref": "#cloud",
+      "target": "assets/wheel/cloud-rim.svg",
+      "fragment": "cloud"
+    },
+    {
+      "source": "assets/wheel/cloud-rim.svg",
+      "kind": "svg:href",
+      "ref": "#cloud",
+      "target": "assets/wheel/cloud-rim.svg",
+      "fragment": "cloud"
+    },
+    {
+      "source": "assets/wheel/cloud-rim.svg",
+      "kind": "svg:href",
+      "ref": "#cloud",
+      "target": "assets/wheel/cloud-rim.svg",
+      "fragment": "cloud"
+    },
+    {
+      "source": "assets/wheel/cloud-rim.svg",
+      "kind": "svg:href",
+      "ref": "#cloud",
+      "target": "assets/wheel/cloud-rim.svg",
+      "fragment": "cloud"
+    },
+    {
+      "source": "assets/wheel/cloud-rim.svg",
+      "kind": "svg:href",
+      "ref": "#cloud",
+      "target": "assets/wheel/cloud-rim.svg",
+      "fragment": "cloud"
+    },
+    {
+      "source": "assets/wheel/cloud-rim.svg",
+      "kind": "svg:href",
+      "ref": "#cloud",
+      "target": "assets/wheel/cloud-rim.svg",
+      "fragment": "cloud"
+    },
+    {
+      "source": "assets/wheel/cloud-rim.svg",
+      "kind": "svg:href",
+      "ref": "#cloud",
+      "target": "assets/wheel/cloud-rim.svg",
+      "fragment": "cloud"
+    },
+    {
+      "source": "assets/wheel/cloud-rim.svg",
+      "kind": "svg:href",
+      "ref": "#cloud",
+      "target": "assets/wheel/cloud-rim.svg",
+      "fragment": "cloud"
+    },
+    {
+      "source": "assets/wheel/cloud-rim.svg",
+      "kind": "svg:href",
+      "ref": "#cloud",
+      "target": "assets/wheel/cloud-rim.svg",
+      "fragment": "cloud"
+    },
+    {
+      "source": "assets/wheel/cloud-rim.svg",
+      "kind": "svg:href",
+      "ref": "#cloud",
+      "target": "assets/wheel/cloud-rim.svg",
+      "fragment": "cloud"
+    },
+    {
+      "source": "assets/wheel/cloud-rim.svg",
+      "kind": "svg:href",
+      "ref": "#cloud",
+      "target": "assets/wheel/cloud-rim.svg",
+      "fragment": "cloud"
+    },
+    {
+      "source": "assets/wheel/cloud-rim.svg",
+      "kind": "svg:href",
+      "ref": "#cloud",
+      "target": "assets/wheel/cloud-rim.svg",
+      "fragment": "cloud"
+    },
+    {
+      "source": "assets/wheel/cloud-rim.svg",
+      "kind": "svg:href",
+      "ref": "#cloud",
+      "target": "assets/wheel/cloud-rim.svg",
+      "fragment": "cloud"
+    },
+    {
+      "source": "assets/wheel/cloud-rim.svg",
+      "kind": "svg:href",
+      "ref": "#cloud",
+      "target": "assets/wheel/cloud-rim.svg",
+      "fragment": "cloud"
+    },
+    {
+      "source": "assets/wheel/cloud-rim.svg",
+      "kind": "svg:href",
+      "ref": "#cloud",
+      "target": "assets/wheel/cloud-rim.svg",
+      "fragment": "cloud"
+    },
+    {
+      "source": "assets/wheel/cloud-rim.svg",
+      "kind": "svg:href",
+      "ref": "#cloud",
+      "target": "assets/wheel/cloud-rim.svg",
+      "fragment": "cloud"
+    },
+    {
+      "source": "assets/wheel/cloud-rim.svg",
+      "kind": "svg:href",
+      "ref": "#cloud",
+      "target": "assets/wheel/cloud-rim.svg",
+      "fragment": "cloud"
+    },
+    {
+      "source": "assets/wheel/cloud-rim.svg",
+      "kind": "svg:href",
+      "ref": "#cloud",
+      "target": "assets/wheel/cloud-rim.svg",
+      "fragment": "cloud"
+    },
+    {
+      "source": "assets/wheel/cloud-rim.svg",
+      "kind": "svg:href",
+      "ref": "#cloud",
+      "target": "assets/wheel/cloud-rim.svg",
+      "fragment": "cloud"
+    },
+    {
+      "source": "assets/wheel/cloud-rim.svg",
+      "kind": "svg:href",
+      "ref": "#cloud",
+      "target": "assets/wheel/cloud-rim.svg",
+      "fragment": "cloud"
+    },
+    {
+      "source": "assets/wheel/cloud-rim.svg",
+      "kind": "svg:href",
+      "ref": "#cloud",
+      "target": "assets/wheel/cloud-rim.svg",
+      "fragment": "cloud"
+    },
+    {
+      "source": "assets/wheel/cloud-rim.svg",
+      "kind": "svg:href",
+      "ref": "#cloud",
+      "target": "assets/wheel/cloud-rim.svg",
+      "fragment": "cloud"
+    },
+    {
+      "source": "assets/wheel/cloud-rim.svg",
+      "kind": "svg:href",
+      "ref": "#cloud",
+      "target": "assets/wheel/cloud-rim.svg",
+      "fragment": "cloud"
+    },
+    {
+      "source": "assets/wheel/cloud-rim.svg",
+      "kind": "svg:href",
+      "ref": "#cloud",
+      "target": "assets/wheel/cloud-rim.svg",
+      "fragment": "cloud"
+    },
+    {
+      "source": "assets/wheel/cloud-rim.svg",
+      "kind": "svg:href",
+      "ref": "#cloud",
+      "target": "assets/wheel/cloud-rim.svg",
+      "fragment": "cloud"
+    },
+    {
+      "source": "assets/wheel/cloud-rim.svg",
+      "kind": "svg:href",
+      "ref": "#cloud",
+      "target": "assets/wheel/cloud-rim.svg",
+      "fragment": "cloud"
+    },
+    {
+      "source": "assets/wheel/cloud-rim.svg",
+      "kind": "css:url",
+      "ref": "#ground",
+      "target": "assets/wheel/cloud-rim.svg",
+      "fragment": "ground"
+    },
+    {
+      "source": "assets/wheel/cloud-rim.svg",
+      "kind": "css:url",
+      "ref": "#silk",
+      "target": "assets/wheel/cloud-rim.svg",
+      "fragment": "silk"
+    },
+    {
+      "source": "css/decode-gallery.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/encounter-lakeshore.webp",
+      "target": "assets/backgrounds/encounter-lakeshore.webp"
+    },
+    {
+      "source": "css/decode-giant-hands.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/underworld.webp",
+      "target": "assets/backgrounds/underworld.webp"
+    },
+    {
+      "source": "css/decode-giant-hands.css",
+      "kind": "css:url",
+      "ref": "../assets/decode/giant-hands/silk-grain.svg",
+      "target": "assets/decode/giant-hands/silk-grain.svg"
+    },
+    {
+      "source": "css/decode-giant-hands.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/paper-texture-cropped.webp",
+      "target": "assets/backgrounds/paper-texture-cropped.webp"
+    },
+    {
+      "source": "css/decode-jade.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/paper-texture-cropped.webp",
+      "target": "assets/backgrounds/paper-texture-cropped.webp"
+    },
+    {
+      "source": "css/decode-narrative.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/paper-texture-cropped.webp",
+      "target": "assets/backgrounds/paper-texture-cropped.webp"
+    },
+    {
+      "source": "css/decode-scenery.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/heaven.webp",
+      "target": "assets/backgrounds/heaven.webp"
+    },
+    {
+      "source": "css/decode-scenery.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/underworld.webp",
+      "target": "assets/backgrounds/underworld.webp"
+    },
+    {
+      "source": "css/decode-scenery.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/gate.webp",
+      "target": "assets/backgrounds/gate.webp"
+    },
+    {
+      "source": "css/decode-scenery.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/encounter-lakeshore.webp",
+      "target": "assets/backgrounds/encounter-lakeshore.webp"
+    },
+    {
+      "source": "css/decode-scenery.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/human.webp",
+      "target": "assets/backgrounds/human.webp"
+    },
+    {
+      "source": "css/decode.css",
+      "kind": "css:url",
+      "ref": "../fonts/painting-subset.woff2",
+      "target": "fonts/painting-subset.woff2"
+    },
+    {
+      "source": "css/encounter-atmosphere.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/paper-texture-cropped.webp",
+      "target": "assets/backgrounds/paper-texture-cropped.webp"
+    },
+    {
+      "source": "css/encounter-atmosphere.css",
+      "kind": "css:url",
+      "ref": "../assets/encounter/f1-decoration-01.webp",
+      "target": "assets/encounter/f1-decoration-01.webp"
+    },
+    {
+      "source": "css/exhibition-system.css",
+      "kind": "css:url",
+      "ref": "../fonts/exhibition/noto-serif-sc.ttf",
+      "target": "fonts/exhibition/noto-serif-sc.ttf"
+    },
+    {
+      "source": "css/exhibition-system.css",
+      "kind": "css:url",
+      "ref": "../fonts/exhibition/eb-garamond.ttf",
+      "target": "fonts/exhibition/eb-garamond.ttf"
+    },
+    {
+      "source": "css/exhibition-system.css",
+      "kind": "css:url",
+      "ref": "../fonts/exhibition/inter.ttf",
+      "target": "fonts/exhibition/inter.ttf"
+    },
+    {
+      "source": "css/focus-intro.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/encounter-lakeshore.webp",
+      "target": "assets/backgrounds/encounter-lakeshore.webp"
+    },
+    {
+      "source": "css/focus-intro.css",
+      "kind": "css:url",
+      "ref": "../assets/mobile/cloud-back.webp",
+      "target": "assets/mobile/cloud-back.webp"
+    },
+    {
+      "source": "css/focus-intro.css",
+      "kind": "css:url",
+      "ref": "../assets/fh_part8_yun02-BQu_L6bM.webp",
+      "target": "assets/fh_part8_yun02-BQu_L6bM.webp"
+    },
+    {
+      "source": "css/gate-opening.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/paper-texture-cropped.webp",
+      "target": "assets/backgrounds/paper-texture-cropped.webp"
+    },
+    {
+      "source": "css/heaven-calligraphy.css",
+      "kind": "css:url",
+      "ref": "../assets/realms/fifth/title-riyue-calligraphy.webp",
+      "target": "assets/realms/fifth/title-riyue-calligraphy.webp"
+    },
+    {
+      "source": "css/heaven-calligraphy.css",
+      "kind": "css:url",
+      "ref": "../assets/realms/fifth/title-riyue-calligraphy.webp",
+      "target": "assets/realms/fifth/title-riyue-calligraphy.webp"
+    },
+    {
+      "source": "css/heaven-calligraphy.css",
+      "kind": "css:url",
+      "ref": "../assets/realms/fifth/title-riyue-calligraphy.webp",
+      "target": "assets/realms/fifth/title-riyue-calligraphy.webp"
+    },
+    {
+      "source": "css/heaven-calligraphy.css",
+      "kind": "css:url",
+      "ref": "../assets/realms/fifth/title-riyue-calligraphy.webp",
+      "target": "assets/realms/fifth/title-riyue-calligraphy.webp"
+    },
+    {
+      "source": "css/heaven-calligraphy.css",
+      "kind": "css:url",
+      "ref": "../assets/realms/fifth/title-riyue-calligraphy.webp",
+      "target": "assets/realms/fifth/title-riyue-calligraphy.webp"
+    },
+    {
+      "source": "css/heaven-calligraphy.css",
+      "kind": "css:url",
+      "ref": "../assets/realms/fifth/title-riyue-calligraphy.webp",
+      "target": "assets/realms/fifth/title-riyue-calligraphy.webp"
+    },
+    {
+      "source": "css/home.css",
+      "kind": "css:url",
+      "ref": "../fonts/painting-subset.woff2",
+      "target": "fonts/painting-subset.woff2"
+    },
+    {
+      "source": "css/home.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/intro.webp",
+      "target": "assets/backgrounds/intro.webp"
+    },
+    {
+      "source": "css/home.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/intro.webp",
+      "target": "assets/backgrounds/intro.webp"
+    },
+    {
+      "source": "css/home.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/heaven.webp",
+      "target": "assets/backgrounds/heaven.webp"
+    },
+    {
+      "source": "css/paper-surface.css",
+      "kind": "css:url",
+      "ref": "../assets/fullframe/silk-map.webp",
+      "target": "assets/fullframe/silk-map.webp"
+    },
+    {
+      "source": "css/paper-surface.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/paper-texture-cropped.webp",
+      "target": "assets/backgrounds/paper-texture-cropped.webp"
+    },
+    {
+      "source": "css/paper-surface.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/paper-texture-cropped.webp",
+      "target": "assets/backgrounds/paper-texture-cropped.webp"
+    },
+    {
+      "source": "css/prologue-light.css",
+      "kind": "css:url",
+      "ref": "../assets/fullframe/silk-map.webp",
+      "target": "assets/fullframe/silk-map.webp"
+    },
+    {
+      "source": "css/realm-compositions.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/paper-texture-cropped.webp",
+      "target": "assets/backgrounds/paper-texture-cropped.webp"
+    },
+    {
+      "source": "css/realm-compositions.css",
+      "kind": "css:url",
+      "ref": "../assets/ink-branch.svg",
+      "target": "assets/ink-branch.svg"
+    },
+    {
+      "source": "css/realm-entry-surface.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/paper-texture-cropped.webp",
+      "target": "assets/backgrounds/paper-texture-cropped.webp"
+    },
+    {
+      "source": "css/realm-entry-surface.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/paper-texture-cropped.webp",
+      "target": "assets/backgrounds/paper-texture-cropped.webp"
+    },
+    {
+      "source": "css/realm-ink-entry.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/paper-texture-cropped.webp",
+      "target": "assets/backgrounds/paper-texture-cropped.webp"
+    },
+    {
+      "source": "css/realm-reference.css",
+      "kind": "css:url",
+      "ref": "../assets/ink-branch.svg",
+      "target": "assets/ink-branch.svg"
+    },
+    {
+      "source": "css/realm-reference.css",
+      "kind": "css:url",
+      "ref": "../assets/ink-branch.svg",
+      "target": "assets/ink-branch.svg"
+    },
+    {
+      "source": "css/realm-reference.css",
+      "kind": "css:url",
+      "ref": "../assets/realms/realm-landscape.svg",
+      "target": "assets/realms/realm-landscape.svg"
+    },
+    {
+      "source": "css/silk-reveal.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/paper-texture-cropped.webp",
+      "target": "assets/backgrounds/paper-texture-cropped.webp"
+    },
+    {
+      "source": "css/silk-reveal.css",
+      "kind": "css:url",
+      "ref": "../assets/fullframe/silk-map.webp",
+      "target": "assets/fullframe/silk-map.webp"
+    },
+    {
+      "source": "css/silk-reveal.css",
+      "kind": "css:url",
+      "ref": "../assets/fullframe/silk-linework.webp",
+      "target": "assets/fullframe/silk-linework.webp"
+    },
+    {
+      "source": "css/standalone.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/encounter-lakeshore.webp",
+      "target": "assets/backgrounds/encounter-lakeshore.webp"
+    },
+    {
+      "source": "css/standalone.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/human.webp",
+      "target": "assets/backgrounds/human.webp"
+    },
+    {
+      "source": "css/standalone.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/underworld.webp",
+      "target": "assets/backgrounds/underworld.webp"
+    },
+    {
+      "source": "css/standalone.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/gate.webp",
+      "target": "assets/backgrounds/gate.webp"
+    },
+    {
+      "source": "css/standalone.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/heaven.webp",
+      "target": "assets/backgrounds/heaven.webp"
+    },
+    {
+      "source": "css/story.css",
+      "kind": "css:url",
+      "ref": "../fonts/painting-subset.woff2",
+      "target": "fonts/painting-subset.woff2"
+    },
+    {
+      "source": "css/story.css",
+      "kind": "css:url",
+      "ref": "../assets/fh_part1_bg-Db812tz1.webp",
+      "target": "assets/fh_part1_bg-Db812tz1.webp"
+    },
+    {
+      "source": "css/story.css",
+      "kind": "css:url",
+      "ref": "../assets/fh_part1_bg-Db812tz1.webp",
+      "target": "assets/fh_part1_bg-Db812tz1.webp"
+    },
+    {
+      "source": "css/story.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/intro.webp",
+      "target": "assets/backgrounds/intro.webp"
+    },
+    {
+      "source": "css/story.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/encounter-lakeshore.webp",
+      "target": "assets/backgrounds/encounter-lakeshore.webp"
+    },
+    {
+      "source": "css/story.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/human.webp",
+      "target": "assets/backgrounds/human.webp"
+    },
+    {
+      "source": "css/story.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/underworld.webp",
+      "target": "assets/backgrounds/underworld.webp"
+    },
+    {
+      "source": "css/story.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/gate.webp",
+      "target": "assets/backgrounds/gate.webp"
+    },
+    {
+      "source": "css/story.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/heaven.webp",
+      "target": "assets/backgrounds/heaven.webp"
+    },
+    {
+      "source": "css/story.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/intro.webp",
+      "target": "assets/backgrounds/intro.webp"
+    },
+    {
+      "source": "css/story.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/encounter-lakeshore.webp",
+      "target": "assets/backgrounds/encounter-lakeshore.webp"
+    },
+    {
+      "source": "css/story.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/human.webp",
+      "target": "assets/backgrounds/human.webp"
+    },
+    {
+      "source": "css/story.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/underworld.webp",
+      "target": "assets/backgrounds/underworld.webp"
+    },
+    {
+      "source": "css/story.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/gate.webp",
+      "target": "assets/backgrounds/gate.webp"
+    },
+    {
+      "source": "css/story.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/heaven.webp",
+      "target": "assets/backgrounds/heaven.webp"
+    },
+    {
+      "source": "css/story.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/intro.webp",
+      "target": "assets/backgrounds/intro.webp"
+    },
+    {
+      "source": "css/story.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/encounter-lakeshore.webp",
+      "target": "assets/backgrounds/encounter-lakeshore.webp"
+    },
+    {
+      "source": "css/story.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/human.webp",
+      "target": "assets/backgrounds/human.webp"
+    },
+    {
+      "source": "css/story.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/underworld.webp",
+      "target": "assets/backgrounds/underworld.webp"
+    },
+    {
+      "source": "css/story.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/gate.webp",
+      "target": "assets/backgrounds/gate.webp"
+    },
+    {
+      "source": "css/story.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/heaven.webp",
+      "target": "assets/backgrounds/heaven.webp"
+    },
+    {
+      "source": "css/three-realms.css",
+      "kind": "css:url",
+      "ref": "../assets/fullframe/silk-map.webp",
+      "target": "assets/fullframe/silk-map.webp"
+    },
+    {
+      "source": "css/wheel.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/encounter-lakeshore.webp",
+      "target": "assets/backgrounds/encounter-lakeshore.webp"
+    },
+    {
+      "source": "css/wheel.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/encounter-lakeshore.webp",
+      "target": "assets/backgrounds/encounter-lakeshore.webp"
+    },
+    {
+      "source": "css/wheel.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/human.webp",
+      "target": "assets/backgrounds/human.webp"
+    },
+    {
+      "source": "css/wheel.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/underworld.webp",
+      "target": "assets/backgrounds/underworld.webp"
+    },
+    {
+      "source": "css/wheel.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/gate.webp",
+      "target": "assets/backgrounds/gate.webp"
+    },
+    {
+      "source": "css/wheel.css",
+      "kind": "css:url",
+      "ref": "../assets/backgrounds/heaven.webp",
+      "target": "assets/backgrounds/heaven.webp"
+    },
+    {
+      "source": "html/decode/giant-hands.html",
+      "kind": "link:href",
+      "ref": "../../css/decode.css",
+      "target": "css/decode.css"
+    },
+    {
+      "source": "html/decode/giant-hands.html",
+      "kind": "link:href",
+      "ref": "../../css/decode-scenery.css",
+      "target": "css/decode-scenery.css"
+    },
+    {
+      "source": "html/decode/giant-hands.html",
+      "kind": "link:href",
+      "ref": "../../css/ink-navigation.css",
+      "target": "css/ink-navigation.css"
+    },
+    {
+      "source": "html/decode/giant-hands.html",
+      "kind": "link:href",
+      "ref": "../../css/journey.css",
+      "target": "css/journey.css"
+    },
+    {
+      "source": "html/decode/giant-hands.html",
+      "kind": "link:href",
+      "ref": "../../css/soundscape.css",
+      "target": "css/soundscape.css"
+    },
+    {
+      "source": "html/decode/giant-hands.html",
+      "kind": "link:href",
+      "ref": "../../css/exhibition-polish.css",
+      "target": "css/exhibition-polish.css"
+    },
+    {
+      "source": "html/decode/giant-hands.html",
+      "kind": "link:href",
+      "ref": "../../css/decode-giant-hands.css",
+      "target": "css/decode-giant-hands.css"
+    },
+    {
+      "source": "html/decode/giant-hands.html",
+      "kind": "link:href",
+      "ref": "../../css/decode-explorer.css",
+      "target": "css/decode-explorer.css"
+    },
+    {
+      "source": "html/decode/giant-hands.html",
+      "kind": "link:href",
+      "ref": "../../css/decode-narrative.css",
+      "target": "css/decode-narrative.css"
+    },
+    {
+      "source": "html/decode/giant-hands.html",
+      "kind": "link:href",
+      "ref": "../../css/vertical-readers.css",
+      "target": "css/vertical-readers.css"
+    },
+    {
+      "source": "html/decode/giant-hands.html",
+      "kind": "link:href",
+      "ref": "../../css/decode-jade.css",
+      "target": "css/decode-jade.css"
+    },
+    {
+      "source": "html/decode/giant-hands.html",
+      "kind": "link:href",
+      "ref": "../../css/exhibition-system.css",
+      "target": "css/exhibition-system.css"
+    },
+    {
+      "source": "html/decode/giant-hands.html",
+      "kind": "link:href",
+      "ref": "../../css/exhibition-decode-system.css",
+      "target": "css/exhibition-decode-system.css"
+    },
+    {
+      "source": "html/decode/giant-hands.html",
+      "kind": "link:href",
+      "ref": "../../css/decode-scroll-stories.css",
+      "target": "css/decode-scroll-stories.css"
+    },
+    {
+      "source": "html/decode/giant-hands.html",
+      "kind": "audio:src",
+      "ref": "../../assets/audio/silk-loop.m4a",
+      "target": "assets/audio/silk-loop.m4a"
+    },
+    {
+      "source": "html/decode/giant-hands.html",
+      "kind": "a:href",
+      "ref": "../../index.html#decode-q2",
+      "target": "index.html",
+      "fragment": "decode-q2"
+    },
+    {
+      "source": "html/decode/giant-hands.html",
+      "kind": "a:href",
+      "ref": "../../index.html",
+      "target": "index.html"
+    },
+    {
+      "source": "html/decode/giant-hands.html",
+      "kind": "img:src",
+      "ref": "../../assets/decode/explorer/giant-hands-subject.webp",
+      "target": "assets/decode/explorer/giant-hands-subject.webp"
+    },
+    {
+      "source": "html/decode/giant-hands.html",
+      "kind": "image:href",
+      "ref": "../../assets/decode/explorer/giant-hands-subject.webp",
+      "target": "assets/decode/explorer/giant-hands-subject.webp"
+    },
+    {
+      "source": "html/decode/giant-hands.html",
+      "kind": "image:href",
+      "ref": "../../assets/decode/explorer/giant-hands-subject.webp",
+      "target": "assets/decode/explorer/giant-hands-subject.webp"
+    },
+    {
+      "source": "html/decode/giant-hands.html",
+      "kind": "image:href",
+      "ref": "../../assets/decode/explorer/giant-hands-subject.webp",
+      "target": "assets/decode/explorer/giant-hands-subject.webp"
+    },
+    {
+      "source": "html/decode/giant-hands.html",
+      "kind": "img:src",
+      "ref": "../../assets/fullframe/silk-map.webp",
+      "target": "assets/fullframe/silk-map.webp"
+    },
+    {
+      "source": "html/decode/giant-hands.html",
+      "kind": "a:href",
+      "ref": "#clue-gesture",
+      "target": "html/decode/giant-hands.html",
+      "fragment": "clue-gesture"
+    },
+    {
+      "source": "html/decode/giant-hands.html",
+      "kind": "a:href",
+      "ref": "#clue-platform",
+      "target": "html/decode/giant-hands.html",
+      "fragment": "clue-platform"
+    },
+    {
+      "source": "html/decode/giant-hands.html",
+      "kind": "a:href",
+      "ref": "#clue-gesture",
+      "target": "html/decode/giant-hands.html",
+      "fragment": "clue-gesture"
+    },
+    {
+      "source": "html/decode/giant-hands.html",
+      "kind": "a:href",
+      "ref": "#clue-platform",
+      "target": "html/decode/giant-hands.html",
+      "fragment": "clue-platform"
+    },
+    {
+      "source": "html/decode/giant-hands.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/giant-animated.webp",
+      "target": "assets/painting/giant-animated.webp"
+    },
+    {
+      "source": "html/decode/giant-hands.html",
+      "kind": "a:href",
+      "ref": "#atlas",
+      "target": "html/decode/giant-hands.html",
+      "fragment": "atlas"
+    },
+    {
+      "source": "html/decode/giant-hands.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/earth.webp",
+      "target": "assets/painting/earth.webp"
+    },
+    {
+      "source": "html/decode/giant-hands.html",
+      "kind": "a:href",
+      "ref": "#atlas",
+      "target": "html/decode/giant-hands.html",
+      "fragment": "atlas"
+    },
+    {
+      "source": "html/decode/giant-hands.html",
+      "kind": "img:src",
+      "ref": "../../assets/fullframe/silk-map.webp",
+      "target": "assets/fullframe/silk-map.webp"
+    },
+    {
+      "source": "html/decode/giant-hands.html",
+      "kind": "img:src",
+      "ref": "../../assets/decode/explorer/giant-hands-subject.webp",
+      "target": "assets/decode/explorer/giant-hands-subject.webp"
+    },
+    {
+      "source": "html/decode/giant-hands.html",
+      "kind": "image:href",
+      "ref": "../../assets/decode/explorer/giant-hands-subject.webp",
+      "target": "assets/decode/explorer/giant-hands-subject.webp"
+    },
+    {
+      "source": "html/decode/giant-hands.html",
+      "kind": "image:href",
+      "ref": "../../assets/decode/explorer/giant-hands-subject.webp",
+      "target": "assets/decode/explorer/giant-hands-subject.webp"
+    },
+    {
+      "source": "html/decode/giant-hands.html",
+      "kind": "image:href",
+      "ref": "../../assets/decode/explorer/giant-hands-subject.webp",
+      "target": "assets/decode/explorer/giant-hands-subject.webp"
+    },
+    {
+      "source": "html/decode/giant-hands.html",
+      "kind": "a:href",
+      "ref": "../../index.html#decode-q2",
+      "target": "index.html",
+      "fragment": "decode-q2"
+    },
+    {
+      "source": "html/decode/giant-hands.html",
+      "kind": "a:href",
+      "ref": "../realms/underworld.html#underworld-location",
+      "target": "html/realms/underworld.html",
+      "fragment": "underworld-location"
+    },
+    {
+      "source": "html/decode/identify-xinzhui.html",
+      "kind": "link:href",
+      "ref": "../../css/decode.css",
+      "target": "css/decode.css"
+    },
+    {
+      "source": "html/decode/identify-xinzhui.html",
+      "kind": "link:href",
+      "ref": "../../css/decode-scenery.css",
+      "target": "css/decode-scenery.css"
+    },
+    {
+      "source": "html/decode/identify-xinzhui.html",
+      "kind": "link:href",
+      "ref": "../../css/ink-navigation.css",
+      "target": "css/ink-navigation.css"
+    },
+    {
+      "source": "html/decode/identify-xinzhui.html",
+      "kind": "link:href",
+      "ref": "../../css/journey.css",
+      "target": "css/journey.css"
+    },
+    {
+      "source": "html/decode/identify-xinzhui.html",
+      "kind": "link:href",
+      "ref": "../../css/soundscape.css",
+      "target": "css/soundscape.css"
+    },
+    {
+      "source": "html/decode/identify-xinzhui.html",
+      "kind": "link:href",
+      "ref": "../../css/exhibition-polish.css",
+      "target": "css/exhibition-polish.css"
+    },
+    {
+      "source": "html/decode/identify-xinzhui.html",
+      "kind": "link:href",
+      "ref": "../../css/decode-explorer.css",
+      "target": "css/decode-explorer.css"
+    },
+    {
+      "source": "html/decode/identify-xinzhui.html",
+      "kind": "link:href",
+      "ref": "../../css/decode-narrative.css",
+      "target": "css/decode-narrative.css"
+    },
+    {
+      "source": "html/decode/identify-xinzhui.html",
+      "kind": "link:href",
+      "ref": "../../css/vertical-readers.css",
+      "target": "css/vertical-readers.css"
+    },
+    {
+      "source": "html/decode/identify-xinzhui.html",
+      "kind": "link:href",
+      "ref": "../../css/decode-jade.css",
+      "target": "css/decode-jade.css"
+    },
+    {
+      "source": "html/decode/identify-xinzhui.html",
+      "kind": "link:href",
+      "ref": "../../css/exhibition-system.css",
+      "target": "css/exhibition-system.css"
+    },
+    {
+      "source": "html/decode/identify-xinzhui.html",
+      "kind": "link:href",
+      "ref": "../../css/exhibition-decode-system.css",
+      "target": "css/exhibition-decode-system.css"
+    },
+    {
+      "source": "html/decode/identify-xinzhui.html",
+      "kind": "link:href",
+      "ref": "../../css/decode-scroll-stories.css",
+      "target": "css/decode-scroll-stories.css"
+    },
+    {
+      "source": "html/decode/identify-xinzhui.html",
+      "kind": "audio:src",
+      "ref": "../../assets/audio/silk-loop.m4a",
+      "target": "assets/audio/silk-loop.m4a"
+    },
+    {
+      "source": "html/decode/identify-xinzhui.html",
+      "kind": "a:href",
+      "ref": "../../index.html#decode-q4",
+      "target": "index.html",
+      "fragment": "decode-q4"
+    },
+    {
+      "source": "html/decode/identify-xinzhui.html",
+      "kind": "a:href",
+      "ref": "../../index.html",
+      "target": "index.html"
+    },
+    {
+      "source": "html/decode/identify-xinzhui.html",
+      "kind": "img:src",
+      "ref": "../../assets/decode/explorer/identify-xinzhui-subject.webp",
+      "target": "assets/decode/explorer/identify-xinzhui-subject.webp"
+    },
+    {
+      "source": "html/decode/identify-xinzhui.html",
+      "kind": "image:href",
+      "ref": "../../assets/decode/explorer/identify-xinzhui-subject.webp",
+      "target": "assets/decode/explorer/identify-xinzhui-subject.webp"
+    },
+    {
+      "source": "html/decode/identify-xinzhui.html",
+      "kind": "image:href",
+      "ref": "../../assets/decode/explorer/identify-xinzhui-subject.webp",
+      "target": "assets/decode/explorer/identify-xinzhui-subject.webp"
+    },
+    {
+      "source": "html/decode/identify-xinzhui.html",
+      "kind": "image:href",
+      "ref": "../../assets/decode/explorer/identify-xinzhui-subject.webp",
+      "target": "assets/decode/explorer/identify-xinzhui-subject.webp"
+    },
+    {
+      "source": "html/decode/identify-xinzhui.html",
+      "kind": "img:src",
+      "ref": "../../assets/fullframe/silk-map.webp",
+      "target": "assets/fullframe/silk-map.webp"
+    },
+    {
+      "source": "html/decode/identify-xinzhui.html",
+      "kind": "img:src",
+      "ref": "../../assets/encounter/xinzhui-maids-animated.webp",
+      "target": "assets/encounter/xinzhui-maids-animated.webp"
+    },
+    {
+      "source": "html/decode/identify-xinzhui.html",
+      "kind": "img:src",
+      "ref": "../../assets/fullframe/silk-map.webp",
+      "target": "assets/fullframe/silk-map.webp"
+    },
+    {
+      "source": "html/decode/identify-xinzhui.html",
+      "kind": "img:src",
+      "ref": "../../assets/decode/explorer/identify-xinzhui-subject.webp",
+      "target": "assets/decode/explorer/identify-xinzhui-subject.webp"
+    },
+    {
+      "source": "html/decode/identify-xinzhui.html",
+      "kind": "image:href",
+      "ref": "../../assets/decode/explorer/identify-xinzhui-subject.webp",
+      "target": "assets/decode/explorer/identify-xinzhui-subject.webp"
+    },
+    {
+      "source": "html/decode/identify-xinzhui.html",
+      "kind": "image:href",
+      "ref": "../../assets/decode/explorer/identify-xinzhui-subject.webp",
+      "target": "assets/decode/explorer/identify-xinzhui-subject.webp"
+    },
+    {
+      "source": "html/decode/identify-xinzhui.html",
+      "kind": "image:href",
+      "ref": "../../assets/decode/explorer/identify-xinzhui-subject.webp",
+      "target": "assets/decode/explorer/identify-xinzhui-subject.webp"
+    },
+    {
+      "source": "html/decode/identify-xinzhui.html",
+      "kind": "a:href",
+      "ref": "../../index.html#decode-q4",
+      "target": "index.html",
+      "fragment": "decode-q4"
+    },
+    {
+      "source": "html/decode/identify-xinzhui.html",
+      "kind": "a:href",
+      "ref": "../realms/encounter.html#encounter-location",
+      "target": "html/realms/encounter.html",
+      "fragment": "encounter-location"
+    },
+    {
+      "source": "html/decode/sun-bird.html",
+      "kind": "link:href",
+      "ref": "../../css/decode.css",
+      "target": "css/decode.css"
+    },
+    {
+      "source": "html/decode/sun-bird.html",
+      "kind": "link:href",
+      "ref": "../../css/decode-scenery.css",
+      "target": "css/decode-scenery.css"
+    },
+    {
+      "source": "html/decode/sun-bird.html",
+      "kind": "link:href",
+      "ref": "../../css/ink-navigation.css",
+      "target": "css/ink-navigation.css"
+    },
+    {
+      "source": "html/decode/sun-bird.html",
+      "kind": "link:href",
+      "ref": "../../css/journey.css",
+      "target": "css/journey.css"
+    },
+    {
+      "source": "html/decode/sun-bird.html",
+      "kind": "link:href",
+      "ref": "../../css/soundscape.css",
+      "target": "css/soundscape.css"
+    },
+    {
+      "source": "html/decode/sun-bird.html",
+      "kind": "link:href",
+      "ref": "../../css/exhibition-polish.css",
+      "target": "css/exhibition-polish.css"
+    },
+    {
+      "source": "html/decode/sun-bird.html",
+      "kind": "link:href",
+      "ref": "../../css/decode-explorer.css",
+      "target": "css/decode-explorer.css"
+    },
+    {
+      "source": "html/decode/sun-bird.html",
+      "kind": "link:href",
+      "ref": "../../css/decode-narrative.css",
+      "target": "css/decode-narrative.css"
+    },
+    {
+      "source": "html/decode/sun-bird.html",
+      "kind": "link:href",
+      "ref": "../../css/vertical-readers.css",
+      "target": "css/vertical-readers.css"
+    },
+    {
+      "source": "html/decode/sun-bird.html",
+      "kind": "link:href",
+      "ref": "../../css/decode-jade.css",
+      "target": "css/decode-jade.css"
+    },
+    {
+      "source": "html/decode/sun-bird.html",
+      "kind": "link:href",
+      "ref": "../../css/exhibition-system.css",
+      "target": "css/exhibition-system.css"
+    },
+    {
+      "source": "html/decode/sun-bird.html",
+      "kind": "link:href",
+      "ref": "../../css/exhibition-decode-system.css",
+      "target": "css/exhibition-decode-system.css"
+    },
+    {
+      "source": "html/decode/sun-bird.html",
+      "kind": "link:href",
+      "ref": "../../css/decode-scroll-stories.css",
+      "target": "css/decode-scroll-stories.css"
+    },
+    {
+      "source": "html/decode/sun-bird.html",
+      "kind": "audio:src",
+      "ref": "../../assets/audio/silk-loop.m4a",
+      "target": "assets/audio/silk-loop.m4a"
+    },
+    {
+      "source": "html/decode/sun-bird.html",
+      "kind": "a:href",
+      "ref": "../../index.html#decode-q1",
+      "target": "index.html",
+      "fragment": "decode-q1"
+    },
+    {
+      "source": "html/decode/sun-bird.html",
+      "kind": "a:href",
+      "ref": "../../index.html",
+      "target": "index.html"
+    },
+    {
+      "source": "html/decode/sun-bird.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/sun-animated.webp",
+      "target": "assets/painting/sun-animated.webp"
+    },
+    {
+      "source": "html/decode/sun-bird.html",
+      "kind": "image:href",
+      "ref": "../../assets/painting/sun-animated.webp",
+      "target": "assets/painting/sun-animated.webp"
+    },
+    {
+      "source": "html/decode/sun-bird.html",
+      "kind": "image:href",
+      "ref": "../../assets/painting/sun-animated.webp",
+      "target": "assets/painting/sun-animated.webp"
+    },
+    {
+      "source": "html/decode/sun-bird.html",
+      "kind": "image:href",
+      "ref": "../../assets/painting/sun-animated.webp",
+      "target": "assets/painting/sun-animated.webp"
+    },
+    {
+      "source": "html/decode/sun-bird.html",
+      "kind": "img:src",
+      "ref": "../../assets/fullframe/silk-map.webp",
+      "target": "assets/fullframe/silk-map.webp"
+    },
+    {
+      "source": "html/decode/sun-bird.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/sun-animated.webp",
+      "target": "assets/painting/sun-animated.webp"
+    },
+    {
+      "source": "html/decode/sun-bird.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/moon-animated.webp",
+      "target": "assets/painting/moon-animated.webp"
+    },
+    {
+      "source": "html/decode/sun-bird.html",
+      "kind": "img:src",
+      "ref": "../../assets/fullframe/silk-map.webp",
+      "target": "assets/fullframe/silk-map.webp"
+    },
+    {
+      "source": "html/decode/sun-bird.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/sun-animated.webp",
+      "target": "assets/painting/sun-animated.webp"
+    },
+    {
+      "source": "html/decode/sun-bird.html",
+      "kind": "image:href",
+      "ref": "../../assets/painting/sun-animated.webp",
+      "target": "assets/painting/sun-animated.webp"
+    },
+    {
+      "source": "html/decode/sun-bird.html",
+      "kind": "image:href",
+      "ref": "../../assets/painting/sun-animated.webp",
+      "target": "assets/painting/sun-animated.webp"
+    },
+    {
+      "source": "html/decode/sun-bird.html",
+      "kind": "image:href",
+      "ref": "../../assets/painting/sun-animated.webp",
+      "target": "assets/painting/sun-animated.webp"
+    },
+    {
+      "source": "html/decode/sun-bird.html",
+      "kind": "a:href",
+      "ref": "../../index.html#decode-q1",
+      "target": "index.html",
+      "fragment": "decode-q1"
+    },
+    {
+      "source": "html/decode/sun-bird.html",
+      "kind": "a:href",
+      "ref": "../realms/heaven.html#heaven-location",
+      "target": "html/realms/heaven.html",
+      "fragment": "heaven-location"
+    },
+    {
+      "source": "html/decode/twin-gates.html",
+      "kind": "link:href",
+      "ref": "../../css/decode.css",
+      "target": "css/decode.css"
+    },
+    {
+      "source": "html/decode/twin-gates.html",
+      "kind": "link:href",
+      "ref": "../../css/decode-scenery.css",
+      "target": "css/decode-scenery.css"
+    },
+    {
+      "source": "html/decode/twin-gates.html",
+      "kind": "link:href",
+      "ref": "../../css/ink-navigation.css",
+      "target": "css/ink-navigation.css"
+    },
+    {
+      "source": "html/decode/twin-gates.html",
+      "kind": "link:href",
+      "ref": "../../css/journey.css",
+      "target": "css/journey.css"
+    },
+    {
+      "source": "html/decode/twin-gates.html",
+      "kind": "link:href",
+      "ref": "../../css/soundscape.css",
+      "target": "css/soundscape.css"
+    },
+    {
+      "source": "html/decode/twin-gates.html",
+      "kind": "link:href",
+      "ref": "../../css/exhibition-polish.css",
+      "target": "css/exhibition-polish.css"
+    },
+    {
+      "source": "html/decode/twin-gates.html",
+      "kind": "link:href",
+      "ref": "../../css/decode-explorer.css",
+      "target": "css/decode-explorer.css"
+    },
+    {
+      "source": "html/decode/twin-gates.html",
+      "kind": "link:href",
+      "ref": "../../css/decode-narrative.css",
+      "target": "css/decode-narrative.css"
+    },
+    {
+      "source": "html/decode/twin-gates.html",
+      "kind": "link:href",
+      "ref": "../../css/vertical-readers.css",
+      "target": "css/vertical-readers.css"
+    },
+    {
+      "source": "html/decode/twin-gates.html",
+      "kind": "link:href",
+      "ref": "../../css/decode-jade.css",
+      "target": "css/decode-jade.css"
+    },
+    {
+      "source": "html/decode/twin-gates.html",
+      "kind": "link:href",
+      "ref": "../../css/exhibition-system.css",
+      "target": "css/exhibition-system.css"
+    },
+    {
+      "source": "html/decode/twin-gates.html",
+      "kind": "link:href",
+      "ref": "../../css/exhibition-decode-system.css",
+      "target": "css/exhibition-decode-system.css"
+    },
+    {
+      "source": "html/decode/twin-gates.html",
+      "kind": "link:href",
+      "ref": "../../css/decode-scroll-stories.css",
+      "target": "css/decode-scroll-stories.css"
+    },
+    {
+      "source": "html/decode/twin-gates.html",
+      "kind": "audio:src",
+      "ref": "../../assets/audio/silk-loop.m4a",
+      "target": "assets/audio/silk-loop.m4a"
+    },
+    {
+      "source": "html/decode/twin-gates.html",
+      "kind": "a:href",
+      "ref": "../../index.html#decode-q3",
+      "target": "index.html",
+      "fragment": "decode-q3"
+    },
+    {
+      "source": "html/decode/twin-gates.html",
+      "kind": "a:href",
+      "ref": "../../index.html",
+      "target": "index.html"
+    },
+    {
+      "source": "html/decode/twin-gates.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/gate-left-animated.webp",
+      "target": "assets/painting/gate-left-animated.webp"
+    },
+    {
+      "source": "html/decode/twin-gates.html",
+      "kind": "image:href",
+      "ref": "../../assets/painting/gate-left-animated.webp",
+      "target": "assets/painting/gate-left-animated.webp"
+    },
+    {
+      "source": "html/decode/twin-gates.html",
+      "kind": "image:href",
+      "ref": "../../assets/painting/gate-left-animated.webp",
+      "target": "assets/painting/gate-left-animated.webp"
+    },
+    {
+      "source": "html/decode/twin-gates.html",
+      "kind": "image:href",
+      "ref": "../../assets/painting/gate-left-animated.webp",
+      "target": "assets/painting/gate-left-animated.webp"
+    },
+    {
+      "source": "html/decode/twin-gates.html",
+      "kind": "img:src",
+      "ref": "../../assets/fullframe/silk-map.webp",
+      "target": "assets/fullframe/silk-map.webp"
+    },
+    {
+      "source": "html/decode/twin-gates.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/gate-left-animated.webp",
+      "target": "assets/painting/gate-left-animated.webp"
+    },
+    {
+      "source": "html/decode/twin-gates.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/gate-right-animated.webp",
+      "target": "assets/painting/gate-right-animated.webp"
+    },
+    {
+      "source": "html/decode/twin-gates.html",
+      "kind": "img:src",
+      "ref": "../../assets/fullframe/silk-map.webp",
+      "target": "assets/fullframe/silk-map.webp"
+    },
+    {
+      "source": "html/decode/twin-gates.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/gate-left-animated.webp",
+      "target": "assets/painting/gate-left-animated.webp"
+    },
+    {
+      "source": "html/decode/twin-gates.html",
+      "kind": "image:href",
+      "ref": "../../assets/painting/gate-left-animated.webp",
+      "target": "assets/painting/gate-left-animated.webp"
+    },
+    {
+      "source": "html/decode/twin-gates.html",
+      "kind": "image:href",
+      "ref": "../../assets/painting/gate-left-animated.webp",
+      "target": "assets/painting/gate-left-animated.webp"
+    },
+    {
+      "source": "html/decode/twin-gates.html",
+      "kind": "image:href",
+      "ref": "../../assets/painting/gate-left-animated.webp",
+      "target": "assets/painting/gate-left-animated.webp"
+    },
+    {
+      "source": "html/decode/twin-gates.html",
+      "kind": "a:href",
+      "ref": "../../index.html#decode-q3",
+      "target": "index.html",
+      "fragment": "decode-q3"
+    },
+    {
+      "source": "html/decode/twin-gates.html",
+      "kind": "a:href",
+      "ref": "../realms/gate.html#gate-location",
+      "target": "html/realms/gate.html",
+      "fragment": "gate-location"
+    },
+    {
+      "source": "html/decode/vessels.html",
+      "kind": "link:href",
+      "ref": "../../css/decode.css",
+      "target": "css/decode.css"
+    },
+    {
+      "source": "html/decode/vessels.html",
+      "kind": "link:href",
+      "ref": "../../css/decode-scenery.css",
+      "target": "css/decode-scenery.css"
+    },
+    {
+      "source": "html/decode/vessels.html",
+      "kind": "link:href",
+      "ref": "../../css/ink-navigation.css",
+      "target": "css/ink-navigation.css"
+    },
+    {
+      "source": "html/decode/vessels.html",
+      "kind": "link:href",
+      "ref": "../../css/journey.css",
+      "target": "css/journey.css"
+    },
+    {
+      "source": "html/decode/vessels.html",
+      "kind": "link:href",
+      "ref": "../../css/soundscape.css",
+      "target": "css/soundscape.css"
+    },
+    {
+      "source": "html/decode/vessels.html",
+      "kind": "link:href",
+      "ref": "../../css/exhibition-polish.css",
+      "target": "css/exhibition-polish.css"
+    },
+    {
+      "source": "html/decode/vessels.html",
+      "kind": "link:href",
+      "ref": "../../css/decode-explorer.css",
+      "target": "css/decode-explorer.css"
+    },
+    {
+      "source": "html/decode/vessels.html",
+      "kind": "link:href",
+      "ref": "../../css/decode-narrative.css",
+      "target": "css/decode-narrative.css"
+    },
+    {
+      "source": "html/decode/vessels.html",
+      "kind": "link:href",
+      "ref": "../../css/decode-vessels-scroll.css",
+      "target": "css/decode-vessels-scroll.css"
+    },
+    {
+      "source": "html/decode/vessels.html",
+      "kind": "link:href",
+      "ref": "../../css/vertical-readers.css",
+      "target": "css/vertical-readers.css"
+    },
+    {
+      "source": "html/decode/vessels.html",
+      "kind": "link:href",
+      "ref": "../../css/decode-jade.css",
+      "target": "css/decode-jade.css"
+    },
+    {
+      "source": "html/decode/vessels.html",
+      "kind": "link:href",
+      "ref": "../../css/exhibition-system.css",
+      "target": "css/exhibition-system.css"
+    },
+    {
+      "source": "html/decode/vessels.html",
+      "kind": "link:href",
+      "ref": "../../css/exhibition-decode-system.css",
+      "target": "css/exhibition-decode-system.css"
+    },
+    {
+      "source": "html/decode/vessels.html",
+      "kind": "audio:src",
+      "ref": "../../assets/audio/silk-loop.m4a",
+      "target": "assets/audio/silk-loop.m4a"
+    },
+    {
+      "source": "html/decode/vessels.html",
+      "kind": "a:href",
+      "ref": "../../index.html#decode-q5",
+      "target": "index.html",
+      "fragment": "decode-q5"
+    },
+    {
+      "source": "html/decode/vessels.html",
+      "kind": "a:href",
+      "ref": "../../index.html",
+      "target": "index.html"
+    },
+    {
+      "source": "html/decode/vessels.html",
+      "kind": "image:href",
+      "ref": "../../assets/fullframe/silk-map.webp",
+      "target": "assets/fullframe/silk-map.webp"
+    },
+    {
+      "source": "html/decode/vessels.html",
+      "kind": "image:href",
+      "ref": "../../assets/fullframe/silk-map.webp",
+      "target": "assets/fullframe/silk-map.webp"
+    },
+    {
+      "source": "html/decode/vessels.html",
+      "kind": "image:href",
+      "ref": "../../assets/fullframe/silk-map.webp",
+      "target": "assets/fullframe/silk-map.webp"
+    },
+    {
+      "source": "html/decode/vessels.html",
+      "kind": "image:href",
+      "ref": "../../assets/fullframe/silk-map.webp",
+      "target": "assets/fullframe/silk-map.webp"
+    },
+    {
+      "source": "html/decode/vessels.html",
+      "kind": "image:href",
+      "ref": "../../assets/fullframe/silk-map.webp",
+      "target": "assets/fullframe/silk-map.webp"
+    },
+    {
+      "source": "html/decode/vessels.html",
+      "kind": "image:href",
+      "ref": "../../assets/fullframe/silk-map.webp",
+      "target": "assets/fullframe/silk-map.webp"
+    },
+    {
+      "source": "html/decode/vessels.html",
+      "kind": "image:href",
+      "ref": "../../assets/fullframe/silk-map.webp",
+      "target": "assets/fullframe/silk-map.webp"
+    },
+    {
+      "source": "html/decode/vessels.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/banquet-animated.webp",
+      "target": "assets/painting/banquet-animated.webp"
+    },
+    {
+      "source": "html/decode/vessels.html",
+      "kind": "img:src",
+      "ref": "../../assets/fullframe/silk-map.webp",
+      "target": "assets/fullframe/silk-map.webp"
+    },
+    {
+      "source": "html/decode/vessels.html",
+      "kind": "img:src",
+      "ref": "../../assets/fullframe/silk-map.webp",
+      "target": "assets/fullframe/silk-map.webp"
+    },
+    {
+      "source": "html/decode/vessels.html",
+      "kind": "a:href",
+      "ref": "../../index.html#decode-q5",
+      "target": "index.html",
+      "fragment": "decode-q5"
+    },
+    {
+      "source": "html/decode/vessels.html",
+      "kind": "a:href",
+      "ref": "../realms/human.html#human-location",
+      "target": "html/realms/human.html",
+      "fragment": "human-location"
+    },
+    {
+      "source": "html/decode/vessels.html",
+      "kind": "css:url",
+      "ref": "#vs-lens-clip",
+      "target": "html/decode/vessels.html",
+      "fragment": "vs-lens-clip"
+    },
+    {
+      "source": "html/decode/vessels.html",
+      "kind": "css:url",
+      "ref": "#vs-lens-clip",
+      "target": "html/decode/vessels.html",
+      "fragment": "vs-lens-clip"
+    },
+    {
+      "source": "html/decode/vessels.html",
+      "kind": "css:url",
+      "ref": "#vs-lens-clip",
+      "target": "html/decode/vessels.html",
+      "fragment": "vs-lens-clip"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "link:href",
+      "ref": "../../css/story.css",
+      "target": "css/story.css"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "link:href",
+      "ref": "../../css/standalone.css",
+      "target": "css/standalone.css"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "link:href",
+      "ref": "../../css/focus-intro.css",
+      "target": "css/focus-intro.css"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "link:href",
+      "ref": "../../css/realm-coda.css",
+      "target": "css/realm-coda.css"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "link:href",
+      "ref": "../../css/realm-depth.css",
+      "target": "css/realm-depth.css"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "link:href",
+      "ref": "../../css/motion-polish.css",
+      "target": "css/motion-polish.css"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "link:href",
+      "ref": "../../css/realm-ink-entry.css",
+      "target": "css/realm-ink-entry.css"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "link:href",
+      "ref": "../../css/ink-navigation.css?v=3",
+      "target": "css/ink-navigation.css"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "link:href",
+      "ref": "../../css/realm-inspection.css?v=4",
+      "target": "css/realm-inspection.css"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "link:href",
+      "ref": "../../css/realm-exploration.css",
+      "target": "css/realm-exploration.css"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "link:href",
+      "ref": "../../css/realm-repair.css",
+      "target": "css/realm-repair.css"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "link:href",
+      "ref": "../../css/journey.css",
+      "target": "css/journey.css"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "link:href",
+      "ref": "../../css/soundscape.css",
+      "target": "css/soundscape.css"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "link:href",
+      "ref": "../../css/exhibition-polish.css",
+      "target": "css/exhibition-polish.css"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "link:href",
+      "ref": "../../css/realm-compositions.css",
+      "target": "css/realm-compositions.css"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "link:href",
+      "ref": "../../css/realm-reference.css",
+      "target": "css/realm-reference.css"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "link:href",
+      "ref": "../../css/encounter-atmosphere.css",
+      "target": "css/encounter-atmosphere.css"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "link:href",
+      "ref": "../../css/realms-upgrade.css",
+      "target": "css/realms-upgrade.css"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "link:href",
+      "ref": "../../css/vertical-readers.css",
+      "target": "css/vertical-readers.css"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "link:href",
+      "ref": "../../css/realm-entry-surface.css",
+      "target": "css/realm-entry-surface.css"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "link:href",
+      "ref": "../../css/encounter-horizontal.css",
+      "target": "css/encounter-horizontal.css"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "link:href",
+      "ref": "../../css/encounter-compositions.css",
+      "target": "css/encounter-compositions.css"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "link:href",
+      "ref": "../../css/exhibition-system.css",
+      "target": "css/exhibition-system.css"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "link:href",
+      "ref": "../../css/exhibition-realms-system.css",
+      "target": "css/exhibition-realms-system.css"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "link:href",
+      "ref": "../../css/encounter-scroll-story.css",
+      "target": "css/encounter-scroll-story.css"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "audio:src",
+      "ref": "../../assets/audio/silk-loop.m4a",
+      "target": "assets/audio/silk-loop.m4a"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "a:href",
+      "ref": "../../index.html",
+      "target": "index.html"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "a:href",
+      "ref": "../../index.html#realm-encounter",
+      "target": "index.html",
+      "fragment": "realm-encounter"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "img:src",
+      "ref": "../../assets/fullframe/silk-map.webp",
+      "target": "assets/fullframe/silk-map.webp"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "a:href",
+      "ref": "#encounter",
+      "target": "html/realms/encounter.html",
+      "fragment": "encounter"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "a:href",
+      "ref": "#encounter-location",
+      "target": "html/realms/encounter.html",
+      "fragment": "encounter-location"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "a:href",
+      "ref": "#encounter-repair",
+      "target": "html/realms/encounter.html",
+      "fragment": "encounter-repair"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "img:src",
+      "ref": "../../assets/encounter/cloud-10.webp",
+      "target": "assets/encounter/cloud-10.webp"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "a:href",
+      "ref": "#encounter-location",
+      "target": "html/realms/encounter.html",
+      "fragment": "encounter-location"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "img:src",
+      "ref": "../../assets/encounter/f1-decoration-01.webp",
+      "target": "assets/encounter/f1-decoration-01.webp"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "img:src",
+      "ref": "../../assets/encounter/xinzhui-maids-animated.webp",
+      "target": "assets/encounter/xinzhui-maids-animated.webp"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "img:src",
+      "ref": "../../assets/encounter/cloud-12.webp",
+      "target": "assets/encounter/cloud-12.webp"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "img:src",
+      "ref": "../../assets/encounter/cloud-11.webp",
+      "target": "assets/encounter/cloud-11.webp"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "img:src",
+      "ref": "../../assets/fullframe/crop-encounter.webp",
+      "target": "assets/fullframe/crop-encounter.webp"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "img:src",
+      "ref": "../../assets/encounter/envoys-animated.webp",
+      "target": "assets/encounter/envoys-animated.webp"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "img:src",
+      "ref": "../../assets/encounter/xinzhui-maids-animated.webp",
+      "target": "assets/encounter/xinzhui-maids-animated.webp"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/canopy.webp",
+      "target": "assets/painting/canopy.webp"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/canopy.webp",
+      "target": "assets/painting/canopy.webp"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "img:src",
+      "ref": "../../assets/fullframe/silk-map.webp",
+      "target": "assets/fullframe/silk-map.webp"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "img:src",
+      "ref": "../../assets/encounter/f1-birds-scene.webp",
+      "target": "assets/encounter/f1-birds-scene.webp"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "img:src",
+      "ref": "../../assets/encounter/scene-cloud-02.webp",
+      "target": "assets/encounter/scene-cloud-02.webp"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "img:src",
+      "ref": "../../assets/encounter/scene-cloud-01.webp",
+      "target": "assets/encounter/scene-cloud-01.webp"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "img:src",
+      "ref": "../../assets/encounter/scene-cloud-05.webp",
+      "target": "assets/encounter/scene-cloud-05.webp"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "img:src",
+      "ref": "../../assets/encounter/scene-cloud-03.webp",
+      "target": "assets/encounter/scene-cloud-03.webp"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "a:href",
+      "ref": "#encounter-location",
+      "target": "html/realms/encounter.html",
+      "fragment": "encounter-location"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "a:href",
+      "ref": "#encounter-crop",
+      "target": "html/realms/encounter.html",
+      "fragment": "encounter-crop"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "a:href",
+      "ref": "#encounter-object-1",
+      "target": "html/realms/encounter.html",
+      "fragment": "encounter-object-1"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "a:href",
+      "ref": "#encounter-object-2",
+      "target": "html/realms/encounter.html",
+      "fragment": "encounter-object-2"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "a:href",
+      "ref": "#encounter-object-3",
+      "target": "html/realms/encounter.html",
+      "fragment": "encounter-object-3"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "a:href",
+      "ref": "#encounter-object-4",
+      "target": "html/realms/encounter.html",
+      "fragment": "encounter-object-4"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "a:href",
+      "ref": "#encounter-reading-1",
+      "target": "html/realms/encounter.html",
+      "fragment": "encounter-reading-1"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "a:href",
+      "ref": "#encounter-reading-2",
+      "target": "html/realms/encounter.html",
+      "fragment": "encounter-reading-2"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "a:href",
+      "ref": "#encounter-reading-3",
+      "target": "html/realms/encounter.html",
+      "fragment": "encounter-reading-3"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "img:src",
+      "ref": "../../assets/fullframe/silk-map.webp",
+      "target": "assets/fullframe/silk-map.webp"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "img:src",
+      "ref": "../../assets/fullframe/crop-encounter.webp",
+      "target": "assets/fullframe/crop-encounter.webp"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "image:href",
+      "ref": "../../assets/fullframe/crop-encounter.webp",
+      "target": "assets/fullframe/crop-encounter.webp"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "image:href",
+      "ref": "../../assets/fullframe/crop-encounter.webp",
+      "target": "assets/fullframe/crop-encounter.webp"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "image:href",
+      "ref": "../../assets/fullframe/crop-encounter.webp",
+      "target": "assets/fullframe/crop-encounter.webp"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "img:src",
+      "ref": "../../assets/encounter/xinzhui-maids-animated.webp",
+      "target": "assets/encounter/xinzhui-maids-animated.webp"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "img:src",
+      "ref": "../../assets/encounter/envoys-animated.webp",
+      "target": "assets/encounter/envoys-animated.webp"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/canopy.webp",
+      "target": "assets/painting/canopy.webp"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/bird-animated.webp",
+      "target": "assets/painting/bird-animated.webp"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "img:src",
+      "ref": "../../assets/encounter/xinzhui-maids-animated.webp",
+      "target": "assets/encounter/xinzhui-maids-animated.webp"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "img:src",
+      "ref": "../../assets/encounter/xinzhui-maids-animated.webp",
+      "target": "assets/encounter/xinzhui-maids-animated.webp"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "img:src",
+      "ref": "../../assets/encounter/envoys-animated.webp",
+      "target": "assets/encounter/envoys-animated.webp"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/canopy.webp",
+      "target": "assets/painting/canopy.webp"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "img:src",
+      "ref": "../../assets/encounter/xinzhui-maids-animated.webp",
+      "target": "assets/encounter/xinzhui-maids-animated.webp"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "a:href",
+      "ref": "#encounter-repair",
+      "target": "html/realms/encounter.html",
+      "fragment": "encounter-repair"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "img:src",
+      "ref": "../../assets/encounter/scene-01.webp",
+      "target": "assets/encounter/scene-01.webp"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "img:src",
+      "ref": "../../assets/encounter/scene-cloud-01.webp",
+      "target": "assets/encounter/scene-cloud-01.webp"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "img:src",
+      "ref": "../../assets/encounter/scene-cloud-02.webp",
+      "target": "assets/encounter/scene-cloud-02.webp"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "img:src",
+      "ref": "../../assets/encounter/scene-cloud-03.webp",
+      "target": "assets/encounter/scene-cloud-03.webp"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "img:src",
+      "ref": "../../assets/encounter/scene-cloud-04.webp",
+      "target": "assets/encounter/scene-cloud-04.webp"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "img:src",
+      "ref": "../../assets/encounter/scene-cloud-05.webp",
+      "target": "assets/encounter/scene-cloud-05.webp"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "img:src",
+      "ref": "../../assets/fullframe/puzzle-encounter.webp",
+      "target": "assets/fullframe/puzzle-encounter.webp"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "a:href",
+      "ref": "#encounter-object-1",
+      "target": "html/realms/encounter.html",
+      "fragment": "encounter-object-1"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "img:src",
+      "ref": "../../assets/encounter/xinzhui-maids-animated.webp",
+      "target": "assets/encounter/xinzhui-maids-animated.webp"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "a:href",
+      "ref": "#encounter-object-2",
+      "target": "html/realms/encounter.html",
+      "fragment": "encounter-object-2"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "img:src",
+      "ref": "../../assets/encounter/envoys-animated.webp",
+      "target": "assets/encounter/envoys-animated.webp"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "a:href",
+      "ref": "#encounter-object-3",
+      "target": "html/realms/encounter.html",
+      "fragment": "encounter-object-3"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/canopy.webp",
+      "target": "assets/painting/canopy.webp"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "a:href",
+      "ref": "#encounter-object-4",
+      "target": "html/realms/encounter.html",
+      "fragment": "encounter-object-4"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/bird-animated.webp",
+      "target": "assets/painting/bird-animated.webp"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "img:src",
+      "ref": "../../assets/encounter/xinzhui-maids-animated.webp",
+      "target": "assets/encounter/xinzhui-maids-animated.webp"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "img:src",
+      "ref": "../../assets/encounter/envoys-animated.webp",
+      "target": "assets/encounter/envoys-animated.webp"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/canopy.webp",
+      "target": "assets/painting/canopy.webp"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "img:src",
+      "ref": "../../assets/encounter/envoys-animated.webp",
+      "target": "assets/encounter/envoys-animated.webp"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "img:src",
+      "ref": "../../assets/encounter/xinzhui-maids-animated.webp",
+      "target": "assets/encounter/xinzhui-maids-animated.webp"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "img:src",
+      "ref": "../../assets/fullframe/puzzle-encounter.webp",
+      "target": "assets/fullframe/puzzle-encounter.webp"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "a:href",
+      "ref": "../../index.html#puzzle-from-encounter",
+      "target": "index.html",
+      "fragment": "puzzle-from-encounter"
+    },
+    {
+      "source": "html/realms/encounter.html",
+      "kind": "a:href",
+      "ref": "human.html",
+      "target": "html/realms/human.html"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "link:href",
+      "ref": "../../css/story.css",
+      "target": "css/story.css"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "link:href",
+      "ref": "../../css/standalone.css",
+      "target": "css/standalone.css"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "link:href",
+      "ref": "../../css/focus-intro.css",
+      "target": "css/focus-intro.css"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "link:href",
+      "ref": "../../css/realm-coda.css",
+      "target": "css/realm-coda.css"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "link:href",
+      "ref": "../../css/realm-depth.css",
+      "target": "css/realm-depth.css"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "link:href",
+      "ref": "../../css/motion-polish.css",
+      "target": "css/motion-polish.css"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "link:href",
+      "ref": "../../css/realm-ink-entry.css",
+      "target": "css/realm-ink-entry.css"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "link:href",
+      "ref": "../../css/ink-navigation.css?v=3",
+      "target": "css/ink-navigation.css"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "link:href",
+      "ref": "../../css/realm-inspection.css?v=4",
+      "target": "css/realm-inspection.css"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "link:href",
+      "ref": "../../css/realm-exploration.css",
+      "target": "css/realm-exploration.css"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "link:href",
+      "ref": "../../css/realm-repair.css",
+      "target": "css/realm-repair.css"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "link:href",
+      "ref": "../../css/journey.css",
+      "target": "css/journey.css"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "link:href",
+      "ref": "../../css/soundscape.css",
+      "target": "css/soundscape.css"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "link:href",
+      "ref": "../../css/exhibition-polish.css",
+      "target": "css/exhibition-polish.css"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "link:href",
+      "ref": "../../css/realm-compositions.css",
+      "target": "css/realm-compositions.css"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "link:href",
+      "ref": "../../css/realm-reference.css",
+      "target": "css/realm-reference.css"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "link:href",
+      "ref": "../../css/realms-upgrade.css",
+      "target": "css/realms-upgrade.css"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "link:href",
+      "ref": "../../css/vertical-readers.css",
+      "target": "css/vertical-readers.css"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "link:href",
+      "ref": "../../css/realm-entry-surface.css",
+      "target": "css/realm-entry-surface.css"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "link:href",
+      "ref": "../../css/exhibition-system.css",
+      "target": "css/exhibition-system.css"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "link:href",
+      "ref": "../../css/exhibition-realms-system.css",
+      "target": "css/exhibition-realms-system.css"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "link:href",
+      "ref": "../../css/realm-scroll-stories.css",
+      "target": "css/realm-scroll-stories.css"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "link:href",
+      "ref": "../../css/gate-opening.css",
+      "target": "css/gate-opening.css"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "audio:src",
+      "ref": "../../assets/audio/silk-loop.m4a",
+      "target": "assets/audio/silk-loop.m4a"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "a:href",
+      "ref": "../../index.html",
+      "target": "index.html"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "a:href",
+      "ref": "../../index.html#realm-gate",
+      "target": "index.html",
+      "fragment": "realm-gate"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "img:src",
+      "ref": "../../assets/fullframe/silk-map.webp",
+      "target": "assets/fullframe/silk-map.webp"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "a:href",
+      "ref": "#gate",
+      "target": "html/realms/gate.html",
+      "fragment": "gate"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "a:href",
+      "ref": "#gate-location",
+      "target": "html/realms/gate.html",
+      "fragment": "gate-location"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "a:href",
+      "ref": "#gate-repair",
+      "target": "html/realms/gate.html",
+      "fragment": "gate-repair"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "img:src",
+      "ref": "../../assets/gate/plum-branch.webp",
+      "target": "assets/gate/plum-branch.webp"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/gate-left-animated.webp",
+      "target": "assets/painting/gate-left-animated.webp"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/gate-right-animated.webp",
+      "target": "assets/painting/gate-right-animated.webp"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "a:href",
+      "ref": "#gate-passage",
+      "target": "html/realms/gate.html",
+      "fragment": "gate-passage"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "img:src",
+      "ref": "../../assets/gate/blue-rock.webp",
+      "target": "assets/gate/blue-rock.webp"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "img:src",
+      "ref": "../../assets/gate/garden-tree.webp",
+      "target": "assets/gate/garden-tree.webp"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "img:src",
+      "ref": "../../assets/gate/golden-garden.webp",
+      "target": "assets/gate/golden-garden.webp"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "img:src",
+      "ref": "../../assets/gate/plum-branch.webp",
+      "target": "assets/gate/plum-branch.webp"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/dragons-animated.webp",
+      "target": "assets/painting/dragons-animated.webp"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "a:href",
+      "ref": "#gate-heading",
+      "target": "html/realms/gate.html",
+      "fragment": "gate-heading"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "a:href",
+      "ref": "#gate-location",
+      "target": "html/realms/gate.html",
+      "fragment": "gate-location"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/gate-left-animated.webp",
+      "target": "assets/painting/gate-left-animated.webp"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/gate-right-animated.webp",
+      "target": "assets/painting/gate-right-animated.webp"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "img:src",
+      "ref": "../../assets/fullframe/silk-map.webp",
+      "target": "assets/fullframe/silk-map.webp"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "img:src",
+      "ref": "../../assets/fullframe/crop-gate.webp",
+      "target": "assets/fullframe/crop-gate.webp"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/gate-left-animated.webp",
+      "target": "assets/painting/gate-left-animated.webp"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/gate-right-animated.webp",
+      "target": "assets/painting/gate-right-animated.webp"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/dragons-animated.webp",
+      "target": "assets/painting/dragons-animated.webp"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/rider-left-animated.webp",
+      "target": "assets/painting/rider-left-animated.webp"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/rider-right-animated.webp",
+      "target": "assets/painting/rider-right-animated.webp"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/dragons-animated.webp",
+      "target": "assets/painting/dragons-animated.webp"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "img:src",
+      "ref": "../../assets/fh_part8_yun01-D78p76SP.webp",
+      "target": "assets/fh_part8_yun01-D78p76SP.webp"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/gate-left-animated.webp",
+      "target": "assets/painting/gate-left-animated.webp"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/gate-right-animated.webp",
+      "target": "assets/painting/gate-right-animated.webp"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/gate-left-animated.webp",
+      "target": "assets/painting/gate-left-animated.webp"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "a:href",
+      "ref": "#gate-repair",
+      "target": "html/realms/gate.html",
+      "fragment": "gate-repair"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "a:href",
+      "ref": "#gate-object-1",
+      "target": "html/realms/gate.html",
+      "fragment": "gate-object-1"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/gate-left-animated.webp",
+      "target": "assets/painting/gate-left-animated.webp"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "a:href",
+      "ref": "#gate-object-2",
+      "target": "html/realms/gate.html",
+      "fragment": "gate-object-2"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/gate-right-animated.webp",
+      "target": "assets/painting/gate-right-animated.webp"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "a:href",
+      "ref": "#gate-object-3",
+      "target": "html/realms/gate.html",
+      "fragment": "gate-object-3"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/dragons-animated.webp",
+      "target": "assets/painting/dragons-animated.webp"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "a:href",
+      "ref": "#gate-object-4",
+      "target": "html/realms/gate.html",
+      "fragment": "gate-object-4"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/rider-left-animated.webp",
+      "target": "assets/painting/rider-left-animated.webp"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "a:href",
+      "ref": "#gate-object-5",
+      "target": "html/realms/gate.html",
+      "fragment": "gate-object-5"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/rider-right-animated.webp",
+      "target": "assets/painting/rider-right-animated.webp"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/gate-left-animated.webp",
+      "target": "assets/painting/gate-left-animated.webp"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/gate-right-animated.webp",
+      "target": "assets/painting/gate-right-animated.webp"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "img:src",
+      "ref": "../../assets/fullframe/puzzle-gate.webp",
+      "target": "assets/fullframe/puzzle-gate.webp"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "a:href",
+      "ref": "../../index.html#puzzle-from-gate",
+      "target": "index.html",
+      "fragment": "puzzle-from-gate"
+    },
+    {
+      "source": "html/realms/gate.html",
+      "kind": "a:href",
+      "ref": "heaven.html",
+      "target": "html/realms/heaven.html"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "link:href",
+      "ref": "../../css/story.css",
+      "target": "css/story.css"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "link:href",
+      "ref": "../../css/standalone.css",
+      "target": "css/standalone.css"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "link:href",
+      "ref": "../../css/focus-intro.css",
+      "target": "css/focus-intro.css"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "link:href",
+      "ref": "../../css/realm-coda.css",
+      "target": "css/realm-coda.css"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "link:href",
+      "ref": "../../css/realm-depth.css",
+      "target": "css/realm-depth.css"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "link:href",
+      "ref": "../../css/motion-polish.css",
+      "target": "css/motion-polish.css"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "link:href",
+      "ref": "../../css/realm-ink-entry.css",
+      "target": "css/realm-ink-entry.css"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "link:href",
+      "ref": "../../css/ink-navigation.css?v=3",
+      "target": "css/ink-navigation.css"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "link:href",
+      "ref": "../../css/realm-inspection.css?v=4",
+      "target": "css/realm-inspection.css"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "link:href",
+      "ref": "../../css/realm-exploration.css",
+      "target": "css/realm-exploration.css"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "link:href",
+      "ref": "../../css/realm-repair.css",
+      "target": "css/realm-repair.css"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "link:href",
+      "ref": "../../css/journey.css",
+      "target": "css/journey.css"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "link:href",
+      "ref": "../../css/soundscape.css",
+      "target": "css/soundscape.css"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "link:href",
+      "ref": "../../css/exhibition-polish.css",
+      "target": "css/exhibition-polish.css"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "link:href",
+      "ref": "../../css/realm-compositions.css",
+      "target": "css/realm-compositions.css"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "link:href",
+      "ref": "../../css/realm-reference.css",
+      "target": "css/realm-reference.css"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "link:href",
+      "ref": "../../css/realms-upgrade.css",
+      "target": "css/realms-upgrade.css"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "link:href",
+      "ref": "../../css/vertical-readers.css",
+      "target": "css/vertical-readers.css"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "link:href",
+      "ref": "../../css/realm-entry-surface.css",
+      "target": "css/realm-entry-surface.css"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "link:href",
+      "ref": "../../css/exhibition-system.css",
+      "target": "css/exhibition-system.css"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "link:href",
+      "ref": "../../css/exhibition-realms-system.css",
+      "target": "css/exhibition-realms-system.css"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "link:href",
+      "ref": "../../css/heaven-calligraphy.css",
+      "target": "css/heaven-calligraphy.css"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "link:href",
+      "ref": "../../css/museum-narratives.css",
+      "target": "css/museum-narratives.css"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "audio:src",
+      "ref": "../../assets/audio/silk-loop.m4a",
+      "target": "assets/audio/silk-loop.m4a"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "a:href",
+      "ref": "../../index.html",
+      "target": "index.html"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "a:href",
+      "ref": "../../index.html#realm-heaven",
+      "target": "index.html",
+      "fragment": "realm-heaven"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "img:src",
+      "ref": "../../assets/fullframe/silk-map.webp",
+      "target": "assets/fullframe/silk-map.webp"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "a:href",
+      "ref": "#heaven",
+      "target": "html/realms/heaven.html",
+      "fragment": "heaven"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "a:href",
+      "ref": "#heaven-location",
+      "target": "html/realms/heaven.html",
+      "fragment": "heaven-location"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "a:href",
+      "ref": "#heaven-repair",
+      "target": "html/realms/heaven.html",
+      "fragment": "heaven-repair"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "img:src",
+      "ref": "../../assets/realms/fifth/title-riyue-calligraphy.webp",
+      "target": "assets/realms/fifth/title-riyue-calligraphy.webp"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "img:src",
+      "ref": "../../assets/fullframe/crop-heaven.webp",
+      "target": "assets/fullframe/crop-heaven.webp"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/sun-animated.webp",
+      "target": "assets/painting/sun-animated.webp"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/moon-animated.webp",
+      "target": "assets/painting/moon-animated.webp"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "a:href",
+      "ref": "#heaven-location",
+      "target": "html/realms/heaven.html",
+      "fragment": "heaven-location"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/sun-animated.webp",
+      "target": "assets/painting/sun-animated.webp"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/moon-animated.webp",
+      "target": "assets/painting/moon-animated.webp"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "a:href",
+      "ref": "#heaven-object-2",
+      "target": "html/realms/heaven.html",
+      "fragment": "heaven-object-2"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/sun-animated.webp",
+      "target": "assets/painting/sun-animated.webp"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "a:href",
+      "ref": "#heaven-object-1",
+      "target": "html/realms/heaven.html",
+      "fragment": "heaven-object-1"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "image:href",
+      "ref": "../../assets/fullframe/silk-map.webp",
+      "target": "assets/fullframe/silk-map.webp"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/sun.webp",
+      "target": "assets/painting/sun.webp"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "a:href",
+      "ref": "#heaven-object-1",
+      "target": "html/realms/heaven.html",
+      "fragment": "heaven-object-1"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/moon.webp",
+      "target": "assets/painting/moon.webp"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "a:href",
+      "ref": "#heaven-object-2",
+      "target": "html/realms/heaven.html",
+      "fragment": "heaven-object-2"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "image:href",
+      "ref": "../../assets/painting/deity.webp",
+      "target": "assets/painting/deity.webp"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "image:href",
+      "ref": "../../assets/fullframe/silk-map.webp",
+      "target": "assets/fullframe/silk-map.webp"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "a:href",
+      "ref": "#heaven-location",
+      "target": "html/realms/heaven.html",
+      "fragment": "heaven-location"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/gate-left.webp",
+      "target": "assets/painting/gate-left.webp"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/gate-right.webp",
+      "target": "assets/painting/gate-right.webp"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "a:href",
+      "ref": "gate.html#gate-location",
+      "target": "html/realms/gate.html",
+      "fragment": "gate-location"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "img:src",
+      "ref": "../../assets/fullframe/silk-map.webp",
+      "target": "assets/fullframe/silk-map.webp"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "img:src",
+      "ref": "../../assets/fullframe/crop-heaven.webp",
+      "target": "assets/fullframe/crop-heaven.webp"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/sun-animated.webp",
+      "target": "assets/painting/sun-animated.webp"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/moon-animated.webp",
+      "target": "assets/painting/moon-animated.webp"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/deity-animated.webp",
+      "target": "assets/painting/deity-animated.webp"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/sun-animated.webp",
+      "target": "assets/painting/sun-animated.webp"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/moon-animated.webp",
+      "target": "assets/painting/moon-animated.webp"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/sun-animated.webp",
+      "target": "assets/painting/sun-animated.webp"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/deity-animated.webp",
+      "target": "assets/painting/deity-animated.webp"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "img:src",
+      "ref": "../../assets/fullframe/silk-map.webp",
+      "target": "assets/fullframe/silk-map.webp"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "a:href",
+      "ref": "#heaven-repair",
+      "target": "html/realms/heaven.html",
+      "fragment": "heaven-repair"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "a:href",
+      "ref": "#heaven-object-1",
+      "target": "html/realms/heaven.html",
+      "fragment": "heaven-object-1"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/sun-animated.webp",
+      "target": "assets/painting/sun-animated.webp"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "a:href",
+      "ref": "#heaven-object-2",
+      "target": "html/realms/heaven.html",
+      "fragment": "heaven-object-2"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/moon-animated.webp",
+      "target": "assets/painting/moon-animated.webp"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "a:href",
+      "ref": "#heaven-object-3",
+      "target": "html/realms/heaven.html",
+      "fragment": "heaven-object-3"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/deity-animated.webp",
+      "target": "assets/painting/deity-animated.webp"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/moon-animated.webp",
+      "target": "assets/painting/moon-animated.webp"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/sun-animated.webp",
+      "target": "assets/painting/sun-animated.webp"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/deity-animated.webp",
+      "target": "assets/painting/deity-animated.webp"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "img:src",
+      "ref": "../../assets/fullframe/puzzle-heaven.webp",
+      "target": "assets/fullframe/puzzle-heaven.webp"
+    },
+    {
+      "source": "html/realms/heaven.html",
+      "kind": "a:href",
+      "ref": "../../index.html#puzzle-from-heaven",
+      "target": "index.html",
+      "fragment": "puzzle-from-heaven"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "link:href",
+      "ref": "../../css/story.css",
+      "target": "css/story.css"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "link:href",
+      "ref": "../../css/standalone.css",
+      "target": "css/standalone.css"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "link:href",
+      "ref": "../../css/focus-intro.css",
+      "target": "css/focus-intro.css"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "link:href",
+      "ref": "../../css/realm-coda.css",
+      "target": "css/realm-coda.css"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "link:href",
+      "ref": "../../css/realm-depth.css",
+      "target": "css/realm-depth.css"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "link:href",
+      "ref": "../../css/motion-polish.css",
+      "target": "css/motion-polish.css"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "link:href",
+      "ref": "../../css/realm-ink-entry.css",
+      "target": "css/realm-ink-entry.css"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "link:href",
+      "ref": "../../css/ink-navigation.css?v=3",
+      "target": "css/ink-navigation.css"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "link:href",
+      "ref": "../../css/realm-inspection.css?v=4",
+      "target": "css/realm-inspection.css"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "link:href",
+      "ref": "../../css/realm-exploration.css",
+      "target": "css/realm-exploration.css"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "link:href",
+      "ref": "../../css/realm-repair.css",
+      "target": "css/realm-repair.css"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "link:href",
+      "ref": "../../css/journey.css",
+      "target": "css/journey.css"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "link:href",
+      "ref": "../../css/soundscape.css",
+      "target": "css/soundscape.css"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "link:href",
+      "ref": "../../css/exhibition-polish.css",
+      "target": "css/exhibition-polish.css"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "link:href",
+      "ref": "../../css/realm-compositions.css",
+      "target": "css/realm-compositions.css"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "link:href",
+      "ref": "../../css/realm-reference.css",
+      "target": "css/realm-reference.css"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "link:href",
+      "ref": "../../css/realms-upgrade.css",
+      "target": "css/realms-upgrade.css"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "link:href",
+      "ref": "../../css/vertical-readers.css",
+      "target": "css/vertical-readers.css"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "link:href",
+      "ref": "../../css/realm-entry-surface.css",
+      "target": "css/realm-entry-surface.css"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "link:href",
+      "ref": "../../css/exhibition-system.css",
+      "target": "css/exhibition-system.css"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "link:href",
+      "ref": "../../css/exhibition-realms-system.css",
+      "target": "css/exhibition-realms-system.css"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "link:href",
+      "ref": "../../css/reading-spacing.css",
+      "target": "css/reading-spacing.css"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "link:href",
+      "ref": "../../css/human-golden-scroll.css",
+      "target": "css/human-golden-scroll.css"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "link:href",
+      "ref": "../../css/museum-narratives.css",
+      "target": "css/museum-narratives.css"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "link:href",
+      "ref": "../../css/human-scene-assets.css",
+      "target": "css/human-scene-assets.css"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "audio:src",
+      "ref": "../../assets/audio/silk-loop.m4a",
+      "target": "assets/audio/silk-loop.m4a"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "a:href",
+      "ref": "../../index.html",
+      "target": "index.html"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "a:href",
+      "ref": "../../index.html#realm-human",
+      "target": "index.html",
+      "fragment": "realm-human"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "img:src",
+      "ref": "../../assets/fullframe/silk-map.webp",
+      "target": "assets/fullframe/silk-map.webp"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "a:href",
+      "ref": "#human",
+      "target": "html/realms/human.html",
+      "fragment": "human"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "a:href",
+      "ref": "#human-location",
+      "target": "html/realms/human.html",
+      "fragment": "human-location"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "a:href",
+      "ref": "#human-repair",
+      "target": "html/realms/human.html",
+      "fragment": "human-repair"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "a:href",
+      "ref": "#human-location",
+      "target": "html/realms/human.html",
+      "fragment": "human-location"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "img:src",
+      "ref": "../../assets/human/cloud_cluster_01_left_upper.webp",
+      "target": "assets/human/cloud_cluster_01_left_upper.webp"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "img:src",
+      "ref": "../../assets/human/cloud_cluster_02_left_middle.webp",
+      "target": "assets/human/cloud_cluster_02_left_middle.webp"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/banquet-animated.webp",
+      "target": "assets/painting/banquet-animated.webp"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/roof-animated.webp",
+      "target": "assets/painting/roof-animated.webp"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/banquet-animated.webp",
+      "target": "assets/painting/banquet-animated.webp"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "img:src",
+      "ref": "../../assets/human/1-20.webp",
+      "target": "assets/human/1-20.webp"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "image:href",
+      "ref": "../../assets/fullframe/silk-map.webp",
+      "target": "assets/fullframe/silk-map.webp"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "img:src",
+      "ref": "../../assets/encounter/xinzhui-maids.webp",
+      "target": "assets/encounter/xinzhui-maids.webp"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "a:href",
+      "ref": "encounter.html#encounter-object-1",
+      "target": "html/realms/encounter.html",
+      "fragment": "encounter-object-1"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "img:src",
+      "ref": "../../assets/encounter/envoys.webp",
+      "target": "assets/encounter/envoys.webp"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "a:href",
+      "ref": "encounter.html#encounter-object-2",
+      "target": "html/realms/encounter.html",
+      "fragment": "encounter-object-2"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/roof.webp",
+      "target": "assets/painting/roof.webp"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "a:href",
+      "ref": "#human-object-1",
+      "target": "html/realms/human.html",
+      "fragment": "human-object-1"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/banquet.webp",
+      "target": "assets/painting/banquet.webp"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "a:href",
+      "ref": "#human-object-2",
+      "target": "html/realms/human.html",
+      "fragment": "human-object-2"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "img:src",
+      "ref": "../../assets/fullframe/silk-map.webp",
+      "target": "assets/fullframe/silk-map.webp"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "img:src",
+      "ref": "../../assets/fullframe/crop-human.webp",
+      "target": "assets/fullframe/crop-human.webp"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/roof-animated.webp",
+      "target": "assets/painting/roof-animated.webp"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/banquet-animated.webp",
+      "target": "assets/painting/banquet-animated.webp"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/bird-animated.webp",
+      "target": "assets/painting/bird-animated.webp"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/roof-animated.webp",
+      "target": "assets/painting/roof-animated.webp"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/banquet-animated.webp",
+      "target": "assets/painting/banquet-animated.webp"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/banquet-animated.webp",
+      "target": "assets/painting/banquet-animated.webp"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "img:src",
+      "ref": "../../assets/act2-corridor/offerings.webp",
+      "target": "assets/act2-corridor/offerings.webp"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "img:src",
+      "ref": "../../assets/fullframe/silk-map.webp",
+      "target": "assets/fullframe/silk-map.webp"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "a:href",
+      "ref": "#human-repair",
+      "target": "html/realms/human.html",
+      "fragment": "human-repair"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "img:src",
+      "ref": "../../assets/human/golden-landscape-right.webp",
+      "target": "assets/human/golden-landscape-right.webp"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "img:src",
+      "ref": "../../assets/human/golden-landscape-left.webp",
+      "target": "assets/human/golden-landscape-left.webp"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "img:src",
+      "ref": "../../assets/human/1-15.webp",
+      "target": "assets/human/1-15.webp"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "a:href",
+      "ref": "#human-object-1",
+      "target": "html/realms/human.html",
+      "fragment": "human-object-1"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/roof-animated.webp",
+      "target": "assets/painting/roof-animated.webp"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "a:href",
+      "ref": "#human-object-2",
+      "target": "html/realms/human.html",
+      "fragment": "human-object-2"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/banquet-animated.webp",
+      "target": "assets/painting/banquet-animated.webp"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "a:href",
+      "ref": "#human-object-3",
+      "target": "html/realms/human.html",
+      "fragment": "human-object-3"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/bird-animated.webp",
+      "target": "assets/painting/bird-animated.webp"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/banquet-animated.webp",
+      "target": "assets/painting/banquet-animated.webp"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "img:src",
+      "ref": "../../assets/fullframe/puzzle-human.webp",
+      "target": "assets/fullframe/puzzle-human.webp"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "a:href",
+      "ref": "../../index.html#puzzle-from-human",
+      "target": "index.html",
+      "fragment": "puzzle-from-human"
+    },
+    {
+      "source": "html/realms/human.html",
+      "kind": "a:href",
+      "ref": "underworld.html",
+      "target": "html/realms/underworld.html"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "link:href",
+      "ref": "../../css/story.css",
+      "target": "css/story.css"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "link:href",
+      "ref": "../../css/standalone.css",
+      "target": "css/standalone.css"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "link:href",
+      "ref": "../../css/focus-intro.css",
+      "target": "css/focus-intro.css"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "link:href",
+      "ref": "../../css/realm-coda.css",
+      "target": "css/realm-coda.css"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "link:href",
+      "ref": "../../css/realm-depth.css",
+      "target": "css/realm-depth.css"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "link:href",
+      "ref": "../../css/motion-polish.css",
+      "target": "css/motion-polish.css"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "link:href",
+      "ref": "../../css/realm-ink-entry.css",
+      "target": "css/realm-ink-entry.css"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "link:href",
+      "ref": "../../css/ink-navigation.css?v=3",
+      "target": "css/ink-navigation.css"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "link:href",
+      "ref": "../../css/realm-inspection.css?v=4",
+      "target": "css/realm-inspection.css"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "link:href",
+      "ref": "../../css/realm-exploration.css",
+      "target": "css/realm-exploration.css"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "link:href",
+      "ref": "../../css/realm-repair.css",
+      "target": "css/realm-repair.css"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "link:href",
+      "ref": "../../css/journey.css",
+      "target": "css/journey.css"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "link:href",
+      "ref": "../../css/soundscape.css",
+      "target": "css/soundscape.css"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "link:href",
+      "ref": "../../css/exhibition-polish.css",
+      "target": "css/exhibition-polish.css"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "link:href",
+      "ref": "../../css/realm-compositions.css",
+      "target": "css/realm-compositions.css"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "link:href",
+      "ref": "../../css/realm-reference.css",
+      "target": "css/realm-reference.css"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "link:href",
+      "ref": "../../css/realms-upgrade.css",
+      "target": "css/realms-upgrade.css"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "link:href",
+      "ref": "../../css/vertical-readers.css",
+      "target": "css/vertical-readers.css"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "link:href",
+      "ref": "../../css/realm-entry-surface.css",
+      "target": "css/realm-entry-surface.css"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "link:href",
+      "ref": "../../css/exhibition-system.css",
+      "target": "css/exhibition-system.css"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "link:href",
+      "ref": "../../css/exhibition-realms-system.css",
+      "target": "css/exhibition-realms-system.css"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "link:href",
+      "ref": "../../css/realm-scroll-stories.css",
+      "target": "css/realm-scroll-stories.css"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "audio:src",
+      "ref": "../../assets/audio/silk-loop.m4a",
+      "target": "assets/audio/silk-loop.m4a"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "a:href",
+      "ref": "../../index.html",
+      "target": "index.html"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "a:href",
+      "ref": "../../index.html#realm-underworld",
+      "target": "index.html",
+      "fragment": "realm-underworld"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "img:src",
+      "ref": "../../assets/fullframe/silk-map.webp",
+      "target": "assets/fullframe/silk-map.webp"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "a:href",
+      "ref": "#underworld",
+      "target": "html/realms/underworld.html",
+      "fragment": "underworld"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "a:href",
+      "ref": "#underworld-location",
+      "target": "html/realms/underworld.html",
+      "fragment": "underworld-location"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "a:href",
+      "ref": "#underworld-repair",
+      "target": "html/realms/underworld.html",
+      "fragment": "underworld-repair"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "a:href",
+      "ref": "#underworld-location",
+      "target": "html/realms/underworld.html",
+      "fragment": "underworld-location"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/giant-animated.webp",
+      "target": "assets/painting/giant-animated.webp"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/underworld.webp",
+      "target": "assets/painting/underworld.webp"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/giant-animated.webp",
+      "target": "assets/painting/giant-animated.webp"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/fish-animated.webp",
+      "target": "assets/painting/fish-animated.webp"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/beasts-animated.webp",
+      "target": "assets/painting/beasts-animated.webp"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "img:src",
+      "ref": "../../assets/fullframe/silk-map.webp",
+      "target": "assets/fullframe/silk-map.webp"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "img:src",
+      "ref": "../../assets/fullframe/crop-underworld.webp",
+      "target": "assets/fullframe/crop-underworld.webp"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/fish-animated.webp",
+      "target": "assets/painting/fish-animated.webp"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/beasts-animated.webp",
+      "target": "assets/painting/beasts-animated.webp"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/giant-animated.webp",
+      "target": "assets/painting/giant-animated.webp"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/earth.webp",
+      "target": "assets/painting/earth.webp"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/fish-animated.webp",
+      "target": "assets/painting/fish-animated.webp"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/beasts-animated.webp",
+      "target": "assets/painting/beasts-animated.webp"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/giant-animated.webp",
+      "target": "assets/painting/giant-animated.webp"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/underworld.webp",
+      "target": "assets/painting/underworld.webp"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "a:href",
+      "ref": "#underworld-repair",
+      "target": "html/realms/underworld.html",
+      "fragment": "underworld-repair"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "a:href",
+      "ref": "#underworld-object-1",
+      "target": "html/realms/underworld.html",
+      "fragment": "underworld-object-1"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/fish-animated.webp",
+      "target": "assets/painting/fish-animated.webp"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "a:href",
+      "ref": "#underworld-object-2",
+      "target": "html/realms/underworld.html",
+      "fragment": "underworld-object-2"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/beasts-animated.webp",
+      "target": "assets/painting/beasts-animated.webp"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "a:href",
+      "ref": "#underworld-object-3",
+      "target": "html/realms/underworld.html",
+      "fragment": "underworld-object-3"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/giant-animated.webp",
+      "target": "assets/painting/giant-animated.webp"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "a:href",
+      "ref": "#underworld-object-4",
+      "target": "html/realms/underworld.html",
+      "fragment": "underworld-object-4"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/earth.webp",
+      "target": "assets/painting/earth.webp"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/giant-animated.webp",
+      "target": "assets/painting/giant-animated.webp"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/fish-animated.webp",
+      "target": "assets/painting/fish-animated.webp"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/earth.webp",
+      "target": "assets/painting/earth.webp"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/earth.webp",
+      "target": "assets/painting/earth.webp"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/giant-animated.webp",
+      "target": "assets/painting/giant-animated.webp"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "img:src",
+      "ref": "../../assets/painting/fish-animated.webp",
+      "target": "assets/painting/fish-animated.webp"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "img:src",
+      "ref": "../../assets/fullframe/puzzle-underworld.webp",
+      "target": "assets/fullframe/puzzle-underworld.webp"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "a:href",
+      "ref": "../../index.html#puzzle-from-underworld",
+      "target": "index.html",
+      "fragment": "puzzle-from-underworld"
+    },
+    {
+      "source": "html/realms/underworld.html",
+      "kind": "a:href",
+      "ref": "gate.html",
+      "target": "html/realms/gate.html"
+    },
+    {
+      "source": "index.html",
+      "kind": "link:href",
+      "ref": "css/home.css",
+      "target": "css/home.css"
+    },
+    {
+      "source": "index.html",
+      "kind": "link:href",
+      "ref": "css/wheel.css",
+      "target": "css/wheel.css"
+    },
+    {
+      "source": "index.html",
+      "kind": "link:href",
+      "ref": "css/prologue-light.css",
+      "target": "css/prologue-light.css"
+    },
+    {
+      "source": "index.html",
+      "kind": "link:href",
+      "ref": "css/motion-polish.css",
+      "target": "css/motion-polish.css"
+    },
+    {
+      "source": "index.html",
+      "kind": "link:href",
+      "ref": "css/paper-surface.css?v=3",
+      "target": "css/paper-surface.css"
+    },
+    {
+      "source": "index.html",
+      "kind": "link:href",
+      "ref": "css/ink-navigation.css?v=3",
+      "target": "css/ink-navigation.css"
+    },
+    {
+      "source": "index.html",
+      "kind": "link:href",
+      "ref": "css/silk-reveal.css?v=3",
+      "target": "css/silk-reveal.css"
+    },
+    {
+      "source": "index.html",
+      "kind": "link:href",
+      "ref": "css/silk-puzzle.css",
+      "target": "css/silk-puzzle.css"
+    },
+    {
+      "source": "index.html",
+      "kind": "link:href",
+      "ref": "css/journey.css",
+      "target": "css/journey.css"
+    },
+    {
+      "source": "index.html",
+      "kind": "link:href",
+      "ref": "css/soundscape.css",
+      "target": "css/soundscape.css"
+    },
+    {
+      "source": "index.html",
+      "kind": "link:href",
+      "ref": "css/exhibition-polish.css",
+      "target": "css/exhibition-polish.css"
+    },
+    {
+      "source": "index.html",
+      "kind": "link:href",
+      "ref": "css/three-realms.css",
+      "target": "css/three-realms.css"
+    },
+    {
+      "source": "index.html",
+      "kind": "link:href",
+      "ref": "css/decode-gallery.css",
+      "target": "css/decode-gallery.css"
+    },
+    {
+      "source": "index.html",
+      "kind": "link:href",
+      "ref": "css/realm-reference.css",
+      "target": "css/realm-reference.css"
+    },
+    {
+      "source": "index.html",
+      "kind": "link:href",
+      "ref": "css/exhibition-system.css",
+      "target": "css/exhibition-system.css"
+    },
+    {
+      "source": "index.html",
+      "kind": "link:href",
+      "ref": "css/exhibition-home-system.css",
+      "target": "css/exhibition-home-system.css"
+    },
+    {
+      "source": "index.html",
+      "kind": "audio:src",
+      "ref": "assets/audio/silk-loop.m4a",
+      "target": "assets/audio/silk-loop.m4a"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "#top",
+      "target": "index.html",
+      "fragment": "top"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "#prologue",
+      "target": "index.html",
+      "fragment": "prologue"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "#three-realms",
+      "target": "index.html",
+      "fragment": "three-realms"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "#realms",
+      "target": "index.html",
+      "fragment": "realms"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "#silk-puzzle",
+      "target": "index.html",
+      "fragment": "silk-puzzle"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "#decode",
+      "target": "index.html",
+      "fragment": "decode"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "#epilogue",
+      "target": "index.html",
+      "fragment": "epilogue"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "#prologue",
+      "target": "index.html",
+      "fragment": "prologue"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "#three-realms",
+      "target": "index.html",
+      "fragment": "three-realms"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "#realms",
+      "target": "index.html",
+      "fragment": "realms"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "#silk-puzzle",
+      "target": "index.html",
+      "fragment": "silk-puzzle"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "#decode",
+      "target": "index.html",
+      "fragment": "decode"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "#epilogue",
+      "target": "index.html",
+      "fragment": "epilogue"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "#three-realms",
+      "target": "index.html",
+      "fragment": "three-realms"
+    },
+    {
+      "source": "index.html",
+      "kind": "img:src",
+      "ref": "assets/fh_part1_lw3-BDqJUJ3Z.webp",
+      "target": "assets/fh_part1_lw3-BDqJUJ3Z.webp"
+    },
+    {
+      "source": "index.html",
+      "kind": "img:src",
+      "ref": "assets/fh_part1_lw4-BFxUKgky.webp",
+      "target": "assets/fh_part1_lw4-BFxUKgky.webp"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "#prologue-beats",
+      "target": "index.html",
+      "fragment": "prologue-beats"
+    },
+    {
+      "source": "index.html",
+      "kind": "img:src",
+      "ref": "assets/painting/moon.webp",
+      "target": "assets/painting/moon.webp"
+    },
+    {
+      "source": "index.html",
+      "kind": "img:src",
+      "ref": "assets/painting/deity.webp",
+      "target": "assets/painting/deity.webp"
+    },
+    {
+      "source": "index.html",
+      "kind": "img:src",
+      "ref": "assets/painting/sun.webp",
+      "target": "assets/painting/sun.webp"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "#three-sky",
+      "target": "index.html",
+      "fragment": "three-sky"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "#three-life",
+      "target": "index.html",
+      "fragment": "three-life"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "#three-depth",
+      "target": "index.html",
+      "fragment": "three-depth"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "#three-life",
+      "target": "index.html",
+      "fragment": "three-life"
+    },
+    {
+      "source": "index.html",
+      "kind": "img:src",
+      "ref": "assets/painting/canopy.webp",
+      "target": "assets/painting/canopy.webp"
+    },
+    {
+      "source": "index.html",
+      "kind": "img:src",
+      "ref": "assets/encounter/envoys-animated.webp",
+      "target": "assets/encounter/envoys-animated.webp"
+    },
+    {
+      "source": "index.html",
+      "kind": "img:src",
+      "ref": "assets/encounter/xinzhui-maids-animated.webp",
+      "target": "assets/encounter/xinzhui-maids-animated.webp"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "#three-sky",
+      "target": "index.html",
+      "fragment": "three-sky"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "#three-life",
+      "target": "index.html",
+      "fragment": "three-life"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "#three-depth",
+      "target": "index.html",
+      "fragment": "three-depth"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "#three-depth",
+      "target": "index.html",
+      "fragment": "three-depth"
+    },
+    {
+      "source": "index.html",
+      "kind": "img:src",
+      "ref": "assets/painting/earth.webp",
+      "target": "assets/painting/earth.webp"
+    },
+    {
+      "source": "index.html",
+      "kind": "img:src",
+      "ref": "assets/painting/giant-animated.webp",
+      "target": "assets/painting/giant-animated.webp"
+    },
+    {
+      "source": "index.html",
+      "kind": "img:src",
+      "ref": "assets/painting/fish-animated.webp",
+      "target": "assets/painting/fish-animated.webp"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "#three-sky",
+      "target": "index.html",
+      "fragment": "three-sky"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "#three-life",
+      "target": "index.html",
+      "fragment": "three-life"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "#three-depth",
+      "target": "index.html",
+      "fragment": "three-depth"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "#realms",
+      "target": "index.html",
+      "fragment": "realms"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "html/realms/encounter.html",
+      "target": "html/realms/encounter.html"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "html/realms/human.html",
+      "target": "html/realms/human.html"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "html/realms/underworld.html",
+      "target": "html/realms/underworld.html"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "html/realms/gate.html",
+      "target": "html/realms/gate.html"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "html/realms/heaven.html",
+      "target": "html/realms/heaven.html"
+    },
+    {
+      "source": "index.html",
+      "kind": "img:src",
+      "ref": "assets/encounter/envoys-animated.webp",
+      "target": "assets/encounter/envoys-animated.webp"
+    },
+    {
+      "source": "index.html",
+      "kind": "img:src",
+      "ref": "assets/encounter/xinzhui-maids-animated.webp",
+      "target": "assets/encounter/xinzhui-maids-animated.webp"
+    },
+    {
+      "source": "index.html",
+      "kind": "img:src",
+      "ref": "assets/painting/roof-animated.webp",
+      "target": "assets/painting/roof-animated.webp"
+    },
+    {
+      "source": "index.html",
+      "kind": "img:src",
+      "ref": "assets/painting/banquet-animated.webp",
+      "target": "assets/painting/banquet-animated.webp"
+    },
+    {
+      "source": "index.html",
+      "kind": "img:src",
+      "ref": "assets/painting/earth.webp",
+      "target": "assets/painting/earth.webp"
+    },
+    {
+      "source": "index.html",
+      "kind": "img:src",
+      "ref": "assets/painting/giant-animated.webp",
+      "target": "assets/painting/giant-animated.webp"
+    },
+    {
+      "source": "index.html",
+      "kind": "img:src",
+      "ref": "assets/painting/gate-left-animated.webp",
+      "target": "assets/painting/gate-left-animated.webp"
+    },
+    {
+      "source": "index.html",
+      "kind": "img:src",
+      "ref": "assets/painting/dragons-animated.webp",
+      "target": "assets/painting/dragons-animated.webp"
+    },
+    {
+      "source": "index.html",
+      "kind": "img:src",
+      "ref": "assets/painting/gate-right-animated.webp",
+      "target": "assets/painting/gate-right-animated.webp"
+    },
+    {
+      "source": "index.html",
+      "kind": "img:src",
+      "ref": "assets/painting/sun-animated.webp",
+      "target": "assets/painting/sun-animated.webp"
+    },
+    {
+      "source": "index.html",
+      "kind": "img:src",
+      "ref": "assets/painting/moon-animated.webp",
+      "target": "assets/painting/moon-animated.webp"
+    },
+    {
+      "source": "index.html",
+      "kind": "img:src",
+      "ref": "assets/painting/deity-animated.webp",
+      "target": "assets/painting/deity-animated.webp"
+    },
+    {
+      "source": "index.html",
+      "kind": "img:src",
+      "ref": "assets/wheel/cloud-rim.svg",
+      "target": "assets/wheel/cloud-rim.svg"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "html/realms/encounter.html",
+      "target": "html/realms/encounter.html"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "html/realms/human.html",
+      "target": "html/realms/human.html"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "html/realms/underworld.html",
+      "target": "html/realms/underworld.html"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "html/realms/gate.html",
+      "target": "html/realms/gate.html"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "html/realms/heaven.html",
+      "target": "html/realms/heaven.html"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "#decode",
+      "target": "index.html",
+      "fragment": "decode"
+    },
+    {
+      "source": "index.html",
+      "kind": "img:src",
+      "ref": "assets/encounter/xinzhui-maids-animated.webp",
+      "target": "assets/encounter/xinzhui-maids-animated.webp"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "html/realms/encounter.html",
+      "target": "html/realms/encounter.html"
+    },
+    {
+      "source": "index.html",
+      "kind": "img:src",
+      "ref": "assets/fullframe/puzzle-encounter.webp",
+      "target": "assets/fullframe/puzzle-encounter.webp"
+    },
+    {
+      "source": "index.html",
+      "kind": "img:src",
+      "ref": "assets/painting/banquet-animated.webp",
+      "target": "assets/painting/banquet-animated.webp"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "html/realms/human.html",
+      "target": "html/realms/human.html"
+    },
+    {
+      "source": "index.html",
+      "kind": "img:src",
+      "ref": "assets/fullframe/puzzle-human.webp",
+      "target": "assets/fullframe/puzzle-human.webp"
+    },
+    {
+      "source": "index.html",
+      "kind": "img:src",
+      "ref": "assets/painting/giant-animated.webp",
+      "target": "assets/painting/giant-animated.webp"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "html/realms/underworld.html",
+      "target": "html/realms/underworld.html"
+    },
+    {
+      "source": "index.html",
+      "kind": "img:src",
+      "ref": "assets/fullframe/puzzle-underworld.webp",
+      "target": "assets/fullframe/puzzle-underworld.webp"
+    },
+    {
+      "source": "index.html",
+      "kind": "img:src",
+      "ref": "assets/painting/gate-left-animated.webp",
+      "target": "assets/painting/gate-left-animated.webp"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "html/realms/gate.html",
+      "target": "html/realms/gate.html"
+    },
+    {
+      "source": "index.html",
+      "kind": "img:src",
+      "ref": "assets/fullframe/puzzle-gate.webp",
+      "target": "assets/fullframe/puzzle-gate.webp"
+    },
+    {
+      "source": "index.html",
+      "kind": "img:src",
+      "ref": "assets/painting/sun-animated.webp",
+      "target": "assets/painting/sun-animated.webp"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "html/realms/heaven.html",
+      "target": "html/realms/heaven.html"
+    },
+    {
+      "source": "index.html",
+      "kind": "img:src",
+      "ref": "assets/fullframe/puzzle-heaven.webp",
+      "target": "assets/fullframe/puzzle-heaven.webp"
+    },
+    {
+      "source": "index.html",
+      "kind": "img:src",
+      "ref": "assets/fullframe/puzzle-heaven.webp",
+      "target": "assets/fullframe/puzzle-heaven.webp"
+    },
+    {
+      "source": "index.html",
+      "kind": "img:src",
+      "ref": "assets/fullframe/puzzle-gate.webp",
+      "target": "assets/fullframe/puzzle-gate.webp"
+    },
+    {
+      "source": "index.html",
+      "kind": "img:src",
+      "ref": "assets/fullframe/puzzle-encounter.webp",
+      "target": "assets/fullframe/puzzle-encounter.webp"
+    },
+    {
+      "source": "index.html",
+      "kind": "img:src",
+      "ref": "assets/fullframe/puzzle-human.webp",
+      "target": "assets/fullframe/puzzle-human.webp"
+    },
+    {
+      "source": "index.html",
+      "kind": "img:src",
+      "ref": "assets/fullframe/puzzle-underworld.webp",
+      "target": "assets/fullframe/puzzle-underworld.webp"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "html/decode/identify-xinzhui.html",
+      "target": "html/decode/identify-xinzhui.html"
+    },
+    {
+      "source": "index.html",
+      "kind": "img:src",
+      "ref": "assets/backgrounds/encounter-lakeshore.webp",
+      "target": "assets/backgrounds/encounter-lakeshore.webp"
+    },
+    {
+      "source": "index.html",
+      "kind": "img:src",
+      "ref": "assets/encounter/xinzhui-maids-animated.webp",
+      "target": "assets/encounter/xinzhui-maids-animated.webp"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "html/decode/vessels.html",
+      "target": "html/decode/vessels.html"
+    },
+    {
+      "source": "index.html",
+      "kind": "img:src",
+      "ref": "assets/backgrounds/human.webp",
+      "target": "assets/backgrounds/human.webp"
+    },
+    {
+      "source": "index.html",
+      "kind": "img:src",
+      "ref": "assets/painting/banquet-animated.webp",
+      "target": "assets/painting/banquet-animated.webp"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "html/decode/giant-hands.html",
+      "target": "html/decode/giant-hands.html"
+    },
+    {
+      "source": "index.html",
+      "kind": "img:src",
+      "ref": "assets/backgrounds/underworld.webp",
+      "target": "assets/backgrounds/underworld.webp"
+    },
+    {
+      "source": "index.html",
+      "kind": "img:src",
+      "ref": "assets/painting/giant-animated.webp",
+      "target": "assets/painting/giant-animated.webp"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "html/decode/twin-gates.html",
+      "target": "html/decode/twin-gates.html"
+    },
+    {
+      "source": "index.html",
+      "kind": "img:src",
+      "ref": "assets/backgrounds/gate.webp",
+      "target": "assets/backgrounds/gate.webp"
+    },
+    {
+      "source": "index.html",
+      "kind": "img:src",
+      "ref": "assets/painting/gate-left-animated.webp",
+      "target": "assets/painting/gate-left-animated.webp"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "html/decode/sun-bird.html",
+      "target": "html/decode/sun-bird.html"
+    },
+    {
+      "source": "index.html",
+      "kind": "img:src",
+      "ref": "assets/backgrounds/heaven.webp",
+      "target": "assets/backgrounds/heaven.webp"
+    },
+    {
+      "source": "index.html",
+      "kind": "img:src",
+      "ref": "assets/painting/sun-animated.webp",
+      "target": "assets/painting/sun-animated.webp"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "#decode-q4",
+      "target": "index.html",
+      "fragment": "decode-q4"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "#decode-q5",
+      "target": "index.html",
+      "fragment": "decode-q5"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "#decode-q2",
+      "target": "index.html",
+      "fragment": "decode-q2"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "#decode-q3",
+      "target": "index.html",
+      "fragment": "decode-q3"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "#decode-q1",
+      "target": "index.html",
+      "fragment": "decode-q1"
+    },
+    {
+      "source": "index.html",
+      "kind": "img:src",
+      "ref": "assets/fullframe/silk-map.webp",
+      "target": "assets/fullframe/silk-map.webp"
+    },
+    {
+      "source": "index.html",
+      "kind": "a:href",
+      "ref": "#realms",
+      "target": "index.html",
+      "fragment": "realms"
+    },
+    {
+      "source": "打开网站.html",
+      "kind": "redirect",
+      "ref": "index.html",
+      "target": "index.html"
+    },
+    {
+      "source": "打开网站.html",
+      "kind": "a:href",
+      "ref": "index.html",
+      "target": "index.html"
+    }
+  ],
+  "files": [
+    {
+      "path": "assets/act2-corridor/curtain-left.webp",
+      "bytes": 89942,
+      "sha256": "023df237aeaf1d07cb95ee4a940724b65195d2ec7a7d211595abd60db315b452"
+    },
+    {
+      "path": "assets/act2-corridor/curtain-right.webp",
+      "bytes": 77712,
+      "sha256": "412b254c9d7b3b8444806a2bd0b753edadfdf53264c0218031cc59be05bbb0d9"
+    },
+    {
+      "path": "assets/act2-corridor/offerings.webp",
+      "bytes": 66314,
+      "sha256": "6a85ccfd2496b0af0a66c8afb7a353fed1f344a053b586612047aaee8a771e89"
+    },
+    {
+      "path": "assets/animation-mapping.json",
+      "bytes": 6874,
+      "sha256": "c8ee7d58cb2cfc99148a498439722ee4a9a01a5e2440f699b7aaedc5462a0408"
+    },
+    {
+      "path": "assets/audio/silk-loop.m4a",
+      "bytes": 322192,
+      "sha256": "87bea976d70cceeb8029d7540521ef8f2d855e44affc621a6286530be3d902ec"
+    },
+    {
+      "path": "assets/backgrounds/encounter-lakeshore.webp",
+      "bytes": 503298,
+      "sha256": "c15870ba2599193ec6612d5489024b1e41a2956ed07e1848b0ce85ccacb20ed4"
+    },
+    {
+      "path": "assets/backgrounds/gate.webp",
+      "bytes": 246194,
+      "sha256": "57b9b68a961b0ed59ba5a9adad6f1a9839b82067b0a2ad40f7f9010eb2a85518"
+    },
+    {
+      "path": "assets/backgrounds/heaven.webp",
+      "bytes": 171054,
+      "sha256": "db550bf2e398871ca6c66cebc09c13a5c95664fc30853fee8f9174de19aa56ea"
+    },
+    {
+      "path": "assets/backgrounds/human.webp",
+      "bytes": 229126,
+      "sha256": "913250ea1fa72a72db740bead354844810f2afda09a76e5babb1c0be5436c576"
+    },
+    {
+      "path": "assets/backgrounds/intro.webp",
+      "bytes": 233472,
+      "sha256": "d259da43123fe3c36b6c182ebeba341257558c5f6ebf34f166d46fda740286b8"
+    },
+    {
+      "path": "assets/backgrounds/paper-texture-cropped.webp",
+      "bytes": 771488,
+      "sha256": "dfb1813f6938090651e4e85654e46d3cbb1b739aa8928dae4417f63ae18e2123"
+    },
+    {
+      "path": "assets/backgrounds/underworld.webp",
+      "bytes": 150130,
+      "sha256": "9fc052eb2e73312ad8e88daeea19fb0c9633e5de8ec46b28a238bdd3a45b7c1d"
+    },
+    {
+      "path": "assets/decode/explorer/giant-hands-subject.webp",
+      "bytes": 39066,
+      "sha256": "df5f1e30292d03cf7a493e27d9cb17af0739498d76bba4b4e504f6e7bc57699c"
+    },
+    {
+      "path": "assets/decode/explorer/identify-xinzhui-subject.webp",
+      "bytes": 43912,
+      "sha256": "1383d8cb7cfd6c20dbb27b7bf953c1e6a0573cfddfea1aa781e992c4d1bb0898"
+    },
+    {
+      "path": "assets/decode/explorer/vessels-subject.webp",
+      "bytes": 46972,
+      "sha256": "033adef8063911844cbafcc5e35e232af3a0c06e2fffcbe6db181ac89323b480"
+    },
+    {
+      "path": "assets/decode/giant-hands/silk-grain.svg",
+      "bytes": 544,
+      "sha256": "413761a8a0039d3b4e2302bc3a5a51e059efb3ac998f94aeb58f78ee59aa21ab"
+    },
+    {
+      "path": "assets/encounter/blue-rock-decoration.webp",
+      "bytes": 559246,
+      "sha256": "ca7778445eef5c7504a16d2b37b9575c270bb8989f30cdbd26930bb7aaae6719"
+    },
+    {
+      "path": "assets/encounter/cloud-10.webp",
+      "bytes": 75368,
+      "sha256": "e5556b4d34abef1b17b606899ddf0289aeab3f0e033d0d21ecad5326cdee4ddc"
+    },
+    {
+      "path": "assets/encounter/cloud-11.webp",
+      "bytes": 43592,
+      "sha256": "a2e99178963c8bf09c26706a55692304c88fd5f94ae87549c3213980b9f1ed35"
+    },
+    {
+      "path": "assets/encounter/cloud-12.webp",
+      "bytes": 68514,
+      "sha256": "c35edea3e7cf62579a0921e07af1138d27761bf4abba098eefceb50c7789f18a"
+    },
+    {
+      "path": "assets/encounter/envoys-animated.webp",
+      "bytes": 331012,
+      "sha256": "21d640dd8af6b32c9ed418de07234fa972ed3232ac5a8a909939efae28e8a0a4"
+    },
+    {
+      "path": "assets/encounter/envoys.webp",
+      "bytes": 72792,
+      "sha256": "9345ac5f7deddd2e05fc60d5236560f03d4940d1258fbed0b08f56bf330c71d0"
+    },
+    {
+      "path": "assets/encounter/f1-birds-scene.webp",
+      "bytes": 658998,
+      "sha256": "043d2833610f26dcaee4fafe6d2c2f33cf386a4bacf7cc4f4e161e8be9936bd8"
+    },
+    {
+      "path": "assets/encounter/f1-decoration-01.webp",
+      "bytes": 167486,
+      "sha256": "197af445c2536e6d741110a9d30e6b16724937bffe021eda70ee39c7fcd8fb63"
+    },
+    {
+      "path": "assets/encounter/scene-01.webp",
+      "bytes": 880604,
+      "sha256": "a6ca5860e01f90344288f06a77b971106768712ed368239f352744951125769d"
+    },
+    {
+      "path": "assets/encounter/scene-cloud-01.webp",
+      "bytes": 112078,
+      "sha256": "e0fee9ac718506eb9d2cd0c5458d297e18ed45f16ed5f146351063e322983673"
+    },
+    {
+      "path": "assets/encounter/scene-cloud-02.webp",
+      "bytes": 94824,
+      "sha256": "45ba0d3b5cf3558052e984d79314ebfbbe0383ef597f8b6989b4b1a721d3c285"
+    },
+    {
+      "path": "assets/encounter/scene-cloud-03.webp",
+      "bytes": 53558,
+      "sha256": "f18cb1390ef55407c811b3069e147296003d9dc90352f7bd7af052650bffa433"
+    },
+    {
+      "path": "assets/encounter/scene-cloud-04.webp",
+      "bytes": 85322,
+      "sha256": "dd28074aa7cc796eb0b626ad86e74703ec7458b983945a04f3384943b9c0fe62"
+    },
+    {
+      "path": "assets/encounter/scene-cloud-05.webp",
+      "bytes": 68138,
+      "sha256": "3786ae846f133de76e30a073c0f850ad28489402d14eedde62756727c0534189"
+    },
+    {
+      "path": "assets/encounter/xinzhui-maids-animated.webp",
+      "bytes": 384430,
+      "sha256": "a1282c76eb5b12f7ae7435906df7869c0cdb2d9019758a7ce1c1bf5be2029cc3"
+    },
+    {
+      "path": "assets/encounter/xinzhui-maids.webp",
+      "bytes": 187994,
+      "sha256": "16205c37cc3f1f2f100340fba74c811b52b90d927e26fbf8c0a4ec06d1d54af9"
+    },
+    {
+      "path": "assets/fh_part1_bg-Db812tz1.webp",
+      "bytes": 254592,
+      "sha256": "2fd3793671852c0076b2b4eef4870af92487b81009bbbea7617273c292c81fa5"
+    },
+    {
+      "path": "assets/fh_part1_bg1-DZKVHInC.webp",
+      "bytes": 1132344,
+      "sha256": "273b451c95c6548014ad70ec36b229154ba3e9c1199487ebcef711424908ab37"
+    },
+    {
+      "path": "assets/fh_part1_lw3-BDqJUJ3Z.webp",
+      "bytes": 121690,
+      "sha256": "d05d7b86a1702afa8e049bad1c51a4e136ceac101776bb7cccdc973f9281a5db"
+    },
+    {
+      "path": "assets/fh_part1_lw4-BFxUKgky.webp",
+      "bytes": 312816,
+      "sha256": "9266b130ad05f6828d944542bb2c85889a52e1baa40f6afed31b1ffc01b73614"
+    },
+    {
+      "path": "assets/fh_part8_yun01-D78p76SP.webp",
+      "bytes": 2295742,
+      "sha256": "a6f4d3543a9843891c04a7186ead772cb6fc5ad0e426dc1726edb64e23d9e3a4"
+    },
+    {
+      "path": "assets/fh_part8_yun02-BQu_L6bM.webp",
+      "bytes": 101964,
+      "sha256": "ca1f898e07b074666d0efd3366a13641abdbab5d69387fb930c3b6347ca3f27a"
+    },
+    {
+      "path": "assets/file_0000000026848212a4ac1a156edd9145.gif",
+      "bytes": 572486,
+      "sha256": "94ce1ca3a4163629ea80840242b80f6d8ed779c980326ae368a7d4e98293df78"
+    },
+    {
+      "path": "assets/fullframe/crop-encounter.webp",
+      "bytes": 211806,
+      "sha256": "1bbcef9cf601d11ccc23ca2b47b757fbe2eb2b62d70f88e760735dd82e4112c7"
+    },
+    {
+      "path": "assets/fullframe/crop-gate.webp",
+      "bytes": 290568,
+      "sha256": "4337f3b614f5354b7a02e87af5ae55d392af8166742cdee2a96757d7d2b9ee52"
+    },
+    {
+      "path": "assets/fullframe/crop-heaven.webp",
+      "bytes": 188908,
+      "sha256": "767d796c3e59f5f21b6d984fcf958b4f13be5a706cc9e7383faf976e8bbee1de"
+    },
+    {
+      "path": "assets/fullframe/crop-human.webp",
+      "bytes": 131584,
+      "sha256": "81897a20a9e4873617f61f03ac059e48da2684f74c3f157dd0d1c14e3e921918"
+    },
+    {
+      "path": "assets/fullframe/crop-underworld.webp",
+      "bytes": 122256,
+      "sha256": "cd8a47a891f07980dfbc3982bdb58d6cd9005b0989c327e1bad640ad6b3cd61e"
+    },
+    {
+      "path": "assets/fullframe/puzzle-encounter.webp",
+      "bytes": 327096,
+      "sha256": "fef03177ad1a1bd0125ae4536312f050a02633e7a89f2855d2c0e3300202157e"
+    },
+    {
+      "path": "assets/fullframe/puzzle-gate.webp",
+      "bytes": 337168,
+      "sha256": "227461b6ee0f438826ccbea412f58440f2ce08cf6e46108ec3b536a58b860a47"
+    },
+    {
+      "path": "assets/fullframe/puzzle-heaven.webp",
+      "bytes": 177244,
+      "sha256": "356319e00e8451978c6fb048d58674fa68171c17745b2c2c4fa56c0659cb17bf"
+    },
+    {
+      "path": "assets/fullframe/puzzle-human.webp",
+      "bytes": 112154,
+      "sha256": "f3ddd5fe63ad1067fe8d223f1d356c216b84fc7e9cda52020306e5e1dd1c84f9"
+    },
+    {
+      "path": "assets/fullframe/puzzle-underworld.webp",
+      "bytes": 119716,
+      "sha256": "b98a6ee6d5bac8d6ff854aa7ef00885f2226d13abf01a780f11a56dc48c23fa5"
+    },
+    {
+      "path": "assets/fullframe/silk-linework.webp",
+      "bytes": 586868,
+      "sha256": "90e47216f3599da18559c5ea076aa361dba89a10642fcd7b0b84218837fbcd59"
+    },
+    {
+      "path": "assets/fullframe/silk-map.webp",
+      "bytes": 294036,
+      "sha256": "6e002aaf1fd7927118f38eae838cd7ac14eb8f476f9a9eacf784fba4636e795f"
+    },
+    {
+      "path": "assets/gate/blue-rock.webp",
+      "bytes": 902638,
+      "sha256": "7b904fe4eb53205e15075d5e18b84ccf91e9e71d0172e0c76cd3a690a21999a7"
+    },
+    {
+      "path": "assets/gate/garden-tree.webp",
+      "bytes": 196710,
+      "sha256": "6baac7f9e52aa2e04c6bdce51cdcb958f410a41575dc82f69aeb1f22c908c629"
+    },
+    {
+      "path": "assets/gate/golden-garden.webp",
+      "bytes": 762808,
+      "sha256": "3e37c9dfc43ab96dac029544c99c6dffba33a5426040f9c76d064288d722776b"
+    },
+    {
+      "path": "assets/gate/plum-branch.webp",
+      "bytes": 102830,
+      "sha256": "2a6f141b8e7515a382a2ce3392464482d51a8e973956a0b61677273aac09debf"
+    },
+    {
+      "path": "assets/human/1-15.webp",
+      "bytes": 155274,
+      "sha256": "098e27ce7ca6d0e47683b996618280d565644d102c23611e61fa118b430be38e"
+    },
+    {
+      "path": "assets/human/1-20.webp",
+      "bytes": 2054138,
+      "sha256": "c110a8ea6dfb2983df640b05b49c3488c4964bacaae3abaf5c38859a80762ad8"
+    },
+    {
+      "path": "assets/human/cloud_cluster_01_left_upper.webp",
+      "bytes": 55482,
+      "sha256": "cfa884c5b51022df4771dfcb27b4a806018f85d8d284b83cc585233663d9036b"
+    },
+    {
+      "path": "assets/human/cloud_cluster_02_left_middle.webp",
+      "bytes": 26534,
+      "sha256": "bd3bfa097e0e8ca1eef8054fad926593b86a06a8b439134ee5d9d509035478e2"
+    },
+    {
+      "path": "assets/human/golden-landscape-left.webp",
+      "bytes": 41478,
+      "sha256": "44418cd26309ab008046df5bb9a8ab27e40b3cffd33fbd1bddb68f20edf8e785"
+    },
+    {
+      "path": "assets/human/golden-landscape-right.webp",
+      "bytes": 67356,
+      "sha256": "85583688f60dc7f94f83e94cc8c57781fa44e117ca35847ccc06a574cb502b0c"
+    },
+    {
+      "path": "assets/ink-branch.svg",
+      "bytes": 874,
+      "sha256": "b5edf3b5fe62e5b9a4daff1194f637bee9be43923e74ac06460649a4ec22f184"
+    },
+    {
+      "path": "assets/mobile/bird.webp",
+      "bytes": 9732,
+      "sha256": "73748fcdf709d477f7f03dd061785e22ac1f5a71ad1c77aae4e83eff164f1a0b"
+    },
+    {
+      "path": "assets/mobile/cloud-back.webp",
+      "bytes": 234696,
+      "sha256": "f4b4ff2996d43cb0eadde169642d2b510821407c5d9b66f81147f8be423d3957"
+    },
+    {
+      "path": "assets/mobile/earth.webp",
+      "bytes": 22936,
+      "sha256": "28dc92129c776aca5d928a13b79cfc9df08ed4c4f3d8c8a199f1542f2737852d"
+    },
+    {
+      "path": "assets/mobile/gate-left.webp",
+      "bytes": 23316,
+      "sha256": "ac4472801d60d0d6f50326492dff41d89dba61f48235c6e99351b780ca6681f2"
+    },
+    {
+      "path": "assets/mobile/gate-right.webp",
+      "bytes": 26394,
+      "sha256": "d3ecef6cf480696b816048519c3b0d50e259f1e8bccd9b8f8f4594186d7e72ef"
+    },
+    {
+      "path": "assets/mobile/giant.webp",
+      "bytes": 67202,
+      "sha256": "7801d14993f3011377af8774bf4224edf42116195fc8baa25904ae4f9ef6cdf3"
+    },
+    {
+      "path": "assets/mobile/rider-left.webp",
+      "bytes": 30772,
+      "sha256": "8df12260e77b7b166398e53453f396c599a45562cacb5cc6aa1583c494b8300a"
+    },
+    {
+      "path": "assets/mobile/rider-right.webp",
+      "bytes": 26114,
+      "sha256": "edbaa6e7ba71d3875d2109e92af944e8ddfebabaeac3e6491b44f577b408a682"
+    },
+    {
+      "path": "assets/mobile/shore.webp",
+      "bytes": 105914,
+      "sha256": "b9a960eaa47df35bf7c78ec40cbe8df76bc66de43383a57986b2003d793de1d2"
+    },
+    {
+      "path": "assets/painting/banquet-animated.webp",
+      "bytes": 423496,
+      "sha256": "888140f0c5b7dbf66cc5d6f1ccd970574ba9f6528f07c1f4b6de715edf138f9b"
+    },
+    {
+      "path": "assets/painting/banquet.webp",
+      "bytes": 104288,
+      "sha256": "0ec0e87bec799713cb3964a56ce47592cc7b732cb6a73dd8e2815d357af550e6"
+    },
+    {
+      "path": "assets/painting/beasts-animated.webp",
+      "bytes": 289904,
+      "sha256": "6a56977fff03d158e3d9f4a4aed572239b4cd3e4874b03c8ad4a7955b28bb1ca"
+    },
+    {
+      "path": "assets/painting/beasts.webp",
+      "bytes": 91344,
+      "sha256": "0f29fea2e3f42d36872abdd79b2aec3f628b482bbbc002d2c9b5bdf26b0a2245"
+    },
+    {
+      "path": "assets/painting/bird-animated.webp",
+      "bytes": 317882,
+      "sha256": "f3287b3bd9cd9c90faa68bccffeac2b3dc57a9f8c906ddaed768dc5f3b27ed05"
+    },
+    {
+      "path": "assets/painting/bird.webp",
+      "bytes": 57878,
+      "sha256": "3958d68a17e252360d9e9ccd1cfa994ad914a07ddc8cce0174e80bd8bd9a8dd7"
+    },
+    {
+      "path": "assets/painting/canopy.webp",
+      "bytes": 53668,
+      "sha256": "4d5a71b71efbdf4ef3b292f9d7693dc251131360d5eb8dab1567879abbcdc4ef"
+    },
+    {
+      "path": "assets/painting/deity-animated.webp",
+      "bytes": 634074,
+      "sha256": "b373450f3be4cab4638b81da602e5c4f0fe3bbf1405f6b16d4671e039261241e"
+    },
+    {
+      "path": "assets/painting/deity.webp",
+      "bytes": 90352,
+      "sha256": "87130f6ee6dade8eb149a2e434e744f344ed8937c7fa12566312548db1be727e"
+    },
+    {
+      "path": "assets/painting/dragons-animated.webp",
+      "bytes": 663948,
+      "sha256": "31b1d6f9fadd70410f19b9642e429c2b42f93a6cb207d9f7c544cfc38059a9d1"
+    },
+    {
+      "path": "assets/painting/dragons.webp",
+      "bytes": 86396,
+      "sha256": "11897d63a81314821ba853cca4a996ea0ba0c852bcb70724172f9d024177bb60"
+    },
+    {
+      "path": "assets/painting/earth.webp",
+      "bytes": 149106,
+      "sha256": "8240f7282212a5b6195d973ba12f9878711d32b0841faf3ee2a55cda706c0df8"
+    },
+    {
+      "path": "assets/painting/fish-animated.webp",
+      "bytes": 393986,
+      "sha256": "03636855e323d0b5c453d2402e1f5cb019129c3166e61ee6de60f71ea3fe24be"
+    },
+    {
+      "path": "assets/painting/fish.webp",
+      "bytes": 95034,
+      "sha256": "8819bb27bfe222af4755f17c37565963f14cc2096fb66a37de2ced6fe1360af8"
+    },
+    {
+      "path": "assets/painting/gate-left-animated.webp",
+      "bytes": 1654584,
+      "sha256": "40126c644c10cd9c0243e3dbc65bef9ae8f30511f2debd7436fc5a8ef8963286"
+    },
+    {
+      "path": "assets/painting/gate-left.webp",
+      "bytes": 167932,
+      "sha256": "dd80be366e0ae8467cfe4059ce36245f0551aa09872818e82ed3f75429fdcad1"
+    },
+    {
+      "path": "assets/painting/gate-right-animated.webp",
+      "bytes": 1570030,
+      "sha256": "d10c2d203c5801f58e89cb3a6fd9c4846af1532e078a9ddb5688b85a0d23cfe4"
+    },
+    {
+      "path": "assets/painting/gate-right.webp",
+      "bytes": 163860,
+      "sha256": "c87ea23eae75056baf2309598e547c339b3d6f6566bd20e7ac258a3e019c92f2"
+    },
+    {
+      "path": "assets/painting/giant-animated.webp",
+      "bytes": 358268,
+      "sha256": "bcf7346aa4d239cbaed9c9158c880f3d4933a426ba09cbefce744ac3fae5a31e"
+    },
+    {
+      "path": "assets/painting/giant.webp",
+      "bytes": 166862,
+      "sha256": "d8502571dd4128d8f93cc8e14465a758d4ebccaa15b1783a749a9fe4a992b0a9"
+    },
+    {
+      "path": "assets/painting/moon-animated.webp",
+      "bytes": 786124,
+      "sha256": "4ec48f4a485c757963485fff46254df8183c2fdc5472642f9b5e3f46ac3da832"
+    },
+    {
+      "path": "assets/painting/moon.webp",
+      "bytes": 98356,
+      "sha256": "64f8df7b05d35cd62e7fa6b208849040b70839815ffb89d3933b9827fd9d83b5"
+    },
+    {
+      "path": "assets/painting/rider-left-animated.webp",
+      "bytes": 1347590,
+      "sha256": "4235475c0b43cf864fbc8ed8d8b03922f86e563fad25cf4fbfe32cd44eefb941"
+    },
+    {
+      "path": "assets/painting/rider-left.webp",
+      "bytes": 209590,
+      "sha256": "d2467184144a7eee1e31b47161f7a41444cda700ee5dc80998c6f14e407a1f19"
+    },
+    {
+      "path": "assets/painting/rider-right-animated.webp",
+      "bytes": 1454634,
+      "sha256": "1f3e9fe80943e15f5135ec8cd9dfe2fe21f3df2d0416e3d45478d53d9dfec164"
+    },
+    {
+      "path": "assets/painting/rider-right.webp",
+      "bytes": 225092,
+      "sha256": "a75f15360123a8c54febb2f1cd08cbc146575b41c5a2211ef3e3af92f1b6632d"
+    },
+    {
+      "path": "assets/painting/roof-animated.webp",
+      "bytes": 299006,
+      "sha256": "d9e243a83beeba11074e0998ce952b246038100e82dbe1be673ddbd5cd1ea107"
+    },
+    {
+      "path": "assets/painting/roof.webp",
+      "bytes": 78780,
+      "sha256": "80a7a76ca14e5eac8332abcefd0d971cfa4f4517546a808558aacee188e42a58"
+    },
+    {
+      "path": "assets/painting/sun-animated.webp",
+      "bytes": 505368,
+      "sha256": "34b1f748f49715e3e6377f92a7046a6101eacec4aba162d590e6108eadb589eb"
+    },
+    {
+      "path": "assets/painting/sun.webp",
+      "bytes": 78600,
+      "sha256": "aea68bfd575c9ecf7f5995de8794e5d3e299e222a973a78d13ae1b60b60d70ac"
+    },
+    {
+      "path": "assets/painting/underworld.webp",
+      "bytes": 151558,
+      "sha256": "b9b0f5c7e002bf4e80131d7db5b068ab484517a6f0de09da8d354d17a1c183e2"
+    },
+    {
+      "path": "assets/realms/fifth/title-riyue-calligraphy.png",
+      "bytes": 727291,
+      "sha256": "b48b9e16ca47d2452ffe236218c3fc52cee4362163b0501117da4349ae3b5e29"
+    },
+    {
+      "path": "assets/realms/fifth/title-riyue-calligraphy.webp",
+      "bytes": 388540,
+      "sha256": "07c09272d526ba91dc65aef853fc8b20f2f24e255e9406facabb84cfaf8c54d8"
+    },
+    {
+      "path": "assets/realms/realm-landscape.svg",
+      "bytes": 996,
+      "sha256": "58d4e912bad7f882405081cf08723eeff9cfbb3607639f9b51d136125d91a200"
+    },
+    {
+      "path": "assets/wheel/cloud-rim.svg",
+      "bytes": 4438,
+      "sha256": "5482dae206dc6848e4fc0384eedd2741432612cc7c02ad3d2b82ef7b6d97e4cf"
+    },
+    {
+      "path": "assets/场景素材/ChatGPT Image 2026年12月1日 15_40_11-1.png",
+      "bytes": 2797061,
+      "sha256": "59b0fc9f3b44eaaf9bdac17fd0d8984f60c6f3e25df441aa3b47fa0db2ef69d5"
+    },
+    {
+      "path": "assets/场景素材/ChatGPT Image 2026年12月1日 15_40_22-2.png",
+      "bytes": 2931360,
+      "sha256": "24a54931fb6d7d69595c21de0ef5090ea0e1cdc67fc675169a6bf941eef3aee2"
+    },
+    {
+      "path": "assets/场景素材/ChatGPT Image 2026年12月1日 15_40_31-3.png",
+      "bytes": 1929103,
+      "sha256": "79a4da5b5a32c63822eecdd142794bf4af4738ddf688ef7b626acfdf430dfbe2"
+    },
+    {
+      "path": "assets/场景素材/ChatGPT Image 2026年12月1日 15_40_39-4.png",
+      "bytes": 3629642,
+      "sha256": "8d7355e486cafcca92342a166876ad8c9b70b13864432a8840af78bbae54a90b"
+    },
+    {
+      "path": "assets/场景素材/ChatGPT Image 2026年12月1日 15_40_47-5.png",
+      "bytes": 3977888,
+      "sha256": "8d2eda1b187eaa2487220e9d4a6a180edf87bf203fc1888391cddcc3fdbd5d8b"
+    },
+    {
+      "path": "assets/场景素材/ChatGPT Image 2026年12月1日 15_40_54-6.png",
+      "bytes": 4383080,
+      "sha256": "1f2e4efb3e0b912fbf0d21d76ca2df6dee8da34fe37d686c9a3849d7552ce39d"
+    },
+    {
+      "path": "assets/场景素材/ChatGPT Image 2026年12月1日 15_41_01-7.png",
+      "bytes": 2981002,
+      "sha256": "493597e6e3a380f8fca531c472ce45bcb6c39ef944da96c99f834faaf9490468"
+    },
+    {
+      "path": "assets/场景素材/ChatGPT Image 2026年12月1日 15_41_11-8.png",
+      "bytes": 3457997,
+      "sha256": "81c95f4808593e8e043fc87b4946e1088305c32233ebcfaa9b3ca17d2bbbb05b"
+    },
+    {
+      "path": "css/decode-explorer.css",
+      "bytes": 3946,
+      "sha256": "904d5a8acb217114db49580166f5537ef0ea7a6842156cb98ee721b25f98d5f3"
+    },
+    {
+      "path": "css/decode-gallery.css",
+      "bytes": 8774,
+      "sha256": "6bcfc5ef15bec43256671f8b3eefe81ff54168db302cf89438450df639c84a9b"
+    },
+    {
+      "path": "css/decode-giant-hands.css",
+      "bytes": 9113,
+      "sha256": "5980423d3a83d74fccacae044133d64ef611a1040d41142dbb9bd3e1c0b08aeb"
+    },
+    {
+      "path": "css/decode-jade.css",
+      "bytes": 7866,
+      "sha256": "6cc189c627a4a66f5a6700363c0b61928085f522eb46a68111a528367abf5697"
+    },
+    {
+      "path": "css/decode-narrative.css",
+      "bytes": 7276,
+      "sha256": "60ec655cba7211088b5572c5d7abd0b23d914c1613bc766defb6c1a383880a2f"
+    },
+    {
+      "path": "css/decode-scenery.css",
+      "bytes": 900,
+      "sha256": "471d122f5d7f9ead98cecc7b5cf24e5161288a8cc07d1fe38b8fb39560629300"
+    },
+    {
+      "path": "css/decode-scroll-stories.css",
+      "bytes": 4634,
+      "sha256": "6a89f4c1996042ba26d1669a04c56d864c910d2c751cb7ba8336444dbcfbe6be"
+    },
+    {
+      "path": "css/decode-vessels-scroll.css",
+      "bytes": 5580,
+      "sha256": "9bbce9c62733a0f59c4a058eb6fe259cdc950ddf4d89a33e78cc1a40fb1098ed"
+    },
+    {
+      "path": "css/decode.css",
+      "bytes": 6705,
+      "sha256": "472ec03af3a7a71863f21362520ae44b0366ff396984e45e2d2e02424d5e4ab8"
+    },
+    {
+      "path": "css/encounter-atmosphere.css",
+      "bytes": 11763,
+      "sha256": "6474c2c440f49f0084f393ecc38cffe5a6988d85b51b6042c71717c604a7a976"
+    },
+    {
+      "path": "css/encounter-compositions.css",
+      "bytes": 3457,
+      "sha256": "c6eb7956decef1906a32330b27a7d950b4476dcd454dc231a2798a7a7c1d910e"
+    },
+    {
+      "path": "css/encounter-horizontal.css",
+      "bytes": 3292,
+      "sha256": "aaa3ef63463eba929b95bf3914ec5350a654710e0b46d3879a81ae09bbfd3115"
+    },
+    {
+      "path": "css/encounter-scroll-story.css",
+      "bytes": 2307,
+      "sha256": "61473e430487a7e579d2dc81c3212b5b9e2e35a513ab80bb1afd7ef00c8c1d2d"
+    },
+    {
+      "path": "css/exhibition-decode-system.css",
+      "bytes": 4581,
+      "sha256": "4e5544eb47686f259892158c033abf3223674f12ff65f0f286b18917189b9a56"
+    },
+    {
+      "path": "css/exhibition-home-system.css",
+      "bytes": 4041,
+      "sha256": "8fd8098bb7571fc0d18793ebe08345a0e7ea0d8cc7a5620b636682a90fa696b6"
+    },
+    {
+      "path": "css/exhibition-polish.css",
+      "bytes": 11165,
+      "sha256": "33e6637e20665a9e57bcdff7a2febb99c4919445171ef3cde0e5fa69741e19cd"
+    },
+    {
+      "path": "css/exhibition-realms-system.css",
+      "bytes": 6363,
+      "sha256": "b5e8597a89b55f9d5432eb6cdb2ecfc274a31b1509f83da807098c7077f43483"
+    },
+    {
+      "path": "css/exhibition-system.css",
+      "bytes": 4704,
+      "sha256": "64e836e67ca9d2a52da618b227a1f398ce637a9d7f1192b7c54464e03abafdff"
+    },
+    {
+      "path": "css/focus-intro.css",
+      "bytes": 8352,
+      "sha256": "06379f5914629ce51c63f8a3ea473a88c4f2a021e526485e2464a462669ee8cf"
+    },
+    {
+      "path": "css/gate-opening.css",
+      "bytes": 5439,
+      "sha256": "31de1968321bc10ab1f9815b9f17140249ea36f474a6742e291017a6fb2383ae"
+    },
+    {
+      "path": "css/heaven-calligraphy.css",
+      "bytes": 4225,
+      "sha256": "f7815cf7edff319911165b6536cac52f9318574b32910ab28c1c2b6b5e99450f"
+    },
+    {
+      "path": "css/home.css",
+      "bytes": 19360,
+      "sha256": "dc29e221bc8c89106ad020cf40c11bba0b5160ee3690c8746ddb693d6ea5c5d3"
+    },
+    {
+      "path": "css/human-golden-scroll.css",
+      "bytes": 4187,
+      "sha256": "ab19f89e299c5dc2acdf99c3207385788085cb372ecb1e6278462e852cb76095"
+    },
+    {
+      "path": "css/human-scene-assets.css",
+      "bytes": 1289,
+      "sha256": "0db7d5b07dee8fd0b0a7751434c3bb50b42d0d97a16f5e21ac19eb0cd5013998"
+    },
+    {
+      "path": "css/ink-navigation.css",
+      "bytes": 2040,
+      "sha256": "9ecb7b86e5f70d5fef793485ca38bf826c025ef29aab47c76a10a711f2a5eab9"
+    },
+    {
+      "path": "css/journey.css",
+      "bytes": 4644,
+      "sha256": "53adcac4410e3ba21776439c1598b9d7942d807ca6ebcaed01399ab6c8260fbc"
+    },
+    {
+      "path": "css/motion-polish.css",
+      "bytes": 6575,
+      "sha256": "5b3caf51e703113b59ceea5f2b798bb99f14806de9226e361cffe83f61e6bb24"
+    },
+    {
+      "path": "css/museum-narratives.css",
+      "bytes": 4186,
+      "sha256": "5a681c78536e933bdd5753f6b8f2f63e4adf036a8730ca7d1422c849843d752f"
+    },
+    {
+      "path": "css/paper-surface.css",
+      "bytes": 1142,
+      "sha256": "0841543401855cc4ee25771cfd3592c4e9d79cca4ecbd07604308a4a46c77c62"
+    },
+    {
+      "path": "css/prologue-light.css",
+      "bytes": 3922,
+      "sha256": "237f490ccb7372d95bfa1dbfc8ad9c6509af1f80a4987f028b7a8b7a77cefaf0"
+    },
+    {
+      "path": "css/reading-spacing.css",
+      "bytes": 557,
+      "sha256": "1b547cecbba8d777cf0ddc5b29a60501ca620bfcd9effe8702583bd45ec81942"
+    },
+    {
+      "path": "css/realm-coda.css",
+      "bytes": 2840,
+      "sha256": "71b30e36e0ef00aa9aacba0acdbba31f8069fe72818ba879d84b7110f48da41a"
+    },
+    {
+      "path": "css/realm-compositions.css",
+      "bytes": 10854,
+      "sha256": "98f5ecfd11709c78072648345c85db23720942ba18f01af6614a8768bdd0f3cf"
+    },
+    {
+      "path": "css/realm-depth.css",
+      "bytes": 2678,
+      "sha256": "c9817da5cceb7bc6ba2775ad1a95dcc6e6e875c5d951987d188bdf28ffab7db0"
+    },
+    {
+      "path": "css/realm-entry-surface.css",
+      "bytes": 4583,
+      "sha256": "8238c2123ef9b138b8a871fbe455e8d561e1a56c23a78b4d3a964bdae5aecb1c"
+    },
+    {
+      "path": "css/realm-exploration.css",
+      "bytes": 12803,
+      "sha256": "2a6d66ee29c4ddb81288de181a48e57406b51a4a2fd54a018ef4af1feeacd80e"
+    },
+    {
+      "path": "css/realm-ink-entry.css",
+      "bytes": 1437,
+      "sha256": "092e42b824c2ace134fa865fed26ca31f823fc0c8e9332bc9c21e3bf2fe02557"
+    },
+    {
+      "path": "css/realm-inspection.css",
+      "bytes": 12923,
+      "sha256": "c0894f28e8d82f7fcd52b14c5fa39ca5a1bf783c029f4ec7949011136c0c6d61"
+    },
+    {
+      "path": "css/realm-reference.css",
+      "bytes": 16869,
+      "sha256": "b146721238e4ed60af842f1a16719744aa8ced95109a516db40bf8c59646503f"
+    },
+    {
+      "path": "css/realm-repair.css",
+      "bytes": 16297,
+      "sha256": "14601d44c1d5631dcf4a690f47afb11e78ce7d5897bc58d640789c8100d611be"
+    },
+    {
+      "path": "css/realm-scroll-stories.css",
+      "bytes": 4728,
+      "sha256": "e5d949c5f6f767361343b3e1a368eb5a01217927ae0cc060e8f8516471f02c58"
+    },
+    {
+      "path": "css/realms-upgrade.css",
+      "bytes": 8118,
+      "sha256": "7754468f8e0afa715cc4bf13e88b36da07b1132c42d2bd3c950ebb6119197b92"
+    },
+    {
+      "path": "css/silk-puzzle.css",
+      "bytes": 15499,
+      "sha256": "8a4a3e5a162559abe5bda76ad05db4a342cbee4bb5a3ab0502e2b3b761954567"
+    },
+    {
+      "path": "css/silk-reveal.css",
+      "bytes": 6444,
+      "sha256": "b6f8d541624d73896ed84df36a24c0e57890b19be0ac0114e2b14b13796e72d8"
+    },
+    {
+      "path": "css/soundscape.css",
+      "bytes": 2710,
+      "sha256": "da0d0e6fb3b8b4d1a031e8c57b5d0788e42dbf4323156daeb02f9e343bef0e24"
+    },
+    {
+      "path": "css/standalone.css",
+      "bytes": 3811,
+      "sha256": "cca720eac8e9495ac0b8d2c30956ca1ff3fdc89aa169827d28c6a31235eaaa32"
+    },
+    {
+      "path": "css/story.css",
+      "bytes": 74934,
+      "sha256": "6352399fa667ca6d010e13b64f5fc068cb74d64227dce23bb9ebe896a36aae89"
+    },
+    {
+      "path": "css/three-realms.css",
+      "bytes": 9967,
+      "sha256": "b7c206d673fe2830df6b40312aa83a59d4ba288333c983ab67e4072c5e25ca06"
+    },
+    {
+      "path": "css/vertical-readers.css",
+      "bytes": 9082,
+      "sha256": "d1f3dd3b3d7243082d8aa25e7c5e58a2314fe9119235caa824fff1850d077320"
+    },
+    {
+      "path": "css/wheel.css",
+      "bytes": 14767,
+      "sha256": "bc135d9d5a064d916d876fe5d6bc5358775f7e4017759e4da50e6f51b8f2b1a8"
+    },
+    {
+      "path": "fonts/exhibition/eb-garamond.ttf",
+      "bytes": 851176,
+      "sha256": "ef9512f92f6d579e5dc75af59a5a4b1b8b47d2eda89e00b954d44520e5369027"
+    },
+    {
+      "path": "fonts/exhibition/ebgaramond-OFL.txt",
+      "bytes": 4398,
+      "sha256": "0985066662eb755ed3683ae5482a81a9195b49ce3f7e165cc2388b3dbece7dd7"
+    },
+    {
+      "path": "fonts/exhibition/inter-OFL.txt",
+      "bytes": 4377,
+      "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
+    },
+    {
+      "path": "fonts/exhibition/inter.ttf",
+      "bytes": 876576,
+      "sha256": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031"
+    },
+    {
+      "path": "fonts/exhibition/noto-serif-sc.ttf",
+      "bytes": 25125512,
+      "sha256": "050080d9255a86808f2945bffac582b31ef32bc36411ce29563b4961670c66f9"
+    },
+    {
+      "path": "fonts/exhibition/notoserifsc-OFL.txt",
+      "bytes": 4350,
+      "sha256": "5e0da210fb04058a8c0087985d2d456b931c2579811a49655721d3cf0c36b6d6"
+    },
+    {
+      "path": "fonts/painting-subset.woff2",
+      "bytes": 9864,
+      "sha256": "50e53d5826fdaf0b1e64e7b7d84cbfe36d9fb158efbfd385fc9d1a5c24a9dd59"
+    },
+    {
+      "path": "html/decode/giant-hands.html",
+      "bytes": 13160,
+      "sha256": "060423042bf88f6271335e85dd1219c0341d1c201a6f66d232aebd1f33ac2291"
+    },
+    {
+      "path": "html/decode/identify-xinzhui.html",
+      "bytes": 10859,
+      "sha256": "1197b98c16ce98979e77b3e0f4ec9616255c82f818cf6ef469a38df3a7dcff17"
+    },
+    {
+      "path": "html/decode/sun-bird.html",
+      "bytes": 10789,
+      "sha256": "fe218ecee9eb95b2f9fe02966b4d83135b84f77a66472482861b485f28405d50"
+    },
+    {
+      "path": "html/decode/twin-gates.html",
+      "bytes": 11020,
+      "sha256": "98445fcaadbaa293ad046b9e2f36fb38a184cb695a7b78a4b023c34879f73542"
+    },
+    {
+      "path": "html/decode/vessels.html",
+      "bytes": 11441,
+      "sha256": "54e19955ddabec536e1bdd7d3b97ea5a211cd9608212721d796dd144ba329cd5"
+    },
+    {
+      "path": "html/realms/encounter.html",
+      "bytes": 25390,
+      "sha256": "3f4a5d7b854920de547cc59dc0c6ac79aaf98a5c0c6f7280a68e11d7dec2d84a"
+    },
+    {
+      "path": "html/realms/gate.html",
+      "bytes": 20072,
+      "sha256": "7fafb48d7bfefe979bcc1a2836816d5dfe5ce7eeddade8e15e9fe8ef051c9ae2"
+    },
+    {
+      "path": "html/realms/heaven.html",
+      "bytes": 22940,
+      "sha256": "0efeea1d58f0f76453a2d3cd4c396e39b720d53dca4658a86ceb1ce1e82bb44d"
+    },
+    {
+      "path": "html/realms/human.html",
+      "bytes": 25338,
+      "sha256": "7f61dd7688177e3587df33ba9eccc637af21f020d42ea78b7b9087922646975c"
+    },
+    {
+      "path": "html/realms/underworld.html",
+      "bytes": 19108,
+      "sha256": "c9ba1c6bc29f593ca6d25235a98dff6634b0c8b095746cae4d6a15a86399fcb3"
+    },
+    {
+      "path": "index.html",
+      "bytes": 44644,
+      "sha256": "fd68850e7ad796e0985a5c57d94ca6d657b4650f82501a688e7deb1fa3977d43"
+    },
+    {
+      "path": "打开网站.html",
+      "bytes": 453,
+      "sha256": "217b4b75a3d86adcc002dfe8b89d76e754aac77635bf9ce25d7071a5ba5db759"
+    }
+  ],
+  "http": []
+}
