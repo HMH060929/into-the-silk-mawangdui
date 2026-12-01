@@ -93,3 +93,12 @@
  #decode .decode-description { max-width:18rem; }
 }
 @media(prefers-reduced-motion:reduce) { #decode .decode-list>li:not(:last-child) { margin-right:20px; } }
+
+/* Decode entrance palette only; homepage structure and navigation unchanged. */
+#decode{--rice:#e9dfc4;--gold:#b9a16d;background:#102825;color:#d5d0bd}
+#decode::before{background:radial-gradient(ellipse at 50% 40%,#477b6540,transparent 70%),linear-gradient(115deg,#102825,#173b35 48%,#102825)}
+#decode .section-heading h2,#decode .decode-q{color:#e9dfc4}
+#decode .section-heading p,#decode .decode-description{color:#d5d0bd}
+#decode .decode-instruction,#decode .decode-browse>p{color:#aebead}
+#decode .decode-label small,#decode .decode-go,#decode .decode-stops a{color:#b9a16d}
+#decode .decode-visual{background:radial-gradient(ellipse,#477b6525,transparent 72%)}

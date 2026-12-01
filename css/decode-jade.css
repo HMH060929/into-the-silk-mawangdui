@@ -1,0 +1,68 @@
+/* Decode pages only: jade light, warm ivory type, bronze details. */
+body.decode-scenery{--ink:#102825;--ink-2:#102825;--paper:#E9DFC4;--paper-dim:#D5D0BD;--gold:#B9A16D;--jade-light:#477b6540;background:#102825;color:#D5D0BD}
+body.scenery-sun-bird{--jade-light:#617d624a}body.scenery-giant-hands{--jade-light:#3d705748}body.scenery-twin-gates{--jade-light:#527e6440}body.scenery-identify-xinzhui{--jade-light:#477b6550}
+body.decode-scenery::before{background:radial-gradient(ellipse at 48% 35%,var(--jade-light),transparent 68%),radial-gradient(ellipse at 78% 16%,#b9a16d0e,transparent 65%),linear-gradient(115deg,#102825,#173b35 48%,#102825);filter:none}
+body.decode-scenery::after{background:url('../assets/backgrounds/paper-texture-cropped.webp') center/900px auto repeat;opacity:.065;mix-blend-mode:soft-light}
+.decode-scenery :is(.narrative-reading,.reading-layout,.decode-detail-gallery,.dx-explorer,.vessels-scroll,.vs-analysis){background:radial-gradient(ellipse at 42% 35%,#477b652d,transparent 72%),linear-gradient(120deg,#173b3530,#28564a22,#10282530);box-shadow:inset 0 0 50px #10282530}
+.decode-scenery .dx-stage{background:radial-gradient(ellipse,#477b6538,transparent 72%)}
+.decode-scenery :is(h1,h2,h3,.clue figcaption,.detail-circles summary){color:#E9DFC4}
+.decode-scenery :is(.read-stop>p,.vs-copy-phase p,.dx-info p,.decode-end>p){color:#D5D0BD;text-shadow:none}
+.decode-scenery :is(.eyebrow,.field-label,.stop-label .no,.vs-heading>span,.vs-eyebrow){color:#B9A16D}
+.decode-scenery :is(.dx-help,.map-caption,.source-note .src,.clue small,.vs-origin,.atlas-hint,.decode-side-title small){color:#AEBEAD}
+.decode-scenery :is(.stop-label,.vs-heading,.decode-detail-gallery,.decode-end,.reading-notes){border-color:#B9A16D40}
+.decode-scenery .source-note{background:#28564a35;color:#D5D0BD;border-color:#B9A16D70}
+.decode-scenery :is(.dx-lens,.detail-circle){border-color:#B9A16D;background:#173b35;box-shadow:0 0 0 5px #b9a16d0a,0 0 25px #f0ddaa15}
+.decode-scenery .dx-item[open] .dx-dot{background:#F0DDAA;box-shadow:0 0 0 6px #f0ddaa1c,0 0 20px #f0ddaa66}
+.decode-scenery .detail-circles details[open] .detail-circle{box-shadow:0 0 0 7px #b9a16d18,0 0 32px #f0ddaa25}
+.decode-scenery .decode-end{background:radial-gradient(ellipse at 50% 100%,#477b6525,transparent 75%)}
+/* Native radio states replace only the whole-painting scroll choreography. */
+#vessels-atlas{height:auto;view-timeline-name:none;padding:0 16px;margin-bottom:27px}
+#vessels-atlas .vs-choice{position:absolute;width:1px;height:1px;padding:0;margin:0;clip-path:inset(50%);overflow:hidden}
+#vessels-atlas .vs-stage{display:block;position:relative;top:auto;height:auto;overflow:visible}
+#vessels-atlas .vs-scene{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);grid-template-rows:auto;align-items:center;gap:25px;padding:20px 0;timeline-scope:none}
+#vessels-atlas .vs-art{display:block;position:relative;top:auto;width:100%;height:auto;aspect-ratio:1780/1681;filter:none}
+#vessels-atlas .vs-composition{width:100%;height:100%;max-height:none;overflow:visible}
+#vessels-atlas .vs-copy{display:block;height:auto;min-height:0;overflow:visible;padding:0;scroll-timeline-name:none}
+#vessels-atlas .vs-copy-phase{display:none;animation:none;opacity:1;visibility:visible;min-height:0;max-height:none;overflow:visible;padding:12px 0}
+#vessels-atlas .vs-graphic-phase{display:block;animation:none!important;opacity:1;visibility:visible}
+#vessels-atlas .vs-zoom,#vessels-atlas .vs-fallback-lens{display:none}
+#vessels-atlas .vs-marker circle{fill:#f0ddaa12;stroke:#b9a16d;stroke-width:3}
+#vessels-atlas .vs-pin-leader{fill:none;stroke:#b9a16d;stroke-width:2;stroke-dasharray:6 7}
+#vessels-atlas .vs-leader{stroke:#b9a16d;stroke-width:3;stroke-dasharray:6 9}
+#vessels-atlas .vs-lens-ring{stroke:#f0ddaa;stroke-width:3;filter:drop-shadow(0 0 12px #f0ddaa55)}
+#vessels-atlas .vs-hotspot{position:absolute;display:grid;place-items:center;width:44px;height:44px;transform:translate(-50%,-50%);cursor:pointer;z-index:2;color:#f0ddaa;font:14px Arial}
+#vessels-atlas .vs-hotspot span{display:grid;place-items:center;width:29px;height:29px;border-radius:50%;border:1px solid #b9a16d;background:#102825ed;transition:box-shadow .2s,background .2s}
+#vessels-atlas .vs-hotspot-1{left:31.74%;top:66.63%}#vessels-atlas .vs-hotspot-2{left:46.07%;top:85.07%}#vessels-atlas .vs-hotspot-3{left:13.48%;top:85.07%}
+#vessels-atlas .vs-nav{display:flex;flex-wrap:wrap;gap:7px;padding:12px 0;border-color:#b9a16d40}
+#vessels-atlas .vs-nav label{display:grid;place-items:center;min-height:44px;padding:8px 12px;border:1px solid #b9a16d55;border-radius:24px;font-size:13px;cursor:pointer;color:#D5D0BD}
+#vessels-atlas label:hover{color:#f0ddaa}
+@media(max-width:800px){#vessels-atlas .vs-scene{grid-template-columns:1fr;gap:8px}#vessels-atlas .vs-copy{min-height:0}#vessels-atlas .vs-copy-phase{padding:8px 0}#vessels-atlas .vs-nav{justify-content:flex-start}#vessels-atlas .vs-nav label{padding-inline:10px}}
+
+#vessels-atlas:has(#vessel-choice-0:checked) .vs-copy-phase.vs-phase-0{display:block}
+#vessels-atlas:has(#vessel-choice-0:checked) .vs-nav label[for="vessel-choice-0"]{background:#28564a;color:#f0ddaa;border-color:#b9a16d}
+#vessels-atlas:has(#vessel-choice-0:focus-visible) label[for="vessel-choice-0"]{outline:2px solid #f0ddaa;outline-offset:3px}
+
+#vessels-atlas:has(#vessel-choice-1:checked) .vs-copy-phase.vs-phase-1{display:block}
+#vessels-atlas:has(#vessel-choice-1:checked) .vs-nav label[for="vessel-choice-1"]{background:#28564a;color:#f0ddaa;border-color:#b9a16d}
+#vessels-atlas:has(#vessel-choice-1:focus-visible) label[for="vessel-choice-1"]{outline:2px solid #f0ddaa;outline-offset:3px}
+#vessels-atlas:has(#vessel-choice-1:checked) .vs-phase-1 .vs-zoom{display:block}
+#vessels-atlas:has(#vessel-choice-1:checked) .vs-phase-1 .vs-marker circle{fill:#f0ddaa33;stroke:#f0ddaa;filter:drop-shadow(0 0 9px #f0ddaa)}
+#vessels-atlas:has(#vessel-choice-1:checked) .vs-hotspot-1 span{background:#5b5033;box-shadow:0 0 0 5px #f0ddaa12,0 0 22px #f0ddaa66}
+
+#vessels-atlas:has(#vessel-choice-2:checked) .vs-copy-phase.vs-phase-2{display:block}
+#vessels-atlas:has(#vessel-choice-2:checked) .vs-nav label[for="vessel-choice-2"]{background:#28564a;color:#f0ddaa;border-color:#b9a16d}
+#vessels-atlas:has(#vessel-choice-2:focus-visible) label[for="vessel-choice-2"]{outline:2px solid #f0ddaa;outline-offset:3px}
+#vessels-atlas:has(#vessel-choice-2:checked) .vs-phase-2 .vs-zoom{display:block}
+#vessels-atlas:has(#vessel-choice-2:checked) .vs-phase-2 .vs-marker circle{fill:#f0ddaa33;stroke:#f0ddaa;filter:drop-shadow(0 0 9px #f0ddaa)}
+#vessels-atlas:has(#vessel-choice-2:checked) .vs-hotspot-2 span{background:#5b5033;box-shadow:0 0 0 5px #f0ddaa12,0 0 22px #f0ddaa66}
+
+#vessels-atlas:has(#vessel-choice-3:checked) .vs-copy-phase.vs-phase-3{display:block}
+#vessels-atlas:has(#vessel-choice-3:checked) .vs-nav label[for="vessel-choice-3"]{background:#28564a;color:#f0ddaa;border-color:#b9a16d}
+#vessels-atlas:has(#vessel-choice-3:focus-visible) label[for="vessel-choice-3"]{outline:2px solid #f0ddaa;outline-offset:3px}
+#vessels-atlas:has(#vessel-choice-3:checked) .vs-phase-3 .vs-zoom{display:block}
+#vessels-atlas:has(#vessel-choice-3:checked) .vs-phase-3 .vs-marker circle{fill:#f0ddaa33;stroke:#f0ddaa;filter:drop-shadow(0 0 9px #f0ddaa)}
+#vessels-atlas:has(#vessel-choice-3:checked) .vs-hotspot-3 span{background:#5b5033;box-shadow:0 0 0 5px #f0ddaa12,0 0 22px #f0ddaa66}
+
+#vessels-atlas:has(#vessel-choice-4:checked) .vs-copy-phase.vs-phase-4{display:block}
+#vessels-atlas:has(#vessel-choice-4:checked) .vs-nav label[for="vessel-choice-4"]{background:#28564a;color:#f0ddaa;border-color:#b9a16d}
+#vessels-atlas:has(#vessel-choice-4:focus-visible) label[for="vessel-choice-4"]{outline:2px solid #f0ddaa;outline-offset:3px}
