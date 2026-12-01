@@ -17,8 +17,8 @@
 .mn-story .mn-detail>img,.mn-story .mn-detail>svg{display:block;width:100%;height:clamp(180px,30svh,320px);min-width:0;object-fit:contain;filter:drop-shadow(0 0 1px var(--mn-core)) drop-shadow(0 0 7px var(--mn-halo)) drop-shadow(0 0 18px var(--mn-soft));transition:filter .7s ease,transform .7s ease}
 .mn-story .mn-detail>:not(:only-child){width:48%}
 /* Crops of the original retain their painted ground; no rectangular glow. */
-.mn-story .mn-detail>svg{filter:none;max-height:190px}
-.mn-story .mn-step:hover .mn-detail>img,.mn-story .mn-step:focus-within .mn-detail>img{filter:drop-shadow(0 0 2px var(--mn-core)) drop-shadow(0 0 11px var(--mn-halo)) drop-shadow(0 0 25px var(--mn-soft))}
+.mn-story .mn-detail>svg:not(.mn-birds){filter:none;max-height:190px}
+.mn-story .mn-step:hover .mn-detail>img,.mn-story .mn-step:focus-within .mn-detail>img,.mn-story .mn-step:hover .mn-detail>.mn-birds,.mn-story .mn-step:focus-within .mn-detail>.mn-birds{filter:drop-shadow(0 0 2px var(--mn-core)) drop-shadow(0 0 11px var(--mn-halo)) drop-shadow(0 0 25px var(--mn-soft))}
 .mn-story .mn-link{align-self:flex-start;min-height:44px;display:inline-flex;align-items:center;gap:12px;color:inherit;text-decoration:underline;text-underline-offset:6px}
 .mn-story--heaven .mn-layout{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
 .mn-story--heaven .mn-step:nth-child(even) .mn-detail{justify-content:flex-end;transform:translateX(-4%)}

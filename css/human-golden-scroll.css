@@ -1,52 +1,47 @@
-/* Second realm only. Two original transparent landscapes; no timed playback.
-   The base composition also serves unsupported browsers and reduced motion. */
-body.realm-human .f2-golden-scroll {
- --f2-top:calc(var(--ex-nav-height,72px) + 68px);
- --f2-height:calc(100svh - var(--f2-top));
- --f2-left-width:min(78vw,calc(var(--f2-height)*1.25));
- --f2-right-width:min(68vw,calc(var(--f2-height)*.85));
- --f2-left-x:0%; --f2-right-x:0%;
- --f2-left-y:2%; --f2-right-y:8%;
- --f2-left-start:-110%; --f2-right-start:110%;
- --f2-left-scale:.82; --f2-right-scale:.9;
- position:relative;width:100%;margin:0;padding:0;background:none;
- border:0;box-shadow:none;isolation:isolate;scroll-margin-top:var(--f2-top);
+/* Second realm: a single scroll timeline. Static composition is the default.
+   0–20 right arrival; 20–45 observation; 45–85 camera pan; 50–85 left arrival; 85–100 hold. */
+body.realm-human .f2-golden-scroll{
+ --f2-top:calc(var(--ex-header-height,72px) + 68px);--f2-height:calc(100svh - var(--f2-top));
+ --f2-right-width:min(46vw,calc(var(--f2-height)*.94));--f2-left-width:min(46vw,calc(var(--f2-height)*.91));
+ --f2-right-x:2%;--f2-right-y:2%;--f2-left-x:2%;--f2-left-y:3%;--f2-pan:12vw;
+ position:relative;width:100%;margin:0;padding:0;border:0;background:none;isolation:isolate;scroll-margin-top:var(--f2-top)
 }
-body.realm-human .f2-golden-title {position:absolute;width:1px;height:1px;padding:0;margin:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-body.realm-human .f2-golden-stage {position:relative;width:100%;height:var(--f2-height);min-height:300px;padding:0;background:none;overflow:clip}
-body.realm-human .f2-golden-art {position:relative;width:100%;max-width:none;height:100%;margin:0;padding:0;isolation:isolate}
-body.realm-human .f2-golden-art>img {position:absolute;display:block;height:auto;max-width:none;object-fit:contain;opacity:1;filter:none;transform:none;pointer-events:none}
-body.realm-human .f2-golden-art>.f2-golden-left {width:var(--f2-left-width);left:var(--f2-left-x);bottom:var(--f2-left-y);z-index:2;transform-origin:left bottom}
-body.realm-human .f2-golden-art>.f2-golden-right {width:var(--f2-right-width);right:var(--f2-right-x);bottom:var(--f2-right-y);z-index:1;transform-origin:right bottom}
-body.realm-human .f2-golden-hint {display:none;position:absolute;left:0;right:0;top:5%;margin:0;text-align:center;font:400 12px/1.8 var(--ex-font-ui,sans-serif);letter-spacing:.16em;color:inherit;pointer-events:none}
-@supports (animation-timeline:view()) and (view-timeline-name:--f2-unroll) {
- @media (prefers-reduced-motion:no-preference) {
-  body.realm-human .f2-golden-scroll {height:310svh;view-timeline-name:--f2-unroll;view-timeline-axis:block;view-timeline-inset:var(--f2-top) 0}
-  body.realm-human .f2-golden-stage {position:sticky;top:var(--f2-top);min-height:0}
-  body.realm-human .f2-golden-art>.f2-golden-right {animation:f2-forest-unfold linear both;animation-timeline:--f2-unroll;animation-range:contain 0% contain 68%}
-  body.realm-human .f2-golden-art>.f2-golden-left {animation:f2-islands-unfold linear both;animation-timeline:--f2-unroll;animation-range:contain 22% contain 74%}
-  body.realm-human .f2-golden-hint {display:block;animation:f2-cue-fade linear both;animation-timeline:--f2-unroll;animation-range:contain 0% contain 45%}
+body.realm-human .f2-golden-title{position:absolute;width:1px;height:1px;padding:0;margin:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+body.realm-human .f2-golden-stage{position:relative;width:100%;height:var(--f2-height);min-height:300px;padding:0;background:none;overflow:clip}
+body.realm-human .f2-golden-art{position:relative;width:100%;height:100%;margin:0;padding:0;isolation:isolate}
+body.realm-human .f2-golden-panel{position:absolute;margin:0;padding:0;max-width:none;opacity:1;transform:none}
+body.realm-human .f2-golden-panel>img{display:block;width:100%;height:auto;max-width:none;object-fit:contain;filter:none;pointer-events:none}
+body.realm-human .f2-golden-right{width:var(--f2-right-width);aspect-ratio:409/399;right:var(--f2-right-x);top:var(--f2-right-y);z-index:1}
+body.realm-human .f2-golden-left{width:var(--f2-left-width);aspect-ratio:446/324;left:var(--f2-left-x);bottom:var(--f2-left-y);z-index:2}
+body.realm-human .f2-golden-hint{display:none;position:absolute;left:4%;top:4%;margin:0;font:400 12px/1.8 var(--ex-font-ui,sans-serif);letter-spacing:.16em;color:inherit;pointer-events:none}
+@supports(animation-timeline:view()) and (view-timeline-name:--f2-sequence){
+ @media(min-width:801px) and (prefers-reduced-motion:no-preference){
+  body.realm-human .f2-golden-scroll{height:380svh;view-timeline-name:--f2-sequence;view-timeline-axis:block;view-timeline-inset:var(--f2-top) 0}
+  body.realm-human .f2-golden-stage{position:sticky;top:var(--f2-top);min-height:0}
+  body.realm-human .f2-golden-art{animation:f2-camera-pan linear both;animation-timeline:--f2-sequence;animation-range:contain 0% contain 100%}
+  body.realm-human .f2-golden-right{animation:f2-right-first linear both;animation-timeline:--f2-sequence;animation-range:contain 0% contain 100%}
+  body.realm-human .f2-golden-left{animation:f2-left-later linear both;animation-timeline:--f2-sequence;animation-range:contain 0% contain 100%}
+  body.realm-human .f2-golden-hint{display:block;animation:f2-hint linear both;animation-timeline:--f2-sequence;animation-range:contain 0% contain 100%}
  }
 }
-/* Right: arrive first, recede gently into the rear plane, then hold.
-   Left: delayed foreground approach with a larger scale change.
-   Filled endpoints remain stable throughout the sticky stage's natural release. */
-@keyframes f2-forest-unfold {
- 0%,6% {opacity:0;transform:translate(var(--f2-right-start),8%) scale(var(--f2-right-scale))}
- 32% {opacity:.8;transform:translate(24%,5%) scale(.92)}
- 66% {opacity:1;transform:translate(5%,1.5%) scale(.97)}
- 100% {opacity:1;transform:translate(0,0) scale(1)}
+/* The established right scene counter-pans during the camera move, so its size and screen position stay fixed. */
+@keyframes f2-camera-pan{0%,45%{transform:translateX(calc(-1*var(--f2-pan)))}85%,100%{transform:translateX(0)}}
+@keyframes f2-right-first{
+ 0%{opacity:0;transform:translateX(calc(115% + var(--f2-pan)))}
+ 4%{opacity:1;transform:translateX(calc(100% + var(--f2-pan)))}
+ 20%,45%{opacity:1;transform:translateX(var(--f2-pan))}
+ 85%,100%{opacity:1;transform:translateX(0)}
 }
-@keyframes f2-islands-unfold {
- 0% {opacity:0;transform:translate(var(--f2-left-start),12%) scale(var(--f2-left-scale))}
- 28% {opacity:.75;transform:translate(-30%,6%) scale(.89)}
- 72% {opacity:1;transform:translate(-5%,1%) scale(.98)}
- 100% {opacity:1;transform:translate(0,0) scale(1)}
+@keyframes f2-left-later{
+ 0%,50%{opacity:0;transform:translateX(-125%)}
+ 54%{opacity:1;transform:translateX(-110%)}
+ 70%{opacity:1;transform:translateX(-40%)}
+ 85%,100%{opacity:1;transform:translateX(0)}
 }
-@keyframes f2-cue-fade {0%,24%{opacity:.7}100%{opacity:0}}
-@media (max-width:800px) {
- body.realm-human .f2-golden-scroll {--f2-left-width:98vw;--f2-right-width:96vw;--f2-left-y:9%;--f2-right-y:28%;--f2-right-x:0%;--f2-left-scale:.84;--f2-right-scale:.88}
-}
-@media (max-height:560px) and (orientation:landscape) {
- body.realm-human .f2-golden-scroll {--f2-left-width:calc(var(--f2-height)*1.25);--f2-right-width:calc(var(--f2-height)*.85);--f2-left-y:2%;--f2-right-y:8%}
+@keyframes f2-hint{0%,35%{opacity:.8}50%,100%{opacity:0}}
+/* A normal vertical composition on phones/tablets: independently sized boxes, no sticky scroll trap. */
+@media(max-width:800px){
+ body.realm-human .f2-golden-scroll{--f2-right-width:90vw;--f2-left-width:94vw;--f2-right-x:0%;--f2-right-y:12px;--f2-left-x:0%;--f2-left-y:16px;--f2-height:calc(90vw * 399 / 409 + 94vw * 324 / 446 + 64px)}
+ body.realm-human .f2-golden-stage{height:var(--f2-height);min-height:0}
+ body.realm-human .f2-golden-left{bottom:16px}
 }
