@@ -1,0 +1,90 @@
+{
+  "original_cloudinary_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145381/ace416b8-3896-41a8-b6c7-15fb300a0a75.gif",
+  "original_sha256": "23866c04a32a0d6cea06b41a762fdb41dfd1d2f7e9b6865de9150d895398532b",
+  "output_file": "f1-rock-garden-transparent-v1.gif",
+  "sha256": "02cefffea86ceebee0cebfd822085dfac52d2cb3d0691e377f6838d398089bd8",
+  "method": "Lossless palette-index editing: remove edge-connected checkerboard palette regions, enclosed regions containing all four checkerboard colors, and isolated neutral noise islands of at most 12 pixels using 8-connectivity. Preserve uncertain pale detail. Retained RGB pixels and all frame timing unchanged.",
+  "format": "GIF89a",
+  "frames": 9,
+  "width": 414,
+  "height": 414,
+  "loop": 0,
+  "total_duration_ms": 1440,
+  "size_bytes": 1775586,
+  "upload_status": "PENDING_MANUAL_UPLOAD",
+  "cloudinary_secure_url": "",
+  "verification": [
+    {
+      "frame": 0,
+      "duration_original_ms": 160,
+      "duration_repaired_ms": 160,
+      "transparent_pixels": 63991,
+      "preserved_rgb_changed": 0,
+      "colored_pixels_removed": 0
+    },
+    {
+      "frame": 1,
+      "duration_original_ms": 160,
+      "duration_repaired_ms": 160,
+      "transparent_pixels": 64509,
+      "preserved_rgb_changed": 0,
+      "colored_pixels_removed": 0
+    },
+    {
+      "frame": 2,
+      "duration_original_ms": 160,
+      "duration_repaired_ms": 160,
+      "transparent_pixels": 64633,
+      "preserved_rgb_changed": 0,
+      "colored_pixels_removed": 0
+    },
+    {
+      "frame": 3,
+      "duration_original_ms": 160,
+      "duration_repaired_ms": 160,
+      "transparent_pixels": 64519,
+      "preserved_rgb_changed": 0,
+      "colored_pixels_removed": 0
+    },
+    {
+      "frame": 4,
+      "duration_original_ms": 160,
+      "duration_repaired_ms": 160,
+      "transparent_pixels": 63463,
+      "preserved_rgb_changed": 0,
+      "colored_pixels_removed": 0
+    },
+    {
+      "frame": 5,
+      "duration_original_ms": 160,
+      "duration_repaired_ms": 160,
+      "transparent_pixels": 65250,
+      "preserved_rgb_changed": 0,
+      "colored_pixels_removed": 0
+    },
+    {
+      "frame": 6,
+      "duration_original_ms": 160,
+      "duration_repaired_ms": 160,
+      "transparent_pixels": 64374,
+      "preserved_rgb_changed": 0,
+      "colored_pixels_removed": 0
+    },
+    {
+      "frame": 7,
+      "duration_original_ms": 160,
+      "duration_repaired_ms": 160,
+      "transparent_pixels": 64022,
+      "preserved_rgb_changed": 0,
+      "colored_pixels_removed": 0
+    },
+    {
+      "frame": 8,
+      "duration_original_ms": 160,
+      "duration_repaired_ms": 160,
+      "transparent_pixels": 64812,
+      "preserved_rgb_changed": 0,
+      "colored_pixels_removed": 0
+    }
+  ]
+}

@@ -1,42 +1,58 @@
-/* Fifth realm only. The supplied alpha silhouette is shared by the ink and painting layers. */
-body.realm-heaven .riyue-title-sequence{position:relative;width:min(100%,560px);margin:20px 0 22px;isolation:isolate}
-body.realm-heaven .reference-heaven h1.riyue-calligraphy{position:relative;display:block;width:100%;aspect-ratio:2048/682;margin:0;line-height:0;overflow:visible}
-body.realm-heaven .riyue-calligraphy>.riyue-ink{display:block;width:100%;height:100%;object-fit:contain;filter:none}
-body.realm-heaven .riyue-painted{display:none;position:absolute;inset:0;pointer-events:none;background:#203b2b;transform-origin:54% 62%}
-body.realm-heaven .riyue-painted img{position:absolute;object-fit:cover;filter:none}
-body.realm-heaven .riyue-painted .riyue-texture{inset:0;width:100%;height:100%;object-fit:cover}
-body.realm-heaven .riyue-painted .riyue-sun{width:49%;height:240%;left:12%;top:-52%;object-fit:contain}
-body.realm-heaven .riyue-painted .riyue-moon{width:44%;height:225%;right:12%;top:-50%;object-fit:contain}
-body.realm-heaven .reference-heaven .riyue-subtitle{margin:14px 0 0;color:#243c35;font-size:clamp(21px,2.2vw,30px);line-height:1.65;letter-spacing:.06em}
-/* Keep the original figure's box, image, position and ratio intact. Only its visibility mask changes. */
-@supports (mask-image:url('https://res.cloudinary.com/sogzqizm/image/upload/v1796137889/f5-scene-05.webp')) or (-webkit-mask-image:url('https://res.cloudinary.com/sogzqizm/image/upload/v1796137889/f5-scene-05.webp')){
- @media(prefers-reduced-motion:no-preference){
-  body.realm-heaven .riyue-ink{animation:riyue-ink-reveal 6.4s ease 1.8s both}
-  body.realm-heaven .riyue-painted{display:block;-webkit-mask-image:url('https://res.cloudinary.com/sogzqizm/image/upload/v1796137889/f5-scene-05.webp');mask-image:url('https://res.cloudinary.com/sogzqizm/image/upload/v1796137889/f5-scene-05.webp');-webkit-mask-size:100% 100%;mask-size:100% 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;mask-mode:alpha;animation:riyue-paint-grow 6.4s ease 1.8s both}
-  body.realm-heaven .reference-heaven #heaven>.reference-hero-art{-webkit-mask-image:url('https://res.cloudinary.com/sogzqizm/image/upload/v1796137889/f5-scene-05.webp'),radial-gradient(ellipse,#000 64%,transparent 72%);mask-image:url('https://res.cloudinary.com/sogzqizm/image/upload/v1796137889/f5-scene-05.webp'),radial-gradient(ellipse,#000 64%,transparent 72%);-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-position:center 36%,center 36%;mask-position:center 36%,center 36%;mask-mode:alpha,alpha;animation:riyue-scene-unfold 6.4s cubic-bezier(.25,.65,.3,1) 1.8s both}
-  body.realm-heaven .reference-heaven #heaven>.reference-hero-art>img{animation:riyue-scene-settle 6.4s ease 1.8s both;transform-origin:50% 36%}
- }
+/* Fifth realm only. Original calligraphy, SVG knockout, and real scroll progress.
+   No timers: the opening stays still until the reader scrolls. */
+body.realm-heaven { --riyue-top:var(--ex-nav-height,72px); --riyue-view:calc(100svh - var(--riyue-top)); --riyue-night:#081817; }
+/* The new opening replaces this page's old automatic painting zoom. */
+body.realm-heaven main>.focus-intro { display:none; }
+body.realm-heaven .riyue-intro { position:relative; z-index:3; height:var(--riyue-view); isolation:isolate; pointer-events:none; }
+body.realm-heaven .riyue-intro-label { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
+body.realm-heaven .riyue-intro-stage { position:relative; width:100%; height:var(--riyue-view); overflow:clip; }
+body.realm-heaven .riyue-intro-backdrop { position:absolute; inset:0; background:linear-gradient(145deg,var(--tone-a),var(--tone-b) 55%,var(--tone-c)); }
+body.realm-heaven .riyue-intro-backdrop::after { content:""; position:absolute; inset:0; background:url('https://res.cloudinary.com/sogzqizm/image/upload/v1796137877/common-detail-01.webp') center/800px auto; opacity:.16; mix-blend-mode:soft-light; }
+body.realm-heaven .riyue-intro-backdrop>img { display:block; width:100%; height:100%; object-fit:cover; opacity:.13; }
+body.realm-heaven .riyue-intro-veil { position:absolute; inset:0; display:block; width:100%; height:100%; overflow:hidden; }
+body.realm-heaven .riyue-night { fill:var(--riyue-night); }
+body.realm-heaven .riyue-window-zoom { transform-box:view-box; transform-origin:50% 40%; }
+body.realm-heaven .riyue-intro-cue { position:absolute; z-index:1; left:50%; bottom:max(16px,env(safe-area-inset-bottom)); transform:translateX(-50%); display:flex; flex-direction:column; align-items:center; gap:8px; padding:8px 18px; min-height:44px; color:#c9c9b5; font:400 11px/1.6 var(--ex-font-ui,sans-serif); letter-spacing:.22em; white-space:nowrap; pointer-events:auto; }
+body.realm-heaven .riyue-intro-cue svg { width:12px; height:26px; fill:none; stroke:currentColor; stroke-width:1; }
+body.realm-heaven .riyue-intro-cue:focus-visible { outline:1px solid #d5c8a5; outline-offset:4px; }
+body.realm-heaven .riyue-content { position:relative; z-index:1; min-width:0; }
+/* Preserve the existing horizontal calligraphy and copy in the real content. */
+body.realm-heaven .riyue-title-sequence { position:relative; width:min(100%,560px); margin:20px 0 22px; isolation:isolate; }
+body.realm-heaven .reference-heaven h1.riyue-calligraphy { position:relative; display:block; width:100%; aspect-ratio:2048/682; margin:0; line-height:0; }
+body.realm-heaven .riyue-calligraphy>.riyue-ink { display:block; width:100%; height:100%; object-fit:contain; filter:none; }
+body.realm-heaven .riyue-painted { display:none; }
+body.realm-heaven .reference-heaven .riyue-subtitle { margin:14px 0 0; color:#243c35; font-size:clamp(21px,2.2vw,30px); line-height:1.65; letter-spacing:.06em; }
+/* Static fallback is a complete title screen followed by normal document flow. */
+@supports (animation-timeline:view()) {
+  @media (prefers-reduced-motion:no-preference) {
+    body.realm-heaven .riyue-intro { height:calc(var(--riyue-view) * 3.2); view-timeline-name:--riyue-entry; view-timeline-axis:block; view-timeline-inset:var(--riyue-top) 0; }
+    body.realm-heaven .riyue-intro-stage { position:sticky; top:var(--riyue-top); }
+    body.realm-heaven .riyue-window-zoom { animation:riyue-enter-window linear both; animation-timeline:--riyue-entry; animation-range:contain 0% contain 100%; }
+    body.realm-heaven .riyue-intro-veil { animation:riyue-release-veil linear both; animation-timeline:--riyue-entry; animation-range:contain 0% contain 100%; }
+    body.realm-heaven .riyue-intro-backdrop { animation:riyue-reveal-content linear both; animation-timeline:--riyue-entry; animation-range:contain 0% contain 100%; }
+    body.realm-heaven .riyue-intro-cue { animation:riyue-cue-retreat linear both; animation-timeline:--riyue-entry; animation-range:contain 0% contain 100%; }
+    /* Overlap exactly the last stage: the actual article enters behind the veil. */
+    body.realm-heaven .riyue-content { margin-top:calc(-1 * var(--riyue-view)); }
+  }
 }
-@keyframes riyue-ink-reveal{
- 0%{clip-path:polygon(0 0,0 0,0 100%,0 100%);opacity:1}
- 20%{clip-path:polygon(0 0,100% 0,100% 100%,0 100%);opacity:1}
- 42%{opacity:.15;clip-path:inset(0)}
- 70%{opacity:.25;clip-path:inset(0)}
- 100%{opacity:1;clip-path:inset(0)}
+@keyframes riyue-enter-window {
+  0%,12% { transform:translateY(0) scale(1); }
+  32% { transform:translateY(2%) scale(1.65); }
+  55% { transform:translateY(5%) scale(4); }
+  78% { transform:translateY(8%) scale(10); }
+  94%,100% { transform:translateY(10%) scale(22); }
 }
-@keyframes riyue-paint-grow{
- 0%,18%{opacity:0;transform:scale(1);clip-path:inset(0 100% 0 0)}
- 38%,48%{opacity:1;transform:scale(1);clip-path:inset(0)}
- 65%{opacity:1;transform:translate(3%,8%) scale(1.13);clip-path:inset(0)}
- 85%,100%{opacity:0;transform:translate(7%,17%) scale(1.25);clip-path:inset(0)}
+@keyframes riyue-release-veil { 0%,72% { opacity:1; } 92%,100% { opacity:0; } }
+@keyframes riyue-reveal-content { 0%,72% { opacity:1; } 94%,100% { opacity:0; } }
+@keyframes riyue-cue-retreat { 0%,8% { opacity:1; visibility:visible; } 20%,100% { opacity:0; visibility:hidden; } }
+@media(max-width:800px) {
+  body.realm-heaven .riyue-title-sequence { width:100%; margin-block:18px; }
+  body.realm-heaven .reference-heaven .riyue-subtitle { font-size:21px; margin-top:10px; }
 }
-@keyframes riyue-scene-unfold{
- 0%,44%{opacity:0;-webkit-mask-size:72% auto,0% 0%;mask-size:72% auto,0% 0%}
- 54%{opacity:.75;-webkit-mask-size:85% auto,0% 0%;mask-size:85% auto,0% 0%}
- 66%{opacity:.75;-webkit-mask-size:110% auto,55% 55%;mask-size:110% auto,55% 55%}
- 100%{opacity:.75;-webkit-mask-size:135% auto,300% 300%;mask-size:135% auto,300% 300%}
+/* An accessible link also skips the introduction; no motion is needed to read. */
+@media(prefers-reduced-motion:reduce) {
+  body.realm-heaven .riyue-intro { height:var(--riyue-view); }
+  body.realm-heaven .riyue-intro-stage { position:relative; top:auto; }
+  body.realm-heaven .riyue-content { margin-top:0; }
+  body.realm-heaven .riyue-window-zoom { transform:none; }
 }
-@keyframes riyue-scene-settle{0%,44%{transform:scale(1.16)}100%{transform:none}}
-@media(max-width:800px){body.realm-heaven .riyue-title-sequence{width:100%;margin-block:18px}body.realm-heaven .reference-heaven .riyue-subtitle{font-size:21px;margin-top:10px}}
-/* Static fallback also applies when CSS masking is unavailable. */
-@media(prefers-reduced-motion:reduce){body.realm-heaven .riyue-painted{display:none}body.realm-heaven .riyue-ink,body.realm-heaven #heaven>.reference-hero-art,body.realm-heaven #heaven>.reference-hero-art>img{animation:none!important;-webkit-mask-image:none;mask-image:none;clip-path:none;transform:none}}

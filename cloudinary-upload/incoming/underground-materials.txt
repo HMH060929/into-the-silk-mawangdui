@@ -1,0 +1,20 @@
+第三境地下素材清单
+四张附件原始 PNG 保持原位；无损 WebP 的 RGBA 像素逐字节一致。
+仅供手动上传 Cloudinary，不是网站运行目录。
+上传后在 html/realms/underworld.html 的对应 data-cloudinary-pending 容器内加入真实 URL 的 img；保留容器类名即可接入滚动时间轴。
+
+古树群落 | underground-forest-grove.webp
+C:\Users\honor\AppData\Local\Temp\codex-clipboard-eb3f8463-1be1-4673-98d6-15f9d41a5b7c.png
+[1448, 1086] | Alpha 保留 | 中景：卷首及承托段
+
+花草枝叶 | underground-flowering-stems.webp
+C:\Users\honor\AppData\Local\Temp\codex-clipboard-1ca081aa-9b79-45f4-99ba-2218fc52ead0.png
+[1086, 1448] | Alpha 保留 | 前景：水域转场，轻微虚化
+
+花树与飞鸟 | underground-blossom-tree-birds.webp
+C:\Users\honor\AppData\Local\Temp\codex-clipboard-35f7030a-dee6-4090-9ee3-a707198450ab.png
+[1024, 1536] | Alpha 保留 | 中前景：异兽段；树鸟保持同层
+
+山水村落 | underground-river-village.webp
+C:\Users\honor\AppData\Local\Temp\codex-clipboard-1f771710-aab4-4c28-a376-b406b69ca336.png
+[1448, 1086] | Alpha 保留 | 远景：水域及长卷收束

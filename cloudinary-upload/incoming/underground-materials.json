@@ -1,0 +1,58 @@
+[
+  {
+    "material": "古树群落",
+    "source": "C:\\Users\\honor\\AppData\\Local\\Temp\\codex-clipboard-eb3f8463-1be1-4673-98d6-15f9d41a5b7c.png",
+    "webp": "underground-forest-grove.webp",
+    "dimensions": [
+      1448,
+      1086
+    ],
+    "alpha": true,
+    "lossless_pixel_match": true,
+    "source_sha256": "e69886634fa308b9ebf22df4036ba4a22023b9454e53ed8c783d89821d5c954f",
+    "usage": "中景：卷首及承托段",
+    "cloudinary_url": null
+  },
+  {
+    "material": "花草枝叶",
+    "source": "C:\\Users\\honor\\AppData\\Local\\Temp\\codex-clipboard-1ca081aa-9b79-45f4-99ba-2218fc52ead0.png",
+    "webp": "underground-flowering-stems.webp",
+    "dimensions": [
+      1086,
+      1448
+    ],
+    "alpha": true,
+    "lossless_pixel_match": true,
+    "source_sha256": "4a8f09692b2bd0c9c0fb840ce3d43441172bd7ecc71b95d5234de34040f3b7b5",
+    "usage": "前景：水域转场，轻微虚化",
+    "cloudinary_url": null
+  },
+  {
+    "material": "花树与飞鸟",
+    "source": "C:\\Users\\honor\\AppData\\Local\\Temp\\codex-clipboard-35f7030a-dee6-4090-9ee3-a707198450ab.png",
+    "webp": "underground-blossom-tree-birds.webp",
+    "dimensions": [
+      1024,
+      1536
+    ],
+    "alpha": true,
+    "lossless_pixel_match": true,
+    "source_sha256": "5774fe2e60c1c05533937fc59e216b3bb7f826f9e393c8c94d1bf08b64199472",
+    "usage": "中前景：异兽段；树鸟保持同层",
+    "cloudinary_url": null
+  },
+  {
+    "material": "山水村落",
+    "source": "C:\\Users\\honor\\AppData\\Local\\Temp\\codex-clipboard-1f771710-aab4-4c28-a376-b406b69ca336.png",
+    "webp": "underground-river-village.webp",
+    "dimensions": [
+      1448,
+      1086
+    ],
+    "alpha": true,
+    "lossless_pixel_match": true,
+    "source_sha256": "bfedd1db0a2f01faf1c0c69df4ba111c0a742b2084c3cff0036f51ea54dc0090",
+    "usage": "远景：水域及长卷收束",
+    "cloudinary_url": null
+  }
+]

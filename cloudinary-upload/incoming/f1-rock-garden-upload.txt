@@ -1,0 +1,17 @@
+第一境石景 GIF 上传说明
+
+请上传 f1-rock-garden-transparent-v1.gif。
+414 × 414；9 帧；每帧 160 毫秒；1.44 秒无限循环。
+棋盘格背景已逐帧处理，保留部分的 RGB 像素未改写。
+原始 GIF 和其他 incoming 文件未删除或修改。
+
+正式网页当前使用已有透明 Cloudinary WebP：
+https://res.cloudinary.com/sogzqizm/image/upload/v1796137896/f1-dec-01.webp
+前景人物 GIF 与云层滚动保持。背景目前为静态原图。
+
+上传后，请提供接口或媒体库实际返回的完整 secure_url。
+仅替换 html/realms/encounter.html 中 class="encounter-rock-decoration" 的 src，
+并将 width、height 改为 414；CSS 已适配完整画布。
+不要替换前景 class="encounter-hero-figures" 的人物 GIF。
+
+f1-rock-garden-repair-check.json 是逐帧校验记录，不用上传。

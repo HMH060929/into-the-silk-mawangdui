@@ -27,6 +27,7 @@
 <link rel="stylesheet" href="../../css/realm-entry-surface.css">
 <link rel="stylesheet" href="../../css/exhibition-system.css">
 <link rel="stylesheet" href="../../css/exhibition-realms-system.css">
+<link rel="preload" as="image" href="https://res.cloudinary.com/sogzqizm/image/upload/v1796137889/f5-scene-05.webp">
 <link rel="stylesheet" href="../../css/heaven-calligraphy.css">
 <link rel="stylesheet" href="../../css/museum-narratives.css">
 </head>
@@ -53,6 +54,41 @@
 <p class="fi-label"><span class="fi-kicker">第伍境</span><span class="fi-name">日月</span></p>
 </div>
 </section>
+<section class="riyue-intro" aria-labelledby="riyue-intro-title">
+  <h2 class="riyue-intro-label" id="riyue-intro-title">日月</h2>
+  <div class="riyue-intro-stage">
+    <div class="riyue-intro-backdrop" aria-hidden="true">
+      <img src="https://res.cloudinary.com/sogzqizm/image/upload/v1796137886/f5-detail-01.webp" alt="" width="799" height="219" decoding="async">
+    </div>
+    <!-- White keeps the night veil; black alpha silhouettes open the two windows.
+         Nested SVG viewBoxes rearrange the supplied calligraphy without redrawing it. -->
+    <svg class="riyue-intro-veil" width="100%" height="100%" aria-hidden="true" focusable="false">
+      <defs>
+        <filter id="riyue-ink-alpha" color-interpolation-filters="sRGB">
+          <feFlood flood-color="#000"/>
+          <feComposite in2="SourceAlpha" operator="in"/>
+        </filter>
+        <mask id="riyue-knockout" maskUnits="userSpaceOnUse" x="0" y="0" width="100%" height="100%" mask-type="luminance">
+          <rect width="100%" height="100%" fill="#fff"/>
+          <g class="riyue-window-zoom">
+            <svg width="100%" height="100%" viewBox="0 0 800 1500" preserveAspectRatio="xMidYMid meet">
+              <svg x="100" y="70" width="600" height="600" viewBox="400 70 580 550" preserveAspectRatio="xMidYMid meet">
+                <image href="https://res.cloudinary.com/sogzqizm/image/upload/v1796137889/f5-scene-05.webp" width="2048" height="682" filter="url(#riyue-ink-alpha)"/>
+              </svg>
+              <svg x="70" y="720" width="660" height="690" viewBox="980 20 650 660" preserveAspectRatio="xMidYMid meet">
+                <image href="https://res.cloudinary.com/sogzqizm/image/upload/v1796137889/f5-scene-05.webp" width="2048" height="682" filter="url(#riyue-ink-alpha)"/>
+              </svg>
+            </svg>
+          </g>
+        </mask>
+      </defs>
+      <rect class="riyue-night" width="100%" height="100%" mask="url(#riyue-knockout)"/>
+    </svg>
+    <a class="riyue-intro-cue" href="#heaven"><span>向下 · 入日月</span><svg viewBox="0 0 16 32" aria-hidden="true"><path d="M8 1v28m-5-5 5 5 5-5"/></svg></a>
+  </div>
+</section>
+
+<section class="riyue-content" aria-label="第五境日月正文">
 <nav class="realm-route" aria-label="日月境内导航">
   <span class="realm-route-name">日月</span>
   <ol>
@@ -198,6 +234,7 @@
     </div>
   </form>
 </section>
+</section><!-- .riyue-content -->
 </main>
 
 </body>

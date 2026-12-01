@@ -12,3 +12,113 @@ body.realm-encounter .en-story .trace-reveal p{padding-top:24px}
 @supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){body.realm-encounter .en-story details{view-timeline-name:--en-step}body.realm-encounter .en-story .trace-reveal{animation:en-unveil linear both;animation-timeline:--en-step;animation-range:entry 5% cover 30%}@keyframes en-unveil{from{opacity:.25;translate:16px 24px}to{opacity:1;translate:0 0}}}}
 @media(max-width:700px){body.realm-encounter .en-story{display:block;padding:40px 6vw}body.realm-encounter .en-story>header{position:relative;top:auto;margin-bottom:24px}body.realm-encounter .en-story .encounter-trace-steps>details{min-height:0;padding-block:28px 42px}body.realm-encounter .en-story .trace-reveal img{height:34svh}}
 @media(prefers-reduced-motion:reduce){body.realm-encounter .en-story .trace-reveal{animation:none}body.realm-encounter .en-story .trace-reveal img{transition:none}}
+
+/* Remote scenery GIFs: retain the original layout coordinates and image-box ratios.
+   contain preserves each supplied GIF's own proportions without stretching/cropping. */
+/* Keep both hero layers inside one square stage, including narrow phones.
+   The original transparent artwork is used until the repaired GIF is uploaded. */
+body.realm-encounter .reference-hero .reference-hero-art {
+  position:relative; isolation:isolate; width:100%; max-width:720px;
+  height:auto; min-height:0; aspect-ratio:1; padding:0; margin:0;
+}
+body.realm-encounter .reference-hero-art .encounter-decoration-frame {
+  left:auto; right:3%; top:2%; bottom:auto; width:78%; height:90%;
+  aspect-ratio:auto; z-index:1;
+}
+body.realm-encounter .reference-hero-art .encounter-rock-decoration {
+  width:100%; height:100%; aspect-ratio:auto; object-fit:contain;
+  object-position:right bottom;
+}
+body.realm-encounter .reference-hero-art > .encounter-hero-figures {
+  position:absolute; left:1%; right:auto; top:auto; bottom:0;
+  width:80%; height:74%; max-height:none; margin:0; z-index:2;
+  object-fit:contain; object-position:left bottom;
+}
+body.realm-encounter .f1-editorial__birds.f1-scenery-gif { aspect-ratio:1060 / 1307; }
+body.realm-encounter .f1-scene-main.f1-scenery-gif { aspect-ratio:1054 / 1484; }
+body.realm-encounter :is(.encounter-cloud-band,.encounter-cloud-tail,.f1-birds-clouds,.f1-scene-clouds) {
+  pointer-events:none; overflow-x:clip; overflow-y:visible;
+  view-timeline-name:--f1-clouds; view-timeline-axis:block;
+}
+body.realm-encounter .f1-converge { --cloud-from:-24vw; --cloud-to:9vw; }
+body.realm-encounter :is(.encounter-cloud-middle,.f1-birds-cloud-back,.f1-birds-cloud-tail,.f1-scene-cloud-04,.f1-scene-cloud-05),
+body.realm-encounter .encounter-cloud-tail .f1-converge { --cloud-from:24vw; --cloud-to:-11vw; }
+body.realm-encounter .encounter-cloud-upper { --cloud-from:20vw; --cloud-to:-9vw; }
+
+/* A visible base state is retained when scroll timelines are unavailable. */
+@supports (animation-timeline:view()) {
+  @media (prefers-reduced-motion:no-preference) {
+    body.realm-encounter :is(.encounter-cloud-band,.encounter-cloud-tail,.f1-birds-clouds,.f1-scene-clouds) .f1-converge {
+      animation:f1-cloud-gather 1s linear both;
+      animation-timeline:--f1-clouds;
+      animation-range:entry 0% cover 60%;
+    }
+    body.realm-encounter :is(.reference-hero-copy,.f1-rail-heading,.repair-heading) {
+      animation:f1-story-arrive 1s ease-out both;
+      animation-timeline:view(); animation-range:entry 0% entry 90%;
+    }
+
+  }
+}
+@keyframes f1-cloud-gather {
+  from { translate:var(--cloud-from) 24px; opacity:.4; }
+  to { translate:var(--cloud-to) -14px; opacity:1; }
+}
+@keyframes f1-story-arrive { from { opacity:.5; translate:0 18px; } to { opacity:1; translate:0 0; } }
+
+@supports not (animation-timeline:view()) {
+  @media (prefers-reduced-motion:no-preference) {
+    body.realm-encounter :is(.encounter-cloud-band,.encounter-cloud-tail,.f1-birds-clouds,.f1-scene-clouds) .f1-converge {
+      animation:f1-cloud-rest 12s ease-in-out infinite alternate;
+    }
+  }
+}
+@keyframes f1-cloud-rest { from { translate:var(--cloud-from) 16px; } to { translate:var(--cloud-to) -8px; } }
+
+/* Native focus, anchors and disclosures keep keyboard and touch access. */
+body.realm-encounter :is(.f1-slide-links a,.f1-gallery-rail a,.folio-begin) {
+  transition:color .25s,background-color .25s,box-shadow .25s;
+}
+body.realm-encounter :is(.f1-slide-links a,.f1-gallery-rail a):is(:hover,:focus-visible) {
+  color:#602d18; background:#f6dfab24; box-shadow:inset 0 -2px #9b713e;
+}
+body.realm-encounter .f1-reading-sequence > .folio:has(h2:target) {
+  box-shadow:inset 3px 0 #9b713e; background:#f6dfab12;
+}
+body.realm-encounter .f1-gallery-rail a:active { opacity:.78; }
+body.realm-encounter:has(.f1-reading-stage :target) .realm-route a[href="#encounter-location"],
+body.realm-encounter:has(#encounter:target) .realm-route a[href="#encounter"],
+body.realm-encounter:has(#encounter-repair:target) .realm-route a[href="#encounter-repair"] {
+  color:#713f23; box-shadow:inset 0 -2px #9b713e;
+}
+
+/* Remove only this reader's sticky progress rule, which crossed the text. */
+body.realm-encounter .reference-journey .coda-reading-panel.vscroll-panel::before {
+  content:none; display:none; animation:none;
+}
+body.realm-encounter .coda-reading-panel.vscroll-panel { padding-top:22px; }
+
+/* Enhance selection and success feedback without changing the repair state machine. */
+body.realm-encounter .f1-repair-status { font-size:14px; line-height:1.8; min-height:1.8em; margin:0 0 16px; color:var(--repair-gold); }
+body.realm-encounter .f1-repair-status :is(.f1-repair-partial,.f1-repair-done) { display:none; }
+body.realm-encounter .repair-encounter:has(.repair-seat:checked) .f1-repair-start { display:none; }
+body.realm-encounter .repair-encounter:has(.repair-seat:checked) .f1-repair-partial { display:inline; }
+body.realm-encounter .repair-encounter:has(#seat-envoys:checked):has(#seat-xinzhui:checked) .f1-repair-partial { display:none; }
+body.realm-encounter .repair-encounter:has(#seat-envoys:checked):has(#seat-xinzhui:checked) .f1-repair-done { display:inline; }
+body.realm-encounter .repair-switch { transition:box-shadow .3s,translate .3s; }
+body.realm-encounter .repair-switch:has(input:checked) { box-shadow:0 0 0 2px #d6b87955; translate:0 -2px; }
+body.realm-encounter .repair-encounter:has(#select-envoys:checked) .repair-person-slot:has(#seat-envoys:not(:checked)),
+body.realm-encounter .repair-encounter:has(#select-xinzhui:checked) .repair-person-slot:has(#seat-xinzhui:not(:checked)) {
+  outline:1px solid #e4be82; outline-offset:3px; background:#e4be8214;
+}
+@media (max-width:800px) {
+  body.realm-encounter .f1-converge { --cloud-from:-22vw; --cloud-to:8vw; }
+  body.realm-encounter .f1-converge:is(.encounter-cloud-upper,.encounter-cloud-middle,.f1-birds-cloud-back,.f1-birds-cloud-tail,.f1-scene-cloud-04,.f1-scene-cloud-05),
+  body.realm-encounter .encounter-cloud-tail .f1-converge { --cloud-from:22vw; --cloud-to:-10vw; }
+}
+@media (prefers-reduced-motion:reduce) {
+  body.realm-encounter :is(.f1-converge,.f1-scenery-gif,.reference-hero-copy,.f1-rail-heading,.repair-heading) {
+    animation:none!important; translate:none!important; opacity:1;
+  }
+  body.realm-encounter .repair-switch { transition:none; translate:none; }
+}
