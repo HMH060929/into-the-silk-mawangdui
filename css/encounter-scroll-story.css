@@ -34,8 +34,8 @@ body.realm-encounter .reference-hero-art > .encounter-hero-figures {
   width:80%; height:74%; max-height:none; margin:0; z-index:2;
   object-fit:contain; object-position:left bottom;
 }
-body.realm-encounter .f1-editorial__birds.f1-scenery-gif { aspect-ratio:1060 / 1307; }
-body.realm-encounter .f1-scene-main.f1-scenery-gif { aspect-ratio:1054 / 1484; }
+body.realm-encounter .f1-editorial__birds.f1-scenery-transparent { aspect-ratio:1060 / 1307; }
+body.realm-encounter .f1-scene-main.f1-scenery-transparent { aspect-ratio:1054 / 1484; }
 body.realm-encounter :is(.encounter-cloud-band,.encounter-cloud-tail,.f1-birds-clouds,.f1-scene-clouds) {
   pointer-events:none; overflow-x:clip; overflow-y:visible;
   view-timeline-name:--f1-clouds; view-timeline-axis:block;
@@ -121,4 +121,49 @@ body.realm-encounter .repair-encounter:has(#select-xinzhui:checked) .repair-pers
     animation:none!important; translate:none!important; opacity:1;
   }
   body.realm-encounter .repair-switch { transition:none; translate:none; }
+}
+
+/* Full-bleed clouds: overscan includes the source alpha margins and the full
+   scroll travel, so neither edge detaches while the clouds converge. */
+body.realm-encounter .reference-hero > .encounter-cloud-band {
+  grid-column:1 / -1; grid-row:2; width:calc(100% + 16vw);
+  margin-inline:-8vw; height:clamp(130px,26vw,380px);
+  overflow:clip; max-width:none;
+}
+body.realm-encounter .encounter-cloud-band > .encounter-cloud-tail {
+  position:absolute; inset:0; width:100%; height:100%; margin:0;
+  overflow:visible; view-timeline-name:none;
+}
+body.realm-encounter :is(.encounter-cloud-band,.f1-birds-clouds,.f1-scene-clouds) {
+  overflow:clip; background:transparent;
+  mask-image:linear-gradient(to bottom,transparent,#000 14%,#000 82%,transparent);
+}
+body.realm-encounter :is(.encounter-cloud-band,.f1-birds-clouds,.f1-scene-clouds) .f1-converge {
+  position:absolute; width:148vw; max-width:none; height:auto;
+  left:-24vw; right:auto; object-fit:contain; mask-image:none;
+  --cloud-from:-12vw; --cloud-to:0vw;
+}
+body.realm-encounter :is(.encounter-cloud-band,.f1-birds-clouds,.f1-scene-clouds)
+  .f1-converge:is(.encounter-cloud-middle,.f1-birds-cloud-back,.f1-birds-cloud-tail,.f1-scene-cloud-04,.f1-scene-cloud-05) {
+  --cloud-from:12vw; --cloud-to:0vw;
+}
+body.realm-encounter .encounter-cloud-band .encounter-cloud-upper { top:-30%; bottom:auto; }
+body.realm-encounter .encounter-cloud-band .encounter-cloud-middle { top:28%; bottom:auto; }
+body.realm-encounter .encounter-cloud-band .encounter-cloud-tail .f1-converge {
+  top:4%; bottom:auto; --cloud-from:12vw; --cloud-to:0vw;
+}
+body.realm-encounter .f1-birds-clouds .f1-birds-cloud-main { top:-12%; }
+body.realm-encounter .f1-birds-clouds .f1-birds-cloud-back { top:8%; }
+body.realm-encounter .f1-birds-clouds .f1-birds-cloud-low { top:50%; }
+body.realm-encounter .f1-birds-clouds .f1-birds-cloud-tail { top:70%; }
+body.realm-encounter .f1-scene-clouds .f1-scene-cloud-01 { top:-12%; }
+body.realm-encounter .f1-scene-clouds .f1-scene-cloud-02 { top:5%; }
+body.realm-encounter .f1-scene-clouds .f1-scene-cloud-03 { top:35%; }
+body.realm-encounter .f1-scene-clouds .f1-scene-cloud-04 { top:53%; }
+body.realm-encounter .f1-scene-clouds .f1-scene-cloud-05 { top:72%; }
+@media(max-width:800px) {
+  body.realm-encounter .reference-hero > .encounter-cloud-band {
+    width:calc(100% + 14vw); margin-inline:-7vw;
+    height:clamp(130px,32vw,230px);
+  }
 }
