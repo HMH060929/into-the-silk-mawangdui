@@ -63,13 +63,15 @@
 </nav>
 
 <div class="reference-journey reference-gate">
-<!-- 天门新增场景 URL 集中区：上传 Cloudinary 后，只替换下面三处 href。
+<!-- 天门新增场景 URL 集中区：上传 Cloudinary 后，只替换下面五处 href。
      当前为 Live Server 相对预览路径；incoming 是上传暂存目录，正式发布前须换成真实 CDN URL。 -->
 <svg class="gate-scene-library" width="0" height="0" aria-hidden="true" focusable="false">
   <defs>
     <image id="gate-scene-mountain-source" data-cloudinary-pending="heaven-gate-mountain.webp" href="../../cloudinary-upload/incoming/heaven-gate-mountain.webp" width="1254" height="1254"/>
     <image id="gate-scene-boundary-source" data-cloudinary-pending="heaven-lower-boundary-painting.webp" href="../../cloudinary-upload/incoming/heaven-lower-boundary-painting.webp" width="525" height="1518"/>
     <image id="gate-scene-relief-source" data-cloudinary-pending="heaven-dragon-cloud-relief.webp" href="../../cloudinary-upload/incoming/heaven-dragon-cloud-relief.webp" width="1254" height="1254"/>
+    <image id="gate-scene-landscape-source" data-cloudinary-pending="heaven-gate-landscape.webp" href="../../cloudinary-upload/incoming/heaven-gate-landscape.webp" width="1448" height="1086"/>
+    <image id="gate-scene-pattern-source" data-cloudinary-pending="heaven-rider-pattern.webp" href="../../cloudinary-upload/incoming/heaven-rider-pattern.webp" width="1024" height="1536"/>
   </defs>
 </svg>
 <section class="reference-hero gate-opening" id="gate" aria-labelledby="gate-title">
@@ -112,6 +114,9 @@
         <p>天门在帛画上方展开处，左右门阙围出通道，附近有守门者、龙与乘龙者。沿画面向上时，这里正好把下方狭长的人间与更开阔的天界接起来。</p>
         <p class="explore-note"><a href="https://www.dpm.org.cn/paints/talk/249085.html">故宫博物院｜帛画的构图与场景</a></p>
       </div></section><div class="realm-reading-panel vscroll-panel" tabindex="0" role="region" aria-label="随页面滚动的图像细读">
+<figure class="gate-scene gate-scene--transition gate-scene--landscape" aria-label="树木山水，进入天门原画之前的完整场景">
+  <svg viewBox="0 0 1448 1086" width="1448" height="1086" role="img" aria-label="树木山水场景" preserveAspectRatio="xMidYMid meet"><use href="#gate-scene-landscape-source"/></svg>
+</figure>
 <section class="folio folio-image-right folio-panorama" aria-labelledby="gate-crop"><div class="folio-art"><figure >
         <img  src="https://res.cloudinary.com/sogzqizm/image/upload/v1796137900/f4-detail-01.webp" width="713" height="353" alt="天门原画局部" loading="lazy" decoding="async">
       </figure></div><div class="folio-copy"><span class="folio-number">02</span>
@@ -150,6 +155,9 @@
         <h2 id="gate-object-5">右侧乘龙者</h2>
         <p>与左侧对照，看看骑乘者的身体和龙身分别指向哪里。两侧相互响应，而中间保持开阔，目光得以继续移向日月。</p>
       </div></section>
+<figure class="gate-scene gate-scene--transition gate-scene--pattern" aria-label="乘龙者之后延展的金灰色帛画纹样">
+  <svg viewBox="0 0 1024 1536" width="1024" height="1536" role="img" aria-label="纵向古画纹样" preserveAspectRatio="xMidYMid meet"><use href="#gate-scene-pattern-source"/></svg>
+</figure>
 <section class="folio folio-image-right" aria-labelledby="gate-reading-1"><div class="folio-art"><figure >
         <img  src="https://res.cloudinary.com/sogzqizm/image/upload/v1796137915/f3-scene-02.webp" alt="向中央盘曲的双龙" loading="lazy" decoding="async">
         <img  src="https://res.cloudinary.com/sogzqizm/image/upload/v1796137910/f4-cloud-01.webp" alt="" loading="lazy" decoding="async">
@@ -231,5 +239,6 @@
 </section>
 </main>
 
+<script src="gate-scenes.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,30 @@
+{
+  "assets": [
+    {
+      "file": "heaven-gate-landscape.webp",
+      "width": 1448,
+      "height": 1086,
+      "bytes": 1323548,
+      "alpha": [
+        0,
+        255
+      ],
+      "rgba_equal": true,
+      "source": "D:\\桌面C\\交互课程\\汉梦\\into-the-silk-mawangdui\\assets\\wheel\\场景素材\\ChatGPT Image 2026年12月1日 15_56_16-2.png"
+    },
+    {
+      "file": "heaven-rider-pattern.webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2516850,
+      "alpha": [
+        0,
+        252
+      ],
+      "rgba_equal": true,
+      "source": "D:\\桌面C\\交互课程\\汉梦\\into-the-silk-mawangdui\\assets\\wheel\\场景素材\\ChatGPT 图像 2026年12月2日 03_01_56-4.png"
+    }
+  ],
+  "cloudinary_url_status": "pending_user_upload",
+  "scroll_bottom": "NOT_FOUND: no unique figure 8 reference supplied"
+}

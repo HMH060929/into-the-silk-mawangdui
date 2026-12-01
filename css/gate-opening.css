@@ -115,7 +115,32 @@ body.realm-gate .gate-scene > svg {
   display: block; position: static; width: 100%; height: auto; max-width: none;
   background: none; filter: none;
 }
-body.realm-gate .gate-scene--boundary { width: min(94%,440px); margin-block: 32px 48px; }
+body.realm-gate .gate-scene--boundary { width: 100%; max-width: none; margin: 32px 0 48px; }
+/* Full-width interludes retain their intrinsic canvas and alpha; no cover cropping. */
+body.realm-gate .gate-scene--mountain {
+  width: 100%; max-width: none; margin: 24px 0 clamp(-180px,-18vw,-64px);
+  z-index: 0; pointer-events: none;
+}
+body.realm-gate .gate-scene--mountain + .folio-preface {
+  position: relative; z-index: 1; padding-top: 0;
+}
+body.realm-gate .gate-scene--mountain + .folio-preface p:first-child {
+  text-shadow: 0 1px 3px #e5d6b9, 0 0 10px #e5d6b9;
+}
+body.realm-gate .gate-scene--transition {
+  width: var(--gate-scene-width,100vw); max-width: none; margin: 36px 0 48px;
+  margin-left: var(--gate-scene-offset,-49.35vw); z-index: 2; pointer-events: none;
+}
+/* The sticky reading key returns after each full-width scene has passed it. */
+body.realm-gate .rs-story--gate > .folio-map.gate-scene-crossing {
+  visibility: hidden; pointer-events: none;
+}
+@media (min-width:701px) and (max-width:1000px) {
+  body.realm-gate .gate-scene--transition { margin-left: var(--gate-scene-offset,-47.7vw); }
+}
+@media (max-width:700px) {
+  body.realm-gate .gate-scene--transition { margin-left: var(--gate-scene-offset,-5vw); }
+}
 body.realm-gate .gate-scene--relief { width: min(100%,1120px); margin-bottom: 16px; }
 body.realm-gate .reference-gate .coda :is(.coda-q,.coda-p) { color: var(--surface-ink); }
 body.realm-gate .reference-gate .coda-reading strong { color: var(--surface-accent); }
