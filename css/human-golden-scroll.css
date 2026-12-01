@@ -15,13 +15,13 @@ body.realm-human .f2-golden-right{width:var(--f2-right-width);aspect-ratio:409/3
 body.realm-human .f2-golden-left{width:var(--f2-left-width);aspect-ratio:446/324;left:var(--f2-left-x);bottom:var(--f2-left-y);z-index:2}
 body.realm-human .f2-golden-hint{display:none;position:absolute;left:4%;top:4%;margin:0;font:400 12px/1.8 var(--ex-font-ui,sans-serif);letter-spacing:.16em;color:inherit;pointer-events:none}
 @supports(animation-timeline:view()) and (view-timeline-name:--f2-sequence){
- @media(min-width:801px) and (prefers-reduced-motion:no-preference){
+ @media(prefers-reduced-motion:no-preference){
   body.realm-human .f2-golden-scroll{height:380svh;view-timeline-name:--f2-sequence;view-timeline-axis:block;view-timeline-inset:var(--f2-top) 0}
   body.realm-human .f2-golden-stage{position:sticky;top:var(--f2-top);min-height:0}
-  body.realm-human .f2-golden-art{animation:f2-camera-pan linear both;animation-timeline:--f2-sequence;animation-range:contain 0% contain 100%}
-  body.realm-human .f2-golden-right{animation:f2-right-first linear both;animation-timeline:--f2-sequence;animation-range:contain 0% contain 100%}
-  body.realm-human .f2-golden-left{animation:f2-left-later linear both;animation-timeline:--f2-sequence;animation-range:contain 0% contain 100%}
-  body.realm-human .f2-golden-hint{display:block;animation:f2-hint linear both;animation-timeline:--f2-sequence;animation-range:contain 0% contain 100%}
+  body.realm-human .f2-golden-art{animation:f2-camera-pan linear both;animation-timeline:--f2-sequence;animation-range:contain 0% contain calc(100% - max(0px, var(--f2-height) - 100svh + var(--f2-top)))}
+  body.realm-human .f2-golden-right{animation:f2-right-first linear both;animation-timeline:--f2-sequence;animation-range:contain 0% contain calc(100% - max(0px, var(--f2-height) - 100svh + var(--f2-top)))}
+  body.realm-human .f2-golden-left{animation:f2-left-later linear both;animation-timeline:--f2-sequence;animation-range:contain 0% contain calc(100% - max(0px, var(--f2-height) - 100svh + var(--f2-top)))}
+  body.realm-human .f2-golden-hint{display:block;animation:f2-hint linear both;animation-timeline:--f2-sequence;animation-range:contain 0% contain calc(100% - max(0px, var(--f2-height) - 100svh + var(--f2-top)))}
  }
 }
 /* The established right scene counter-pans during the camera move, so its size and screen position stay fixed. */
@@ -39,7 +39,7 @@ body.realm-human .f2-golden-hint{display:none;position:absolute;left:4%;top:4%;m
  85%,100%{opacity:1;transform:translateX(0)}
 }
 @keyframes f2-hint{0%,35%{opacity:.8}50%,100%{opacity:0}}
-/* A normal vertical composition on phones/tablets: independently sized boxes, no sticky scroll trap. */
+/* Keep the approved phone/tablet composition. The same timeline now runs at every width. */
 @media(max-width:800px){
  body.realm-human .f2-golden-scroll{--f2-right-width:90vw;--f2-left-width:94vw;--f2-right-x:0%;--f2-right-y:12px;--f2-left-x:0%;--f2-left-y:16px;--f2-height:calc(90vw * 399 / 409 + 94vw * 324 / 446 + 64px)}
  body.realm-human .f2-golden-stage{height:var(--f2-height);min-height:0}

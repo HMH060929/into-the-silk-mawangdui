@@ -1,0 +1,14 @@
+/* Encounter: keep native disclosure and the separate horizontal portrait index. */
+body.realm-encounter .en-story{--en-core:#F6E6B8;--en-halo:#E7C579;--en-soft:rgba(212,165,83,.38);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:start;gap:7vw;padding:60px 6vw;background:none}
+body.realm-encounter .en-story>header{position:sticky;top:160px;align-self:start;text-align:left;margin:0;max-width:none}
+body.realm-encounter .en-story .en-anchor{margin:28px 0 0}
+body.realm-encounter .en-story .en-anchor img{width:100%;height:min(48svh,460px);object-fit:contain}
+body.realm-encounter .en-story .encounter-trace-steps{height:auto;max-height:none;overflow:visible;min-width:0;margin:0;width:100%}
+body.realm-encounter .en-story .encounter-trace-steps>details{min-height:65svh;margin:0;padding:28px 0 50px;border-top:1px solid #b69b6959}
+body.realm-encounter .en-story .trace-reveal{animation:none}
+body.realm-encounter .en-story .trace-reveal img{height:clamp(220px,36svh,350px);animation:none;filter:drop-shadow(0 0 1px var(--en-core)) drop-shadow(0 0 7px var(--en-halo)) drop-shadow(0 0 18px var(--en-soft));transition:filter .7s ease}
+body.realm-encounter .en-story details:is(:hover,:focus-within) .trace-reveal img{filter:drop-shadow(0 0 2px var(--en-core)) drop-shadow(0 0 11px var(--en-halo)) drop-shadow(0 0 25px var(--en-soft))}
+body.realm-encounter .en-story .trace-reveal p{padding-top:24px}
+@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){body.realm-encounter .en-story details{view-timeline-name:--en-step}body.realm-encounter .en-story .trace-reveal{animation:en-unveil linear both;animation-timeline:--en-step;animation-range:entry 5% cover 30%}@keyframes en-unveil{from{opacity:.25;translate:16px 24px}to{opacity:1;translate:0 0}}}}
+@media(max-width:700px){body.realm-encounter .en-story{display:block;padding:40px 6vw}body.realm-encounter .en-story>header{position:relative;top:auto;margin-bottom:24px}body.realm-encounter .en-story .encounter-trace-steps>details{min-height:0;padding-block:28px 42px}body.realm-encounter .en-story .trace-reveal img{height:34svh}}
+@media(prefers-reduced-motion:reduce){body.realm-encounter .en-story .trace-reveal{animation:none}body.realm-encounter .en-story .trace-reveal img{transition:none}}

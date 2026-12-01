@@ -1,0 +1,32 @@
+/* Existing decode detail galleries: native page-scroll chapters, not a nested reader. */
+body.decode-scenery .dss-story{--dss-core:#F6E6B8;--dss-halo:#E7C579;--dss-soft:rgba(212,165,83,.38);--dss-point:#FFFDF6;--dss-ring:rgba(246,229,196,.88);background:none;box-shadow:none;padding:64px 0 40px;scroll-margin-top:100px}
+body.decode-scenery .dss-story .vertical-composite{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:7vw;align-items:start;margin:32px 0}
+body.decode-scenery .dss-story .vertical-subject{position:sticky;top:110px;align-self:start;min-width:0;margin:0}
+body.decode-scenery .dss-story .vertical-reference-image{display:block;width:100%;height:calc(100svh - 190px);max-height:660px;object-fit:contain;filter:drop-shadow(0 0 1px var(--dss-core)) drop-shadow(0 0 7px var(--dss-halo)) drop-shadow(0 0 18px var(--dss-soft));transition:filter .7s ease}
+body.decode-scenery .dss-story .vertical-subject:hover .vertical-reference-image,body.decode-scenery .dss-story:focus-within .vertical-reference-image{filter:drop-shadow(0 0 2px var(--dss-core)) drop-shadow(0 0 11px var(--dss-halo)) drop-shadow(0 0 25px var(--dss-soft))}
+body.decode-scenery .dss-story .detail-circles{display:block;height:auto;min-height:0;max-height:none;overflow:visible;scrollbar-gutter:auto;padding:0;background:none;box-shadow:none;min-width:0}
+body.decode-scenery .dss-story .detail-circles>details{min-height:calc(100svh - 130px);max-width:none;margin:0;padding:60px 0 64px;border:0;background:none;scroll-margin-top:110px}
+body.decode-scenery .dss-story .detail-circles summary{text-align:left;display:block;color:inherit;cursor:pointer}
+body.decode-scenery .dss-story .detail-circle{width:clamp(150px,19vw,260px);margin:0 0 30px;border-color:var(--dss-ring);background:none;box-shadow:none!important;filter:none}
+body.decode-scenery .dss-story .detail-circle svg{filter:none}
+body.decode-scenery .dss-story .detail-circle svg image{filter:drop-shadow(0 0 1px var(--dss-core)) drop-shadow(0 0 7px var(--dss-halo)) drop-shadow(0 0 18px var(--dss-soft));transition:filter .7s ease}
+body.decode-scenery .dss-story details:hover .detail-circle svg image,body.decode-scenery .dss-story details:focus-within .detail-circle svg image{filter:drop-shadow(0 0 2px var(--dss-core)) drop-shadow(0 0 11px var(--dss-halo)) drop-shadow(0 0 25px var(--dss-soft))}
+body.decode-scenery .dss-story .detail-circles summary>span:last-child{font-size:clamp(22px,2.2vw,30px);line-height:1.5}
+body.decode-scenery .dss-story .detail-circles details>p{margin-top:24px;max-width:29em;line-height:1.95}
+body.decode-scenery .dss-story .detail-circles summary:focus-visible{outline:1px dashed var(--dss-ring);outline-offset:8px}
+/* A gate is read from its threshold: subject on the right; details approach from left. */
+body.decode-scenery .dss-twin-gates .vertical-subject{grid-column:2;grid-row:1}
+body.decode-scenery .dss-twin-gates .detail-circles{grid-column:1;grid-row:1}
+/* The tall sun composition keeps its vertical axis; figures alternate their sight lines. */
+body.decode-scenery .dss-sun-bird .vertical-composite{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
+body.decode-scenery .dss-identify-xinzhui .detail-circles>details:nth-child(even){padding-left:12%}
+body.decode-scenery .dss-giant-hands .detail-circles>details:nth-child(3){padding-left:8%}
+@supports(animation-timeline:view()){
+ @media(prefers-reduced-motion:no-preference){
+  body.decode-scenery .dss-story .detail-circles>details{animation:dss-arrive linear both;animation-timeline:view();animation-range:entry 5% cover 32%}
+  @keyframes dss-arrive{from{opacity:.2;translate:0 26px}to{opacity:1;translate:0 0}}
+ }
+}
+@media(min-width:701px) and (max-width:1000px){body.decode-scenery .dss-story .vertical-composite{gap:4vw}body.decode-scenery .dss-story .detail-circles>details{padding-top:35px}body.decode-scenery .dss-story .detail-circle{width:165px}}
+@media(max-width:700px){body.decode-scenery .dss-story .vertical-composite{display:block}body.decode-scenery .dss-story .vertical-subject{position:relative;top:auto;margin-bottom:38px}body.decode-scenery .dss-story .vertical-reference-image{height:46svh;max-height:400px}body.decode-scenery .dss-story .detail-circles>details{min-height:0;padding:28px 0 55px}body.decode-scenery .dss-story .detail-circle{width:190px}body.decode-scenery .dss-story .detail-circles>details:nth-child(even){padding-left:0}}
+@media(prefers-reduced-motion:reduce){body.decode-scenery .dss-story .detail-circles>details{animation:none;opacity:1;translate:none}body.decode-scenery .dss-story .vertical-reference-image{transition:none}}

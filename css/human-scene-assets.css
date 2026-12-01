@@ -1,0 +1,14 @@
+/* Only the second realm: decorative clouds and two full-width scene inserts. */
+body.realm-human #human>.reference-hero-art{position:relative;isolation:isolate}
+body.realm-human #human>.reference-hero-art>img:not(.f2-cloud){position:relative;z-index:2}
+body.realm-human #human>.reference-hero-art>.f2-cloud{position:absolute;display:block;height:auto;max-width:none;object-fit:contain;z-index:1;pointer-events:none;opacity:.88;filter:none}
+body.realm-human #human>.reference-hero-art>.f2-cloud-upper{width:43%;left:-22%;top:-14%}
+body.realm-human #human>.reference-hero-art>.f2-cloud-middle{width:31%;left:-18%;top:48%}
+/* These figures are siblings of the constrained text sections, not children of them. */
+body.realm-human .reference-human>.f2-full-scene{display:block;width:100%;max-width:none;margin:28px 0;padding:0;overflow:visible}
+body.realm-human .reference-human>.f2-full-scene>img{display:block;width:100%;max-width:none;height:auto;object-fit:contain;margin:0;padding:0;filter:none}
+@media(max-width:800px){
+ body.realm-human #human>.reference-hero-art>.f2-cloud-upper{width:46%;left:-15%;top:-15%}
+ body.realm-human #human>.reference-hero-art>.f2-cloud-middle{width:32%;left:-10%;top:53%}
+ body.realm-human .reference-human>.f2-full-scene{margin-block:22px}
+}

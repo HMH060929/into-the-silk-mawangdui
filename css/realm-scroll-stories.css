@@ -1,0 +1,33 @@
+/* Existing underground/gate readings only: retain every image and explanation. */
+.reference-journey .rs-story{--rs-core:#F6E6B8;--rs-halo:#E7C579;--rs-soft:rgba(212,165,83,.38);display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:start;gap:7vw;overflow:visible}
+.reference-journey .rs-story>.folio-map{position:sticky;top:150px;align-self:start;max-height:calc(100svh - 165px);overflow:auto;scrollbar-width:thin}
+.reference-journey .rs-story>.folio-map .folio-art{height:42svh;min-height:0}
+.reference-journey .rs-story>.folio-map .folio-copy{padding:18px 0 0!important}
+.reference-journey .rs-story>.folio-map .folio-copy p{font-size:14px;line-height:1.8}
+.reference-journey .rs-story>.folio-map .folio-copy h2{font-size:28px;margin:6px 0 12px}
+.reference-journey .rs-story>.realm-reading-panel{height:auto;min-height:0;overflow:visible;padding:0;scrollbar-gutter:auto;background:none;box-shadow:none}
+.reference-journey .rs-story>.realm-reading-panel::before{display:none}
+.reference-journey .rs-story>.realm-reading-panel>.folio{position:relative;display:flex;flex-direction:column;justify-content:center;min-height:calc(100svh - 140px);padding:45px 0 60px;margin:0;gap:26px;scroll-margin-top:155px}
+.reference-journey .rs-story>.realm-reading-panel>.folio>.folio-copy{order:0;padding:0!important}
+.reference-journey .rs-story>.realm-reading-panel>.folio>.folio-art{order:1;height:35svh;min-height:180px;width:100%;padding:0;transform:none}
+.reference-journey .rs-story .folio-art figure{height:100%;width:100%;display:flex;justify-content:center;align-items:center;gap:12px;margin:0}
+.reference-journey .rs-story .folio-art figure>img{min-width:0;height:100%;width:100%;object-fit:contain}
+.reference-journey .rs-story .folio-art figure>img:not(:only-of-type){width:48%}
+.reference-journey .rs-story>.realm-reading-panel img[src*="/painting/"]{filter:drop-shadow(0 0 1px var(--rs-core)) drop-shadow(0 0 7px var(--rs-halo)) drop-shadow(0 0 18px var(--rs-soft));transition:filter .7s ease}
+.reference-journey .rs-story>.realm-reading-panel .folio:hover img[src*="/painting/"],.reference-journey .rs-story>.realm-reading-panel .folio:focus-within img[src*="/painting/"]{filter:drop-shadow(0 0 2px var(--rs-core)) drop-shadow(0 0 11px var(--rs-halo)) drop-shadow(0 0 25px var(--rs-soft))}
+/* The underground's reading path descends at left; the full painting anchors right. */
+.reference-journey .rs-story--underworld{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)}
+.reference-journey .rs-story--underworld>.folio-map{grid-column:2;grid-row:1}
+.reference-journey .rs-story--underworld>.realm-reading-panel{grid-column:1;grid-row:1}
+.reference-journey .rs-story--underworld>.realm-reading-panel>.folio{border-left:1px solid #e7c57938;padding-left:24px}
+/* Gates alternate facing directions within the reading column. */
+.reference-journey .rs-story--gate .folio[aria-labelledby="gate-object-1"] .folio-art{width:85%;align-self:flex-start}
+.reference-journey .rs-story--gate .folio[aria-labelledby="gate-object-2"] .folio-art{width:85%;align-self:flex-end}
+@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){
+ .reference-journey .rs-story>.realm-reading-panel>.folio{view-timeline-name:--rs-step;view-timeline-axis:block}
+ .reference-journey .rs-story>.realm-reading-panel>.folio>.folio-art,.reference-journey .rs-story>.realm-reading-panel>.folio>.folio-copy{animation:rs-reveal linear both;animation-timeline:--rs-step;animation-range:entry 5% cover 30%}
+ @keyframes rs-reveal{from{opacity:.2;translate:0 28px;scale:.97}to{opacity:1;translate:0 0;scale:1}}
+}}
+@media(min-width:701px) and (max-width:1000px){.reference-journey .rs-story{gap:4vw}.reference-journey .rs-story>.folio-map .folio-art{height:36svh}.reference-journey .rs-story>.realm-reading-panel>.folio>.folio-art{height:28svh}.reference-journey .rs-story .folio-copy h2{font-size:25px}}
+@media(max-width:700px){.reference-journey .rs-story{display:block}.reference-journey .rs-story>.folio-map{position:relative;top:auto;max-height:none;overflow:visible;margin-bottom:35px}.reference-journey .rs-story>.folio-map .folio-art{height:48svh}.reference-journey .rs-story>.realm-reading-panel>.folio{min-height:0;padding:35px 0 50px;gap:22px}.reference-journey .rs-story>.realm-reading-panel>.folio>.folio-art{height:32svh;min-height:190px}.reference-journey .rs-story--underworld>.realm-reading-panel>.folio{padding-left:16px}}
+@media(prefers-reduced-motion:reduce){.reference-journey .rs-story>.realm-reading-panel>.folio>.folio-art,.reference-journey .rs-story>.realm-reading-panel>.folio>.folio-copy{animation:none;opacity:1;translate:none;scale:none}.reference-journey .rs-story img{transition:none}}
