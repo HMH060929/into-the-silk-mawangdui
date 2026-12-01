@@ -1,0 +1,5 @@
+/* Measured gap correction only: 06 text -> 07 images in the ritual reader.
+   Preserve the image boxes, aspect ratios, typography and full section heights.
+   Responsive offset equals one third of the inter-section + contain-letterbox gap. */
+body.realm-human .realm-reading-panel [aria-labelledby="human-reading-2"] .folio-art>figure{translate:0 calc(-11.6667svh - 25.333px + 2.9207vw)}
+@media(max-width:900px){body.realm-human .realm-reading-panel [aria-labelledby="human-reading-2"] .folio-art>figure{translate:0 calc(-8svh - 18.667px + 5.169vw)}}

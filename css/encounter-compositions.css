@@ -4,17 +4,26 @@ body.realm-encounter .f1-editorial--birds{position:relative;isolation:isolate;di
 body.realm-encounter .f1-editorial--birds>img{display:block;height:auto;object-fit:contain;opacity:1;filter:none;transform:none;animation:none;flex:none}
 body.realm-encounter .f1-editorial__map{position:relative;width:clamp(210px,42vw,300px);max-width:calc(100% - 48px);margin:0 auto 24px;z-index:2}
 body.realm-encounter .f1-editorial__birds{position:relative;width:100%;max-width:100%;margin:0;z-index:2}
-body.realm-encounter .f1-editorial__cloud{position:relative;width:92%;max-width:100%;margin:-3% auto 0;z-index:3}
+/* Cropped-alpha 1-10: its visible left edge is within one CSS pixel of the page edge. */
+body.realm-encounter .f1-birds-clouds{position:relative;width:100%;height:clamp(170px,42vw,620px);margin-top:-3%;z-index:3}
+body.realm-encounter .f1-birds-clouds .f1-birds-cloud{position:absolute;display:block;left:var(--x);top:var(--y);width:var(--w);height:auto;max-width:none;object-fit:contain;opacity:1;filter:none;transform:none;animation:none;z-index:var(--z)}
+body.realm-encounter .f1-birds-cloud-main{--x:0%;--y:0%;--w:92%;--z:4}
+body.realm-encounter .f1-birds-cloud-back{--x:42%;--y:27%;--w:58%;--z:2}
+body.realm-encounter .f1-birds-cloud-low{--x:0%;--y:65%;--w:55%;--z:3}
+body.realm-encounter .f1-birds-cloud-tail{--x:56%;--y:82%;--w:44%;--z:3}
 body.realm-encounter .f1-editorial figcaption{padding:32px 7vw 0;text-align:left;color:inherit}
 body.realm-encounter .f1-editorial figcaption strong{display:block;font:400 clamp(24px,3vw,36px)/1.5 var(--ex-font-serif,serif);margin-bottom:12px}
 body.realm-encounter .f1-editorial figcaption small{display:block;font-size:12px;line-height:1.8;max-width:40rem}
 /* Main image occupies its own normal-flow row; clouds have their own coordinates. */
-body.realm-encounter .reference-journey .f1-scene-stage{position:relative;isolation:isolate;width:100%;max-width:none;margin:0;padding:0;overflow:visible}
-body.realm-encounter .f1-scene-stage .f1-scene-main{position:relative;display:block;width:100%;max-width:100%;height:auto;object-fit:contain;margin:0;z-index:2;opacity:1;filter:none;transform:none;animation:none}
+body.realm-encounter .reference-journey .f1-scene-stage{position:relative;isolation:isolate;width:100%;max-width:none;margin:0;padding:0;overflow-x:clip;overflow-y:visible}
+/* Preserve the original flow height: only the scene grows upward and to the right. */
+body.realm-encounter .f1-scene-main-frame{position:relative;width:100%;aspect-ratio:1054/1484}
+body.realm-encounter .f1-scene-stage .f1-scene-main{position:absolute;display:block;left:0;bottom:0;width:108%;max-width:none;height:auto;object-fit:contain;object-position:left bottom;margin:0;z-index:2;opacity:1;filter:none;transform:none;animation:none}
+@media(max-width:800px){body.realm-encounter .f1-scene-stage .f1-scene-main{width:115%;bottom:3vw}}
 body.realm-encounter .f1-scene-clouds{position:relative;width:100%;height:clamp(220px,52vw,680px);margin-top:-5%;z-index:3}
 body.realm-encounter .f1-scene-clouds .f1-scene-cloud{position:absolute;display:block;left:var(--x);top:var(--y);width:var(--w);height:auto;max-width:none;object-fit:contain;z-index:var(--z);opacity:1;filter:none;transform:none;animation:none}
 body.realm-encounter .f1-scene-cloud-01{--x:2%;--y:0%;--w:68%;--z:2}
-body.realm-encounter .f1-scene-cloud-02{--x:25%;--y:17%;--w:75%;--z:4}
+body.realm-encounter .f1-scene-cloud-02{--x:0%;--y:17%;--w:75%;--z:4}
 body.realm-encounter .f1-scene-cloud-03{--x:0%;--y:43%;--w:64%;--z:3}
 body.realm-encounter .f1-scene-cloud-04{--x:52%;--y:61%;--w:48%;--z:2}
 body.realm-encounter .f1-scene-cloud-05{--x:25%;--y:80%;--w:61%;--z:4}
