@@ -1,0 +1,36 @@
+/* Two editorial demonstrations only. Native document scrolling is the base. */
+.mn-story{--mn-core:#F6E6B8;--mn-halo:#E7C579;--mn-soft:rgba(212,165,83,.38);--mn-point:#FFFDF6;--mn-ring:rgba(246,229,196,.88);--mn-top:160px;position:relative;padding:64px 5vw 40px;scroll-margin-top:150px;background:none;color:inherit}
+.mn-story *{box-sizing:border-box}
+.mn-story .mn-heading{max-width:760px;margin:0 0 48px}
+.mn-story .mn-heading h2{margin:12px 0 20px}
+.mn-story .mn-eyebrow,.mn-story .mn-index{font:400 12px/1.8 var(--ex-font-ui,sans-serif);letter-spacing:.16em;opacity:.75}
+.mn-story .mn-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8vw;align-items:start}
+.mn-story .mn-anchor{position:sticky;top:var(--mn-top);align-self:start;min-width:0;margin:0;text-align:center}
+.mn-story .mn-anchor>svg{display:block;width:100%;height:calc(100svh - 250px);max-height:650px;overflow:hidden}
+.mn-story .mn-anchor figcaption{max-width:32em;margin:16px auto 0;font-size:13px;line-height:1.8;opacity:.8}
+.mn-story .mn-steps{min-width:0}
+.mn-story .mn-step{min-height:calc(100svh - 140px);padding:40px 0 64px;display:flex;flex-direction:column;justify-content:center;gap:24px;scroll-margin-top:160px;outline:none}
+.mn-story .mn-step:focus-visible{outline:1px dashed var(--mn-ring);outline-offset:12px}
+.mn-story .mn-copy h3{font-size:clamp(25px,2.5vw,38px);font-weight:400;line-height:1.45;margin:12px 0 20px}
+.mn-story .mn-copy p{max-width:33em}
+.mn-story .mn-detail{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;margin:0;min-height:160px}
+.mn-story .mn-detail>img,.mn-story .mn-detail>svg{display:block;width:100%;height:clamp(180px,30svh,320px);min-width:0;object-fit:contain;filter:drop-shadow(0 0 1px var(--mn-core)) drop-shadow(0 0 7px var(--mn-halo)) drop-shadow(0 0 18px var(--mn-soft));transition:filter .7s ease,transform .7s ease}
+.mn-story .mn-detail>:not(:only-child){width:48%}
+/* Crops of the original retain their painted ground; no rectangular glow. */
+.mn-story .mn-detail>svg{filter:none;max-height:190px}
+.mn-story .mn-step:hover .mn-detail>img,.mn-story .mn-step:focus-within .mn-detail>img{filter:drop-shadow(0 0 2px var(--mn-core)) drop-shadow(0 0 11px var(--mn-halo)) drop-shadow(0 0 25px var(--mn-soft))}
+.mn-story .mn-link{align-self:flex-start;min-height:44px;display:inline-flex;align-items:center;gap:12px;color:inherit;text-decoration:underline;text-underline-offset:6px}
+.mn-story--heaven .mn-layout{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
+.mn-story--heaven .mn-step:nth-child(even) .mn-detail{justify-content:flex-end;transform:translateX(-4%)}
+/* Enhancement only: unsupported browsers keep every image/text visible.
+   No timer-driven autoplay; progress comes from each article's viewport entry. */
+@supports (animation-timeline:view()) {
+ @media (prefers-reduced-motion:no-preference) {
+  .mn-story .mn-step{view-timeline-name:--mn-entry;view-timeline-axis:block}
+  .mn-story .mn-copy,.mn-story .mn-detail{animation:mn-arrive linear both;animation-timeline:--mn-entry;animation-range:entry 5% cover 30%}
+  @keyframes mn-arrive{from{opacity:.2;translate:0 28px;scale:.97}to{opacity:1;translate:0 0;scale:1}}
+ }
+}
+@media(min-width:701px) and (max-width:1000px){.mn-story .mn-layout{gap:5vw;grid-template-columns:minmax(0,.9fr) minmax(0,1fr)}.mn-story .mn-detail>img{height:250px}.mn-story .mn-copy h3{font-size:26px}}
+@media(max-width:700px){.mn-story{padding:40px 6vw 24px}.mn-story .mn-heading{margin-bottom:28px}.mn-story .mn-layout{display:block}.mn-story .mn-anchor{position:relative;top:auto;margin-bottom:36px}.mn-story .mn-anchor>svg{height:52svh;max-height:460px}.mn-story--heaven .mn-anchor>svg{height:auto;max-height:none}.mn-story .mn-step{min-height:0;padding:35px 0 55px;gap:22px}.mn-story .mn-detail>img{height:240px}.mn-story .mn-detail>svg{height:155px}.mn-story .mn-copy h3{font-size:26px}}
+@media(prefers-reduced-motion:reduce){.mn-story .mn-copy,.mn-story .mn-detail{animation:none;opacity:1;translate:none;scale:none}.mn-story .mn-detail>img{transition:none}}

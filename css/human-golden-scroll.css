@@ -1,23 +1,52 @@
-/* Second realm only: two transparent originals, one page-scroll timeline.
-   Base mode is a complete static composition; enhancement never needs script. */
-body.realm-human .f2-golden-scroll{--f2-top:calc(var(--ex-nav-height,72px) + 68px);position:relative;width:100%;margin:0;padding:0;background:none;border:0;box-shadow:none;isolation:isolate;scroll-margin-top:var(--f2-top)}
-body.realm-human .f2-golden-title{position:absolute;width:1px;height:1px;padding:0;margin:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-body.realm-human .f2-golden-stage{position:relative;display:grid;place-items:center;width:100%;min-height:300px;padding:36px 0;background:none;overflow:clip}
-body.realm-human .f2-golden-art{position:relative;width:min(100%,1180px,calc((100svh - var(--f2-top) - 80px)*1.65));aspect-ratio:1.65;margin:0;padding:0;isolation:isolate}
-body.realm-human .f2-golden-art>img{position:absolute;display:block;height:auto;max-width:none;object-fit:contain;opacity:1;filter:none;transform:none;transform-origin:center bottom;pointer-events:none}
-body.realm-human .f2-golden-art>.f2-golden-left{width:62%;left:-1%;bottom:5%;z-index:1}
-body.realm-human .f2-golden-art>.f2-golden-right{width:57%;right:-1%;bottom:2%;z-index:2}
-body.realm-human .f2-golden-hint{display:none;position:absolute;left:0;right:0;bottom:28px;margin:0;text-align:center;font:400 12px/1.8 var(--ex-font-ui,sans-serif);letter-spacing:.16em;color:inherit;opacity:.7;pointer-events:none}
-@supports(animation-timeline:view()) and (view-timeline-name:--f2-unroll){
- @media(prefers-reduced-motion:no-preference){
-  body.realm-human .f2-golden-scroll{height:270svh;min-height:1400px;view-timeline-name:--f2-unroll;view-timeline-axis:block;view-timeline-inset:var(--f2-top) 0}
-  body.realm-human .f2-golden-stage{position:sticky;top:var(--f2-top);height:calc(100svh - var(--f2-top));min-height:0;padding:0}
-  body.realm-human .f2-golden-art>.f2-golden-left{animation:f2-islands-enter linear both;animation-timeline:--f2-unroll;animation-range:contain 0% contain 100%}
-  body.realm-human .f2-golden-art>.f2-golden-right{animation:f2-forest-enter linear both;animation-timeline:--f2-unroll;animation-range:contain 0% contain 100%}
-  body.realm-human .f2-golden-hint{display:block;animation:f2-cue-fade linear both;animation-timeline:--f2-unroll;animation-range:contain 0% contain 100%}
+/* Second realm only. Two original transparent landscapes; no timed playback.
+   The base composition also serves unsupported browsers and reduced motion. */
+body.realm-human .f2-golden-scroll {
+ --f2-top:calc(var(--ex-nav-height,72px) + 68px);
+ --f2-height:calc(100svh - var(--f2-top));
+ --f2-left-width:min(78vw,calc(var(--f2-height)*1.25));
+ --f2-right-width:min(68vw,calc(var(--f2-height)*.85));
+ --f2-left-x:0%; --f2-right-x:0%;
+ --f2-left-y:2%; --f2-right-y:8%;
+ --f2-left-start:-110%; --f2-right-start:110%;
+ --f2-left-scale:.82; --f2-right-scale:.9;
+ position:relative;width:100%;margin:0;padding:0;background:none;
+ border:0;box-shadow:none;isolation:isolate;scroll-margin-top:var(--f2-top);
+}
+body.realm-human .f2-golden-title {position:absolute;width:1px;height:1px;padding:0;margin:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+body.realm-human .f2-golden-stage {position:relative;width:100%;height:var(--f2-height);min-height:300px;padding:0;background:none;overflow:clip}
+body.realm-human .f2-golden-art {position:relative;width:100%;max-width:none;height:100%;margin:0;padding:0;isolation:isolate}
+body.realm-human .f2-golden-art>img {position:absolute;display:block;height:auto;max-width:none;object-fit:contain;opacity:1;filter:none;transform:none;pointer-events:none}
+body.realm-human .f2-golden-art>.f2-golden-left {width:var(--f2-left-width);left:var(--f2-left-x);bottom:var(--f2-left-y);z-index:2;transform-origin:left bottom}
+body.realm-human .f2-golden-art>.f2-golden-right {width:var(--f2-right-width);right:var(--f2-right-x);bottom:var(--f2-right-y);z-index:1;transform-origin:right bottom}
+body.realm-human .f2-golden-hint {display:none;position:absolute;left:0;right:0;top:5%;margin:0;text-align:center;font:400 12px/1.8 var(--ex-font-ui,sans-serif);letter-spacing:.16em;color:inherit;pointer-events:none}
+@supports (animation-timeline:view()) and (view-timeline-name:--f2-unroll) {
+ @media (prefers-reduced-motion:no-preference) {
+  body.realm-human .f2-golden-scroll {height:310svh;view-timeline-name:--f2-unroll;view-timeline-axis:block;view-timeline-inset:var(--f2-top) 0}
+  body.realm-human .f2-golden-stage {position:sticky;top:var(--f2-top);min-height:0}
+  body.realm-human .f2-golden-art>.f2-golden-right {animation:f2-forest-unfold linear both;animation-timeline:--f2-unroll;animation-range:contain 0% contain 68%}
+  body.realm-human .f2-golden-art>.f2-golden-left {animation:f2-islands-unfold linear both;animation-timeline:--f2-unroll;animation-range:contain 22% contain 74%}
+  body.realm-human .f2-golden-hint {display:block;animation:f2-cue-fade linear both;animation-timeline:--f2-unroll;animation-range:contain 0% contain 45%}
  }
 }
-@keyframes f2-islands-enter{0%,8%{opacity:0;transform:translate(-88%,7%)}18%{opacity:.25}52%{opacity:1;transform:translate(-8%,1%)}66%,84%{opacity:1;transform:translate(0,0)}100%{opacity:1;transform:translate(1%,-1%)}}
-@keyframes f2-forest-enter{0%,14%{opacity:0;transform:translate(90%,5%)}28%{opacity:.3}60%{opacity:1;transform:translate(4%,1%)}72%,86%{opacity:1;transform:translate(0,0)}100%{opacity:1;transform:translate(-1%,.5%)}}
-@keyframes f2-cue-fade{0%,20%{opacity:.7}55%,100%{opacity:0}}
-@media(max-width:800px){body.realm-human .f2-golden-art{width:100%}body.realm-human .f2-golden-art>.f2-golden-left{width:64%;left:-1%;bottom:6%}body.realm-human .f2-golden-art>.f2-golden-right{width:59%;right:-1%;bottom:1%}}
+/* Right: arrive first, recede gently into the rear plane, then hold.
+   Left: delayed foreground approach with a larger scale change.
+   Filled endpoints remain stable throughout the sticky stage's natural release. */
+@keyframes f2-forest-unfold {
+ 0%,6% {opacity:0;transform:translate(var(--f2-right-start),8%) scale(var(--f2-right-scale))}
+ 32% {opacity:.8;transform:translate(24%,5%) scale(.92)}
+ 66% {opacity:1;transform:translate(5%,1.5%) scale(.97)}
+ 100% {opacity:1;transform:translate(0,0) scale(1)}
+}
+@keyframes f2-islands-unfold {
+ 0% {opacity:0;transform:translate(var(--f2-left-start),12%) scale(var(--f2-left-scale))}
+ 28% {opacity:.75;transform:translate(-30%,6%) scale(.89)}
+ 72% {opacity:1;transform:translate(-5%,1%) scale(.98)}
+ 100% {opacity:1;transform:translate(0,0) scale(1)}
+}
+@keyframes f2-cue-fade {0%,24%{opacity:.7}100%{opacity:0}}
+@media (max-width:800px) {
+ body.realm-human .f2-golden-scroll {--f2-left-width:98vw;--f2-right-width:96vw;--f2-left-y:9%;--f2-right-y:28%;--f2-right-x:0%;--f2-left-scale:.84;--f2-right-scale:.88}
+}
+@media (max-height:560px) and (orientation:landscape) {
+ body.realm-human .f2-golden-scroll {--f2-left-width:calc(var(--f2-height)*1.25);--f2-right-width:calc(var(--f2-height)*.85);--f2-left-y:2%;--f2-right-y:8%}
+}
