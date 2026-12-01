@@ -1,0 +1,31 @@
+/* Shared tokens and public navigation only; scene layouts retain their own styles. */
+@font-face{font-family:'Noto Serif SC';src:url('../fonts/exhibition/noto-serif-sc.ttf') format('truetype');font-style:normal;font-weight:400 500;font-display:swap}
+@font-face{font-family:'EB Garamond';src:url('../fonts/exhibition/eb-garamond.ttf') format('truetype');font-style:normal;font-weight:400 500;font-display:swap}
+@font-face{font-family:'Inter';src:url('../fonts/exhibition/inter.ttf') format('truetype');font-style:normal;font-weight:400 500;font-display:swap}
+:root{--ex-ink:#102b29;--ex-jade:#285448;--ex-sage:#a8b8a5;--ex-silk:#e8e0cd;--ex-gold:#b69b69;--ex-cinnabar:#a64d38;--ex-ochre:#8b7960;--ex-brown:#70533e;--ex-ivory:#d5cdb9;--ex-line:#b69b6959;--ex-font-serif:'Noto Serif SC','Painting','Songti SC',serif;--ex-font-latin:'EB Garamond',Georgia,serif;--ex-font-ui:'Inter','Noto Serif SC',sans-serif;--ex-space-xs:4px;--ex-space-sm:8px;--ex-space-md:16px;--ex-space-lg:24px;--ex-space-xl:32px;--ex-space-xxl:48px;--ex-space-section:64px;--ex-nav-height:72px;--ex-body-size:clamp(15px,1.1vw,17px);--ex-title-size:clamp(34px,4.2vw,64px);--ex-heading-size:clamp(27px,2.6vw,40px)}
+body:is(.home-journey,.realm-detail,.decode-scenery){--font-han:var(--ex-font-serif);--font-song:var(--ex-font-serif);--font-label:var(--ex-font-ui);font-family:var(--ex-font-serif);font-weight:400}
+body:is(.home-journey,.realm-detail,.decode-scenery) :is(.site-header,.detail-header-shade){height:var(--ex-nav-height);min-height:var(--ex-nav-height);background:#102b29f5;border-bottom:1px solid var(--ex-line);box-shadow:none}
+body:is(.home-journey,.realm-detail,.decode-scenery) :is(.site-brand,.detail-brand){font-family:var(--ex-font-serif);font-size:16px;font-weight:400;letter-spacing:.12em;color:var(--ex-silk);white-space:nowrap}
+body:is(.realm-detail,.decode-scenery) .detail-brand{top:22px;left:50%;line-height:28px;text-shadow:none}
+body:is(.realm-detail,.decode-scenery) :is(.realm-exit-fixed,.decode-exit-fixed){top:14px;left:20px;min-height:44px;padding:8px 14px;border:1px solid var(--ex-line);border-radius:2px;background:transparent;color:var(--ex-silk);font:400 13px/1.5 var(--ex-font-ui);letter-spacing:.04em}
+body:is(.home-journey,.realm-detail,.decode-scenery) .sound-control{top:14px;right:20px;color:var(--ex-silk)}
+body.home-journey .sound-control-home{right:84px}
+body:is(.home-journey,.realm-detail,.decode-scenery) :is(.sound-control>summary,.chapter-menu>summary){min-width:48px;min-height:44px;padding:8px;box-sizing:border-box;border:1px solid var(--ex-line);border-radius:2px;background:transparent;color:var(--ex-silk);font:400 13px/1.5 var(--ex-font-ui);letter-spacing:.08em}
+body:is(.home-journey,.realm-detail,.decode-scenery) :is(.sound-player,.chapter-dropdown){background:#102b29f5;color:var(--ex-silk);border-color:var(--ex-line)}
+body:is(.home-journey,.realm-detail,.decode-scenery) :is(.sound-control[open]>summary,.chapter-menu[open]>summary,.realm-exit-fixed:hover,.decode-exit-fixed:hover){color:#f7dfb2;border-color:var(--ex-gold);background:#28544870}
+body:is(.home-journey,.realm-detail,.decode-scenery) :is(.site-header a,.site-header summary,.sound-control summary,.realm-exit-fixed,.decode-exit-fixed,.realm-route a):focus-visible{outline:2px solid var(--ex-gold);outline-offset:4px}
+body.realm-detail .realm-route{top:var(--ex-nav-height);box-shadow:none;border-bottom:1px solid var(--ex-line)}
+body.realm-detail .realm-route :is(a,.realm-route-name){font-family:var(--ex-font-ui);font-weight:400}
+body.realm-detail .realm-route a:is(:hover,:focus-visible){text-decoration:underline;text-underline-offset:6px;color:inherit}
+@supports(animation-timeline:scroll()){
+ body:is(.home-journey,.realm-detail,.decode-scenery) :is(.site-header,.detail-header-shade)::after{content:'';position:absolute;left:0;bottom:-1px;width:100%;height:2px;background:var(--ex-gold);transform-origin:left;animation:ex-reading-progress linear both;animation-timeline:scroll(root block);pointer-events:none}
+ @keyframes ex-reading-progress{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+}
+@media(max-width:800px){
+ body:is(.realm-detail,.decode-scenery) :is(.realm-exit-fixed,.decode-exit-fixed){left:12px;padding:8px;font-size:12px}
+ body:is(.home-journey,.realm-detail,.decode-scenery) .sound-control{right:12px}
+ body.home-journey .sound-control-home{right:72px}
+ body:is(.realm-detail,.decode-scenery) .detail-brand{font-size:15px;left:54%}
+ body.home-journey .site-brand{font-size:15px}
+}
+@media(prefers-reduced-motion:reduce){body:is(.home-journey,.realm-detail,.decode-scenery) :is(.site-header,.detail-header-shade)::after{animation:none;content:none}}

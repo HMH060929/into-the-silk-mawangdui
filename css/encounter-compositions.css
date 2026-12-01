@@ -1,28 +1,21 @@
-/* First-realm editorial compositions. Decorative references are not artifacts. */
-.realm-encounter .f1-editorial{position:relative;isolation:isolate;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));align-content:start;gap:0;margin:0 auto;padding:32px 6% 30px;max-width:760px;min-width:0;overflow:visible}
-.realm-encounter .f1-editorial img{display:block;height:auto!important;max-height:none!important;max-width:100%;object-fit:contain!important;min-width:0;opacity:1!important;filter:none;animation:none!important;transform:none!important}
-.realm-encounter .f1-editorial__map{grid-column:5/9;width:100%;justify-self:center;z-index:2}
-.realm-encounter .f1-editorial__birds{grid-column:1/-1;width:100%;margin-top:24px;z-index:2}
-.realm-encounter .f1-editorial__cloud{grid-column:3/-1;width:112%;max-width:112%!important;justify-self:end;margin-top:-9%;z-index:3;pointer-events:none}
-.realm-encounter .f1-editorial figcaption{grid-column:1/-1;text-align:left;padding:24px 0 0;color:inherit;z-index:4;max-width:none}
-.realm-encounter .f1-editorial figcaption strong{display:block;font-family:Painting,'Songti SC',serif;font-size:clamp(24px,3vw,36px);font-weight:400;line-height:1.5;margin-bottom:8px}
-.realm-encounter .f1-editorial figcaption small{display:block;font-size:12px;line-height:1.8;opacity:.72;max-width:40rem}
-.realm-encounter .f1-editorial__emblem{grid-column:5/9;width:100%;justify-self:center;z-index:2}
-.realm-encounter .f1-editorial-copy{grid-column:2/12;padding:22px 0 16px;z-index:3}
-.realm-encounter .f1-editorial-copy h3{font-family:Painting,'Songti SC',serif;font-size:clamp(26px,3vw,38px);font-weight:400;line-height:1.5;margin:0 0 12px}
-.realm-encounter .f1-editorial-copy p{margin:0;font-size:16px;line-height:1.9}
-.realm-encounter .f1-editorial__rock{grid-column:1/-1;width:94%;justify-self:center;z-index:2}
-.realm-encounter .f1-editorial--rock .f1-editorial__cloud{grid-column:1/-1;width:106%;max-width:106%!important;margin-top:-3%;justify-self:center}
-.realm-encounter .f1-editorial__map-bottom{grid-column:6/9;width:85%;justify-self:center;margin-top:22px;z-index:2}
-.realm-encounter .f1-editorial--rock figcaption{padding-top:14px}
-@media(max-width:800px){
- .realm-encounter .f1-editorial{padding:24px 5% 24px}
- .realm-encounter .f1-editorial__map{grid-column:5/9;width:100%}
- .realm-encounter .f1-editorial .f1-editorial__birds{width:106%;max-width:106%;margin-top:18px;justify-self:center}
- .realm-encounter .f1-editorial__cloud{grid-column:2/-1;width:105%;max-width:105%!important;margin-top:-7%}
- .realm-encounter .f1-editorial__emblem{grid-column:4/10;width:70%}
- .realm-encounter .f1-editorial-copy{grid-column:1/-1;padding:18px 0 14px}
- .realm-encounter .f1-editorial__rock{width:100%}
- .realm-encounter .f1-editorial__map-bottom{grid-column:5/9;width:80%;margin-top:18px}
- .realm-encounter .f1-editorial figcaption{padding-top:18px}
-}
+/* First-realm scene assets only. Existing hero, reading painting and coda sizes are untouched. */
+body.realm-encounter .f1-composition-stage{margin-inline:0}
+body.realm-encounter .f1-editorial--birds{position:relative;isolation:isolate;display:block;width:100%;max-width:none;margin:0;padding:24px 0 30px}
+body.realm-encounter .f1-editorial--birds>img{display:block;height:auto;object-fit:contain;opacity:1;filter:none;transform:none;animation:none;flex:none}
+body.realm-encounter .f1-editorial__map{position:relative;width:clamp(210px,42vw,300px);max-width:calc(100% - 48px);margin:0 auto 24px;z-index:2}
+body.realm-encounter .f1-editorial__birds{position:relative;width:100%;max-width:100%;margin:0;z-index:2}
+body.realm-encounter .f1-editorial__cloud{position:relative;width:92%;max-width:100%;margin:-3% auto 0;z-index:3}
+body.realm-encounter .f1-editorial figcaption{padding:32px 7vw 0;text-align:left;color:inherit}
+body.realm-encounter .f1-editorial figcaption strong{display:block;font:400 clamp(24px,3vw,36px)/1.5 var(--ex-font-serif,serif);margin-bottom:12px}
+body.realm-encounter .f1-editorial figcaption small{display:block;font-size:12px;line-height:1.8;max-width:40rem}
+/* Main image occupies its own normal-flow row; clouds have their own coordinates. */
+body.realm-encounter .reference-journey .f1-scene-stage{position:relative;isolation:isolate;width:100%;max-width:none;margin:0;padding:0;overflow:visible}
+body.realm-encounter .f1-scene-stage .f1-scene-main{position:relative;display:block;width:100%;max-width:100%;height:auto;object-fit:contain;margin:0;z-index:2;opacity:1;filter:none;transform:none;animation:none}
+body.realm-encounter .f1-scene-clouds{position:relative;width:100%;height:clamp(220px,52vw,680px);margin-top:-5%;z-index:3}
+body.realm-encounter .f1-scene-clouds .f1-scene-cloud{position:absolute;display:block;left:var(--x);top:var(--y);width:var(--w);height:auto;max-width:none;object-fit:contain;z-index:var(--z);opacity:1;filter:none;transform:none;animation:none}
+body.realm-encounter .f1-scene-cloud-01{--x:2%;--y:0%;--w:68%;--z:2}
+body.realm-encounter .f1-scene-cloud-02{--x:25%;--y:17%;--w:75%;--z:4}
+body.realm-encounter .f1-scene-cloud-03{--x:0%;--y:43%;--w:64%;--z:3}
+body.realm-encounter .f1-scene-cloud-04{--x:52%;--y:61%;--w:48%;--z:2}
+body.realm-encounter .f1-scene-cloud-05{--x:25%;--y:80%;--w:61%;--z:4}
+@media(min-width:1000px){body.realm-encounter .f1-scene-clouds{height:52vw;max-height:none}}

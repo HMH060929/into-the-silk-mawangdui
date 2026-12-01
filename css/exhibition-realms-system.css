@@ -1,0 +1,58 @@
+/* Shared exhibition rules, scoped to the five realm detail pages only.
+   Scene palettes, artwork, scroll containers, hotspots and repair state machines stay intact. */
+body.realm-detail .reference-journey,
+body.realm-detail .realm-repair{font-family:var(--ex-font-serif,'Noto Serif SC','Painting',serif);font-weight:400}
+body.realm-detail .reference-journey h1{font-family:var(--ex-font-serif,'Noto Serif SC','Painting',serif);font-size:clamp(36px,4.3vw,64px);font-weight:400;line-height:1.35;letter-spacing:.035em;text-wrap:balance}
+body.realm-detail .reference-journey h2,
+body.realm-detail .realm-repair h2{font-family:var(--ex-font-serif,'Noto Serif SC','Painting',serif);font-size:clamp(27px,3vw,42px);font-weight:400;line-height:1.45;letter-spacing:.025em;text-wrap:balance}
+body.realm-detail .reference-journey h3,
+body.realm-detail .realm-repair h3{font-family:var(--ex-font-serif,'Noto Serif SC','Painting',serif);font-size:clamp(20px,1.7vw,24px);font-weight:400;line-height:1.55;letter-spacing:.02em}
+body.realm-detail .reference-journey p,
+body.realm-detail .repair-heading>p{font-family:var(--ex-font-serif,'Noto Serif SC','Painting',serif);font-size:clamp(16px,1.1vw,18px);font-weight:400;line-height:1.95;letter-spacing:.025em;overflow-wrap:break-word}
+body.realm-detail .reference-journey .folio-copy h2{margin:var(--ex-space-md,16px) 0 var(--ex-space-lg,24px)}
+body.realm-detail .reference-journey .folio-copy p+p{margin-top:var(--ex-space-md,16px)}
+body.realm-detail .reference-hero-copy h1{margin-block:var(--ex-space-lg,24px)}
+body.realm-detail .reference-journey .folio-preface{padding-block:var(--ex-space-xxl,48px) var(--ex-space-section,64px)}
+body.realm-detail .reference-journey .folio-preface p+p{margin-top:var(--ex-space-lg,24px)}
+body.realm-detail .reference-journey :is(.folio-kicker,.explore-kicker,.study-index,.end-eyebrow),
+body.realm-detail .repair-kicker{font-family:var(--ex-font-ui,'Inter',sans-serif);font-size:12px;line-height:1.6;letter-spacing:.13em;font-weight:400}
+body.realm-detail .reference-journey .folio-number{font-family:var(--ex-font-ui,'Inter',sans-serif);font-size:12px;font-style:normal;font-weight:500;line-height:1.5;letter-spacing:.14em;font-variant-numeric:tabular-nums}
+body.realm-detail .reference-journey :is(.explore-note,figcaption,.realm-image-note),
+body.realm-detail .reference-journey .explore-note a{font-family:var(--ex-font-serif,'Noto Serif SC','Painting',serif);font-size:13px;line-height:1.8;letter-spacing:.02em}
+body.realm-detail .reference-journey .folio-gallery span{font-size:15px;line-height:1.6}
+body.realm-detail .reference-journey :is(.folio-art,.reference-hero-art,.theatre-details) img{object-fit:contain}
+/* Locate destinations below the two navigation rows without changing the scene layout. */
+body.realm-detail .reference-journey :is(h2[id],h3[id],section[id]),
+body.realm-detail .realm-repair[id]{scroll-margin-top:calc(var(--ex-header-height,72px) + 88px)}
+body.realm-detail .reference-journey :is(.folio-begin,.explore-next,.sky-note a),
+body.realm-detail .realm-repair :is(.repair-reset,.repair-footer a,.repair-jigsaw){font-family:var(--ex-font-ui,'Inter',sans-serif);font-size:14px;line-height:1.5;min-height:44px;align-content:center;text-underline-offset:6px;transition:border-color .2s,color .2s,box-shadow .2s}
+body.realm-detail .reference-journey :is(a,summary):focus-visible,
+body.realm-detail .realm-repair :is(a,button):focus-visible{outline:2px solid var(--surface-accent,#b69b69);outline-offset:5px}
+body.realm-detail :is(.encounter-trace-steps,.theatre-details)>details>summary{display:flex;align-items:center;justify-content:space-between;gap:16px;font-family:var(--ex-font-serif,'Noto Serif SC','Painting',serif);font-size:20px;line-height:1.6;min-height:48px}
+body.realm-detail :is(.encounter-trace-steps,.theatre-details)>details>summary::after{content:'+';font-family:var(--ex-font-ui,'Inter',sans-serif);font-size:20px;flex:none;color:var(--surface-accent,#b69b69)}
+body.realm-detail :is(.encounter-trace-steps,.theatre-details)>details[open]>summary::after{content:'−'}
+body.realm-detail .gate-lamp:has(input:checked){outline:1px solid var(--surface-accent,#b69b69);outline-offset:8px}
+body.realm-detail .sky-observation[open]>summary span{border-bottom:1px solid currentColor;padding-bottom:6px}
+/* Override the legacy global flex summary: each celestial image keeps its caption underneath. */
+body.realm-heaven .sky-observation{min-width:0}
+body.realm-heaven .sky-observation>summary{display:block;min-width:0;max-width:100%;padding:12px 0}
+body.realm-heaven .sky-observation>summary span{font-family:var(--ex-font-ui,'Inter',sans-serif);font-size:13px;line-height:1.6;letter-spacing:.02em;color:inherit;white-space:normal;overflow-wrap:break-word;padding:12px 4px}
+body.realm-heaven .sky-observation .sky-note{box-sizing:border-box;max-width:100%;overflow-wrap:break-word}
+/* Local progress belongs to existing independent vertical readers; no new scroll trap. */
+@supports(animation-timeline:scroll(nearest block)){
+ @media(prefers-reduced-motion:no-preference){
+  body.realm-detail .reference-journey .vscroll-panel::before{content:'';display:block;position:sticky;top:0;z-index:2;width:100%;height:2px;margin-bottom:8px;background:var(--surface-accent,#b69b69);pointer-events:none;transform-origin:left;animation:ex-realm-reader-progress linear both;animation-timeline:scroll(nearest block)}
+ }
+}
+@keyframes ex-realm-reader-progress{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media(max-width:800px){
+ body.realm-detail .reference-journey h1{font-size:clamp(32px,8.9vw,38px)}
+ body.realm-detail .reference-journey h2,body.realm-detail .realm-repair h2{font-size:clamp(25px,7vw,29px)}
+ body.realm-detail .reference-journey h3,body.realm-detail .realm-repair h3{font-size:20px}
+ body.realm-detail .reference-journey .folio-copy h2{margin-block:12px 20px}
+ body.realm-detail .reference-journey :is(.folio-preface,.f1-rail-heading){padding-inline:5vw}
+ body.realm-detail .reference-journey :is(.explore-note,figcaption,.realm-image-note){font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){
+ body.realm-detail .reference-journey :is(.folio-begin,.explore-next,.sky-note a),body.realm-detail .realm-repair :is(.repair-reset,.repair-footer a,.repair-jigsaw){transition:none}
+}

@@ -1,0 +1,39 @@
+/* Home components only: preserve every opening, wheel, puzzle and realm scene state. */
+body.home-journey .hero-copy h1{font-family:var(--ex-font-serif);font-weight:400;font-size:clamp(38px,8vw,108px);line-height:1.35;letter-spacing:.14em}
+body.home-journey :is(.hero-sub,.hero-note,.epilogue-copy p){font-family:var(--ex-font-serif);font-size:var(--ex-body-size);line-height:1.9}
+body.home-journey :is(.hero-copy .eyebrow,.three-english,.wheel-edition small){font-family:var(--ex-font-latin);font-size:13px;font-weight:400;letter-spacing:.14em}
+body.home-journey :is(.three-count,.cap-index,.chapter-dropdown span,.wheel-chapters span){font-family:var(--ex-font-ui);font-weight:400;font-size:12px;letter-spacing:.12em}
+body.home-journey :is(.realm-panel-copy h3,.cap h3,.puzzle-heading h2,.decode-section .section-heading h2,.epilogue-copy h2){font-family:var(--ex-font-serif);font-weight:400;line-height:1.35;letter-spacing:.08em}
+body.home-journey :is(.three-heading h2,.three-heading-repeat){font-family:var(--ex-font-serif);font-weight:400;line-height:1.5}
+body.home-journey .realm-panel-copy h3{font-size:clamp(34px,4.3vw,62px);margin-bottom:var(--ex-space-lg)}
+body.home-journey .realm-panel-copy h3 span{font-family:var(--ex-font-serif);font-weight:400;font-size:clamp(18px,1.6vw,24px);margin-top:var(--ex-space-md);line-height:1.7}
+body.home-journey .realm-panel-copy>p:last-child{font-size:var(--ex-body-size);line-height:1.95}
+body.home-journey :is(.cap h3,.puzzle-heading h2,.decode-section .section-heading h2,.epilogue-copy h2){font-size:var(--ex-heading-size)}
+body.home-journey :is(.cap-q,.puzzle-heading>p){font-family:var(--ex-font-serif);font-size:var(--ex-body-size);line-height:1.85}
+body.home-journey :is(.cap-link,.wheel-chapters a,.decode-go,.puzzle-reset,.text-link){font-family:var(--ex-font-ui);font-size:13px;font-weight:400;min-height:44px;align-content:center;border-color:var(--ex-line)}
+body.home-journey :is(.chapter-dropdown a,.cap-link,.wheel-chapters a,.decode-go,.puzzle-reset,.text-link):is(:hover,:focus-visible){color:#f7dfb2;outline-color:var(--ex-gold)}
+body.home-journey .three-progress{font-family:var(--ex-font-ui);font-weight:400}
+body.home-journey .three-progress i{background:var(--ex-line)}
+body.home-journey .three-progress i::after{background:var(--ex-gold)}
+body.home-journey :is(.realm-panel,.wheel-section,.decode-section,.silk-puzzle-section){scroll-margin-top:var(--ex-nav-height)}
+body.home-journey .chapter-dropdown a{font-family:var(--ex-font-ui);font-weight:400}
+body.home-journey .chapter-dropdown small{color:var(--ex-sage)}
+body.home-journey .decode-q{font-family:var(--ex-font-serif);font-weight:400;line-height:1.5}
+@media(max-width:800px){
+ body.home-journey .hero-copy h1{font-size:38px}
+ body.home-journey .hero-copy .eyebrow{font-size:12px;letter-spacing:.1em}
+ body.home-journey .hero-note{font-size:12px;line-height:1.8}
+ body.home-journey .realm-panel-copy h3{font-size:36px}
+ body.home-journey :is(.puzzle-heading h2,.decode-section .section-heading h2,.epilogue-copy h2){font-size:28px}
+ body.home-journey .realm-panel-copy{margin-top:var(--ex-space-lg)}
+}
+
+
+body.home-journey #decode .section-heading h2{font:400 var(--ex-heading-size)/1.4 var(--ex-font-serif)}
+body.home-journey #decode .decode-q{font-family:var(--ex-font-serif);font-weight:400}
+body.home-journey #decode :is(.decode-instruction,.decode-go,.decode-stops a){font-family:var(--ex-font-ui);font-size:13px}
+body.home-journey #decode .decode-description{font-size:15px;line-height:1.85}
+body.home-journey #decode .decode-label small{font-family:var(--ex-font-ui);font-size:12px;color:var(--ex-gold)}
+body.home-journey #decode .decode-card:focus-visible .decode-visual{transform:translateY(-5px);box-shadow:0 25px 45px #0008}
+body.home-journey #decode .decode-card:focus-visible .decode-subject{transform:scale(1.035)}
+@media(prefers-reduced-motion:reduce){body.home-journey #decode .decode-card:focus-visible :is(.decode-visual,.decode-subject){transform:none}}

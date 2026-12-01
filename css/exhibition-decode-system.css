@@ -1,0 +1,68 @@
+/* Decode family only. Existing scenes, image colours, coordinates and native states are retained. */
+body.decode-scenery {
+  --font-han: var(--ex-font-serif, "Painting", serif);
+  --font-song: var(--ex-font-serif, "Painting", serif);
+  --font-label: var(--ex-font-ui, sans-serif);
+  --decode-rule: #b69b6959;
+  font-family: var(--ex-font-serif, "Painting", serif);
+}
+body.decode-scenery .decode-wrap { overflow-wrap: break-word; }
+body.decode-scenery .decode-opening .decode-hero h1 {
+  font-family: var(--ex-font-serif, "Painting", serif);
+  font-size: clamp(34px, 3.8vw, 54px); font-weight: 400;
+  line-height: 1.4; letter-spacing: .045em; margin-top: var(--ex-space-md, 16px);
+}
+body.decode-scenery :is(.stop-label h2, .vs-heading h2, .decode-detail-gallery h2, .decode-end h2) {
+  font-family: var(--ex-font-serif, "Painting", serif);
+  font-size: clamp(26px, 2.6vw, 34px); font-weight: 400; line-height: 1.5; letter-spacing: .035em;
+}
+body.decode-scenery :is(.dx-info h3, .vs-copy-phase h3, .read-stop h3) {
+  font-family: var(--ex-font-serif, "Painting", serif);
+  font-size: clamp(19px, 1.65vw, 23px); font-weight: 400; line-height: 1.55;
+  margin-bottom: var(--ex-space-sm, 8px);
+}
+body.decode-scenery :is(.read-stop>p, .reading-intro p, .vs-copy-phase>p, .source-note p, .detail-circles details>p) {
+  font-family: var(--ex-font-serif, "Painting", serif); font-size: 16px; font-weight: 400; line-height: 1.95;
+}
+body.decode-scenery :is(.eyebrow, .field-label, .vs-eyebrow, .stop-label .no, .vs-heading>span, .clue-index span) {
+  font-family: var(--ex-font-ui, sans-serif); font-size: 12px; font-weight: 400;
+  letter-spacing: .12em; color: var(--ex-gold, #b69b69);
+}
+body.decode-scenery :is(.archive-meta, .decode-side-title small) {
+  font-family: var(--ex-font-latin, Georgia, serif); font-weight: 400; letter-spacing: .13em;
+}
+body.decode-scenery .clue figcaption {
+  font-family: var(--ex-font-serif, "Painting", serif); font-size: 19px;
+  font-weight: 400; line-height: 1.6; padding-top: var(--ex-space-md, 16px);
+}
+body.decode-scenery :is(.clue small, .map-caption, .source-note .src, .vs-origin, .dx-help, .atlas-hint) {
+  font-size: 13px; font-weight: 400; line-height: 1.8; letter-spacing: .02em;
+}
+body.decode-scenery .stop-label { gap: var(--ex-space-md, 16px); padding-bottom: var(--ex-space-md, 16px); border-color: var(--decode-rule); }
+body.decode-scenery .source-note { padding: var(--ex-space-lg, 24px); border-color: var(--decode-rule); }
+body.decode-scenery .source-note .src { display: block; margin-top: var(--ex-space-md, 16px); }
+body.decode-scenery .decode-opening:not(:has(.dx-explorer)) { display: block; min-height: 0; padding-bottom: var(--ex-space-xxl, 48px); }
+body.decode-scenery .decode-opening:not(:has(.dx-explorer)) .decode-hero { position: relative; top: auto; }
+body.decode-scenery .decode-end { border-color: var(--decode-rule); padding-block: var(--ex-space-section, 64px); }
+body.decode-scenery .decode-end h2 { margin-bottom: var(--ex-space-md, 16px); }
+/* A consistent keyboard/touch response, without replacing any hotspot or radio behaviour. */
+body.decode-scenery .clue-index { flex-wrap: wrap; gap: 8px 24px; }
+body.decode-scenery :is(.clue-index a, .return-map) { min-height: 44px; display: inline-flex; align-items: center; border-color: var(--decode-rule); }
+body.decode-scenery :is(.clue-index a, .return-map, .detail-circles summary, .dx-item>summary, .vscroll-panel):focus-visible {
+  outline: 2px solid var(--ex-gold, #b69b69); outline-offset: 5px;
+}
+body.decode-scenery :is(.read-stop, .clue, .vs-copy-phase)[id] { scroll-margin-top: 100px; }
+body.decode-scenery .clue:target { outline: 1px solid var(--ex-gold, #b69b69); outline-offset: 8px; }
+body.decode-scenery .dx-item[open]>summary { border-color: var(--ex-gold, #b69b69); }
+body.decode-scenery .dx-item[open] .dx-lens { border-color: var(--ex-gold, #b69b69); }
+body.decode-scenery .vscroll-panel { scrollbar-color: #b69b6980 transparent; }
+body.decode-scenery .detail-circles summary>span:last-child { font-size: 20px; line-height: 1.6; }
+@media(max-width:800px) {
+  body.decode-scenery .decode-opening .decode-hero h1 { font-size: 35px; }
+  body.decode-scenery :is(.stop-label h2, .vs-heading h2, .decode-detail-gallery h2, .decode-end h2) { font-size: 27px; }
+  body.decode-scenery .stop-label { gap: 12px; }
+  body.decode-scenery .source-note { padding: 20px 18px; }
+  body.decode-scenery .decode-opening { padding-bottom: 48px; }
+  body.decode-scenery .decode-detail-gallery { padding-block: 48px; }
+  body.decode-scenery .detail-circles { gap: 32px; }
+}
