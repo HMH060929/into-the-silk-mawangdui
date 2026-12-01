@@ -1,8 +1,7 @@
 /* Fifth realm only. Original calligraphy, SVG knockout, and real scroll progress.
    No timers: the opening stays still until the reader scrolls. */
 body.realm-heaven { --riyue-top:var(--ex-nav-height,72px); --riyue-view:calc(100svh - var(--riyue-top)); --riyue-night:#081817; }
-/* The new opening replaces this page's old automatic painting zoom. */
-body.realm-heaven main>.focus-intro { display:none; }
+/* Calligraphy precedes the preserved common painting entry. */
 body.realm-heaven .riyue-intro { position:relative; z-index:3; height:var(--riyue-view); isolation:isolate; pointer-events:none; }
 body.realm-heaven .riyue-intro-label { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
 body.realm-heaven .riyue-intro-stage { position:relative; width:100%; height:var(--riyue-view); overflow:clip; }

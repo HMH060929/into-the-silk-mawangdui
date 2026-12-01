@@ -1,0 +1,22 @@
+/* Fifth realm only: calligraphy -> unchanged common painting choreography -> article. */
+body.realm-heaven main>.focus-intro,
+body.realm-heaven:has(main :target) main>.focus-intro{display:block;position:relative;inset:auto;height:var(--riyue-view);z-index:2;margin:0;animation:none;pointer-events:none;background:none;scroll-margin-top:var(--riyue-top)}
+body.realm-heaven .focus-intro .fi-sticky{position:relative;inset:auto;top:auto;height:var(--riyue-view);min-height:0;padding:0;opacity:1;visibility:visible}
+body.realm-heaven .focus-intro .fi-frame{animation:none;opacity:1;transform:translate(-50%,-50%) scale(.92)}
+body.realm-heaven .riyue-content{margin-top:0}
+@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){
+ body.realm-heaven main>.focus-intro,body.realm-heaven:has(main :target) main>.focus-intro{height:240svh;margin-top:calc(-1 * var(--riyue-view));view-timeline-name:--heaven-painting;view-timeline-axis:block;view-timeline-inset:var(--riyue-top) 0}
+ body.realm-heaven .focus-intro .fi-sticky{position:sticky;top:var(--riyue-top);animation:realm-entry-dismiss linear both;animation-timeline:--heaven-painting;animation-range:contain 0% contain 100%}
+ body.realm-heaven .focus-intro .fi-frame{animation:realm-entry-zoom cubic-bezier(.25,.6,.3,1) both;animation-timeline:--heaven-painting;animation-range:contain 0% contain 100%}
+ body.realm-heaven .riyue-content{margin-top:calc(-1 * var(--riyue-view))}
+}}
+/* Decorative references are independent from archaeological illustrations. */
+body.realm-heaven .reference-heaven #heaven{isolation:isolate;overflow:clip}
+body.realm-heaven .reference-heaven .riyue-ornament{position:absolute;inset:0 auto auto 0;z-index:0;display:block;width:100%;max-width:none;height:auto;margin:0;padding:0;border:0;opacity:.18;pointer-events:none}
+body.realm-heaven #heaven>.reference-hero-copy,body.realm-heaven #heaven>.reference-hero-art{position:relative;z-index:1}
+body.realm-heaven .reference-heaven .riyue-scene{position:relative;display:block;width:100%;max-width:none;margin:0;padding:0;border:0;background:none;box-shadow:none;pointer-events:none;isolation:isolate}
+body.realm-heaven .reference-heaven .riyue-scene>img{position:relative;display:block;width:100%;max-width:none;height:auto;margin:0;padding:0;border:0;object-fit:contain;filter:none}
+body.realm-heaven .reference-heaven .mn-steps>.riyue-magnolia{width:min(38vw,620px);margin:8px -5vw 8px auto;z-index:0}
+body.realm-heaven .reference-heaven .riyue-landscape{margin-block:0}
+@media(max-width:700px){body.realm-heaven .reference-heaven .mn-steps>.riyue-magnolia{width:70vw;margin:8px -6vw 8px auto}}
+@media(prefers-reduced-motion:reduce){body.realm-heaven main>.focus-intro,body.realm-heaven:has(main :target) main>.focus-intro{height:var(--riyue-view);margin:0;view-timeline-name:none}body.realm-heaven .focus-intro .fi-sticky{position:relative;top:auto;animation:none}body.realm-heaven .focus-intro .fi-frame{animation:none}body.realm-heaven .riyue-content{margin-top:0}}
