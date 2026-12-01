@@ -4,7 +4,7 @@ html:has(.home-journey) { scroll-snap-type: y proximity; scroll-padding-top: 0; 
 .three-scroll-stop { display: none; }
 .realm-panel { position: relative; min-height: 100svh; }
 .realm-panel-sticky { position: relative; height: 100svh; min-height: 680px; padding: 108px 7vw 100px; overflow: hidden; isolation: isolate; }
-.realm-panel-backdrop { position: absolute; inset: -4%; z-index: -2; background: url('../assets/fullframe/silk-map.webp') center 10% / auto 210% no-repeat; filter: blur(3px) saturate(.5); opacity: .24; }
+.realm-panel-backdrop { position: absolute; inset: -4%; z-index: -2; background: url('https://res.cloudinary.com/sogzqizm/image/upload/v1796137883/common-scene-12.webp') center 10% / auto 210% no-repeat; filter: blur(3px) saturate(.5); opacity: .24; }
 .realm-panel-life .realm-panel-backdrop { background-position: center 55%; background-size: auto 230%; }
 .realm-panel-depth .realm-panel-backdrop { background-position: center 95%; background-size: auto 260%; }
 .realm-panel-sticky::before { content: ''; position: absolute; inset: 0; z-index: -1; background: radial-gradient(ellipse at 70% 60%,#45625930,transparent 60%),linear-gradient(90deg,#071b20ed,#10252785),linear-gradient(0deg,#06191c,transparent 60%); }

@@ -19,7 +19,7 @@
 }
 
 .paper-story {
-  --static-scenery: url("../assets/backgrounds/encounter-lakeshore.webp");
+  --static-scenery: url("https://res.cloudinary.com/sogzqizm/image/upload/v1796137874/common-bg-01.webp");
 }
 
 .fi-sticky {
@@ -265,14 +265,14 @@
     .fi-clouds { position: absolute; inset: 0; z-index: 3; pointer-events: none; }
     .fi-clouds::before, .fi-clouds::after {
       content: ""; position: absolute; inset: -15%;
-      background: url("../assets/mobile/cloud-back.webp") center / contain no-repeat;
+      background: url("https://res.cloudinary.com/sogzqizm/image/upload/v1796137874/common-cloud-02.webp") center / contain no-repeat;
       animation: fi-cloud-drift linear both;
       animation-timeline: --fi;
       animation-range: contain 0% contain 30%;
       --start: -16%; --end: -49%; --strength: .57;
     }
     .fi-clouds::after {
-      background-image: url("../assets/fh_part8_yun02-BQu_L6bM.webp");
+      background-image: url("https://res.cloudinary.com/sogzqizm/image/upload/v1796137873/common-cloud-01.webp");
       --start: 19%; --end: 56%; --strength: .38;
       animation-range: contain 0% contain 24%;
     }

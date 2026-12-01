@@ -9,7 +9,7 @@ body.realm-gate .gate-opening-cue span{display:inline-block;margin-left:12px}
 body.realm-gate #gate .reference-hero-copy{position:relative;max-width:960px;margin:auto;padding:28px 7vw 40px;scroll-margin-top:155px}
 body.realm-gate .gate-passage{--gate-nav:140px;position:relative;isolation:isolate;scroll-margin-top:140px;margin:0;padding:0}
 body.realm-gate .gate-passage-stage{position:relative;height:calc(100svh - var(--gate-nav));min-height:480px;overflow:clip;background:radial-gradient(ellipse at 50% 42%,#f0e7cfbb,transparent 75%),#d2c29e}
-body.realm-gate .gate-passage-stage::after{content:"";position:absolute;inset:0;background:url('../assets/backgrounds/paper-texture-cropped.webp') center/800px;mix-blend-mode:soft-light;opacity:.12;pointer-events:none;z-index:3}
+body.realm-gate .gate-passage-stage::after{content:"";position:absolute;inset:0;background:url('https://res.cloudinary.com/sogzqizm/image/upload/v1796137877/common-detail-01.webp') center/800px;mix-blend-mode:soft-light;opacity:.12;pointer-events:none;z-index:3}
 body.realm-gate .gate-passage-garden{position:absolute;inset:0;transform-origin:50% 52%;pointer-events:none}
 body.realm-gate .gate-passage-garden img{position:absolute;object-fit:contain;height:auto;max-width:none}
 body.realm-gate .gate-passage-rock{width:42%;max-height:85%;left:-7%;bottom:-8%;object-position:left bottom}

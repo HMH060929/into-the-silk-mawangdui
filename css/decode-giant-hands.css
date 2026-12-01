@@ -1,11 +1,11 @@
 /* Dedicated to giant-hands.html. Native links, focus and CSS only. */
 body.scenery-giant-hands { --paper-dim: #c2ccc2; background: #091c20; }
 body.scenery-giant-hands::before {
-  background: radial-gradient(ellipse at 27% 25%, #aa8a4b17, transparent 55%), linear-gradient(90deg, #061719d4, #0b2225ed 70%), url('../assets/backgrounds/underworld.webp') center / cover;
+  background: radial-gradient(ellipse at 27% 25%, #aa8a4b17, transparent 55%), linear-gradient(90deg, #061719d4, #0b2225ed 70%), url('https://res.cloudinary.com/sogzqizm/image/upload/v1796137879/common-scene-05.webp') center / cover;
 }
 body.scenery-giant-hands::after {
   content: ''; position: fixed; inset: 0; z-index: -1; pointer-events: none;
-  background: url('../assets/decode/giant-hands/silk-grain.svg') repeat, url('../assets/backgrounds/paper-texture-cropped.webp') center / 680px;
+  background: url('https://res.cloudinary.com/sogzqizm/image/upload/v1796137904/decode-bg-01.svg') repeat, url('https://res.cloudinary.com/sogzqizm/image/upload/v1796137877/common-detail-01.webp') center / 680px;
   opacity: .055; mix-blend-mode: screen;
 }
 .scenery-giant-hands .decode-wrap { width: min(1180px, 90%); padding-top: 102px; }

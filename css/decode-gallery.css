@@ -1,6 +1,6 @@
 /* Native horizontal image gallery. The image plane and captions stay separate. */
 #decode { --rice:#ece3d0; --gold:#cfb17b; position:relative; isolation:isolate; background:#0b2024; color:var(--rice); padding:100px 0 42px; min-height:100svh; overflow:clip; scroll-margin:0; }
-#decode::before { content:''; position:absolute; inset:0; height:auto; z-index:-2; background:linear-gradient(#0b2024cc,#07191eef),url('../assets/backgrounds/encounter-lakeshore.webp') center/cover; filter:none; }
+#decode::before { content:''; position:absolute; inset:0; height:auto; z-index:-2; background:linear-gradient(#0b2024cc,#07191eef),url('https://res.cloudinary.com/sogzqizm/image/upload/v1796137874/common-bg-01.webp') center/cover; filter:none; }
 #decode .decode-inner { width:100%; margin:0; timeline-scope:--decode-scroll; }
 #decode .section-heading { padding-inline:24px; margin:0 auto 10px; max-width:730px; text-align:center; }
 #decode .section-heading h2 { margin:0; font:400 clamp(2rem,4vw,3.8rem)/1.3 Painting,'Songti SC',serif; letter-spacing:.12em; }

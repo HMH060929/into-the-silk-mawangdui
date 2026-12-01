@@ -6,8 +6,8 @@ body.decode-scenery::before {
 }
 .decode-scenery .read-stop > p { text-shadow: 0 1px 7px #00151b,0 1px 15px #00151b99; }
 
-.scenery-sun-bird { --decode-scenery: url("../assets/backgrounds/heaven.webp"); }
-.scenery-giant-hands { --decode-scenery: url("../assets/backgrounds/underworld.webp"); }
-.scenery-twin-gates { --decode-scenery: url("../assets/backgrounds/gate.webp"); }
-.scenery-identify-xinzhui { --decode-scenery: url("../assets/backgrounds/encounter-lakeshore.webp"); }
-.scenery-vessels { --decode-scenery: url("../assets/backgrounds/human.webp"); }
+.scenery-sun-bird { --decode-scenery: url("https://res.cloudinary.com/sogzqizm/image/upload/v1796137878/common-scene-02.webp"); }
+.scenery-giant-hands { --decode-scenery: url("https://res.cloudinary.com/sogzqizm/image/upload/v1796137879/common-scene-05.webp"); }
+.scenery-twin-gates { --decode-scenery: url("https://res.cloudinary.com/sogzqizm/image/upload/v1796137877/common-scene-01.webp"); }
+.scenery-identify-xinzhui { --decode-scenery: url("https://res.cloudinary.com/sogzqizm/image/upload/v1796137874/common-bg-01.webp"); }
+.scenery-vessels { --decode-scenery: url("https://res.cloudinary.com/sogzqizm/image/upload/v1796137878/common-scene-03.webp"); }

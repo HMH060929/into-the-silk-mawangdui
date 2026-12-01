@@ -1,7 +1,7 @@
 /* 线描与彩绘共用同一画框，取消灯光遮罩。 */
 .shaft-sticky { --silk-height: 103svh; }
 .shaft-sticky .shaft-image {
- background: #e5dfbc url("../assets/backgrounds/paper-texture-cropped.webp") center / cover;
+ background: #e5dfbc url("https://res.cloudinary.com/sogzqizm/image/upload/v1796137877/common-detail-01.webp") center / cover;
  opacity: 1; filter: none; transform: none;
 }
 .shaft-sticky .shaft-image::before, .shaft-sticky .silk-linework {
@@ -10,10 +10,10 @@
  transform: translate(-50%, -50%);
  background-position: center; background-size: 100% 100%; background-repeat: no-repeat;
 }
-.shaft-sticky .shaft-image::before { content: ""; background-image: url("../assets/fullframe/silk-map.webp"); }
+.shaft-sticky .shaft-image::before { content: ""; background-image: url("https://res.cloudinary.com/sogzqizm/image/upload/v1796137883/common-scene-12.webp"); }
 .shaft-sticky .silk-linework {
  z-index: 1; display: block; padding: 0; border: 0; border-radius: 0;
- background-color: transparent; background-image: url("../assets/fullframe/silk-linework.webp");
+ background-color: transparent; background-image: url("https://res.cloudinary.com/sogzqizm/image/upload/v1796137883/common-scene-11.webp");
  clip-path: polygon(13.2% 0,88% 0,88% 34.6%,70% 34.6%,70% 100%,30% 100%,30% 34.6%,13.2% 34.6%);
  opacity: 1; cursor: pointer; transition: opacity .45s ease;
 }

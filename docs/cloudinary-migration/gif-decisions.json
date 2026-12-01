@@ -1,0 +1,841 @@
+[
+  {
+    "gif_name": "file_00000000fde481fd9176e488429c1b09.gif",
+    "webp": "assets\\encounter\\envoys-animated.webp",
+    "provenance_record": true,
+    "gif_size": [
+      482,
+      362
+    ],
+    "gif_frames": 9,
+    "gif_loop": 0,
+    "gif_has_alpha": true,
+    "gif_duration": [
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140
+    ],
+    "webp_size": [
+      482,
+      362
+    ],
+    "webp_frames": 9,
+    "webp_loop": 0,
+    "webp_has_alpha": true,
+    "webp_duration": [
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140
+    ],
+    "same_geometry": true,
+    "same_timing": true,
+    "pixel_equal": true,
+    "frame_mean_absolute_rgb_error": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gif_safe": true,
+    "reason": "same source, geometry, alpha, timing and visible pixels"
+  },
+  {
+    "gif_name": "file_000000002e5481fd869c5f3f548d7412.gif",
+    "webp": "assets\\painting\\bird-animated.webp",
+    "provenance_record": true,
+    "gif_size": [
+      512,
+      341
+    ],
+    "gif_frames": 9,
+    "gif_loop": 0,
+    "gif_has_alpha": true,
+    "gif_duration": [
+      120,
+      120,
+      120,
+      120,
+      120,
+      120,
+      120,
+      120,
+      120
+    ],
+    "webp_size": [
+      512,
+      341
+    ],
+    "webp_frames": 9,
+    "webp_loop": 0,
+    "webp_has_alpha": true,
+    "webp_duration": [
+      120,
+      120,
+      120,
+      120,
+      120,
+      120,
+      120,
+      120,
+      120
+    ],
+    "same_geometry": true,
+    "same_timing": true,
+    "pixel_equal": true,
+    "frame_mean_absolute_rgb_error": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gif_safe": true,
+    "reason": "same source, geometry, alpha, timing and visible pixels"
+  },
+  {
+    "gif_name": "file_00000000d84081fd881912ba00b823b3.gif",
+    "webp": "assets\\encounter\\xinzhui-maids-animated.webp",
+    "provenance_record": true,
+    "gif_size": [
+      462,
+      378
+    ],
+    "gif_frames": 9,
+    "gif_loop": 0,
+    "gif_has_alpha": true,
+    "gif_duration": [
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140
+    ],
+    "webp_size": [
+      462,
+      378
+    ],
+    "webp_frames": 9,
+    "webp_loop": 0,
+    "webp_has_alpha": true,
+    "webp_duration": [
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140
+    ],
+    "same_geometry": true,
+    "same_timing": true,
+    "pixel_equal": true,
+    "frame_mean_absolute_rgb_error": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gif_safe": true,
+    "reason": "same source, geometry, alpha, timing and visible pixels"
+  },
+  {
+    "gif_name": "file_00000000bec481fd9b7619a57e6f3641.gif",
+    "webp": "assets\\painting\\beasts-animated.webp",
+    "provenance_record": true,
+    "gif_size": [
+      443,
+      443
+    ],
+    "gif_frames": 8,
+    "gif_loop": 0,
+    "gif_has_alpha": true,
+    "gif_duration": [
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180
+    ],
+    "webp_size": [
+      443,
+      443
+    ],
+    "webp_frames": 8,
+    "webp_loop": 0,
+    "webp_has_alpha": true,
+    "webp_duration": [
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180
+    ],
+    "same_geometry": true,
+    "same_timing": true,
+    "pixel_equal": true,
+    "frame_mean_absolute_rgb_error": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gif_safe": true,
+    "reason": "same source, geometry, alpha, timing and visible pixels"
+  },
+  {
+    "gif_name": "file_00000000c7648212add6bd51c63d0f7c.gif",
+    "webp": "assets\\painting\\fish-animated.webp",
+    "provenance_record": true,
+    "gif_size": [
+      564,
+      309
+    ],
+    "gif_frames": 9,
+    "gif_loop": 0,
+    "gif_has_alpha": true,
+    "gif_duration": [
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180
+    ],
+    "webp_size": [
+      564,
+      309
+    ],
+    "webp_frames": 9,
+    "webp_loop": 0,
+    "webp_has_alpha": true,
+    "webp_duration": [
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180
+    ],
+    "same_geometry": true,
+    "same_timing": true,
+    "pixel_equal": true,
+    "frame_mean_absolute_rgb_error": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gif_safe": true,
+    "reason": "same source, geometry, alpha, timing and visible pixels"
+  },
+  {
+    "gif_name": "file_00000000404881fd8234808f173b05a8.gif",
+    "webp": "assets\\painting\\giant-animated.webp",
+    "provenance_record": true,
+    "gif_size": [
+      437,
+      399
+    ],
+    "gif_frames": 9,
+    "gif_loop": 0,
+    "gif_has_alpha": true,
+    "gif_duration": [
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180
+    ],
+    "webp_size": [
+      437,
+      399
+    ],
+    "webp_frames": 9,
+    "webp_loop": 0,
+    "webp_has_alpha": true,
+    "webp_duration": [
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180
+    ],
+    "same_geometry": true,
+    "same_timing": true,
+    "pixel_equal": true,
+    "frame_mean_absolute_rgb_error": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gif_safe": true,
+    "reason": "same source, geometry, alpha, timing and visible pixels"
+  },
+  {
+    "gif_name": "file_00000000fcd48212863d141da859ca07.gif",
+    "webp": "assets\\painting\\banquet-animated.webp",
+    "provenance_record": true,
+    "gif_size": [
+      512,
+      341
+    ],
+    "gif_frames": 9,
+    "gif_loop": 0,
+    "gif_has_alpha": true,
+    "gif_duration": [
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180
+    ],
+    "webp_size": [
+      512,
+      341
+    ],
+    "webp_frames": 9,
+    "webp_loop": 0,
+    "webp_has_alpha": true,
+    "webp_duration": [
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180
+    ],
+    "same_geometry": true,
+    "same_timing": true,
+    "pixel_equal": true,
+    "frame_mean_absolute_rgb_error": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gif_safe": true,
+    "reason": "same source, geometry, alpha, timing and visible pixels"
+  },
+  {
+    "gif_name": "file_00000000eef48230a8ee356f9a015fb1.gif",
+    "webp": "assets\\painting\\roof-animated.webp",
+    "provenance_record": true,
+    "gif_size": [
+      512,
+      341
+    ],
+    "gif_frames": 9,
+    "gif_loop": 0,
+    "gif_has_alpha": true,
+    "gif_duration": [
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140
+    ],
+    "webp_size": [
+      512,
+      341
+    ],
+    "webp_frames": 9,
+    "webp_loop": 0,
+    "webp_has_alpha": true,
+    "webp_duration": [
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140
+    ],
+    "same_geometry": true,
+    "same_timing": true,
+    "pixel_equal": true,
+    "frame_mean_absolute_rgb_error": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gif_safe": true,
+    "reason": "same source, geometry, alpha, timing and visible pixels"
+  },
+  {
+    "gif_name": "file_00000000ced481fdb68dde51fbd99fd3.gif",
+    "webp": "assets\\painting\\rider-right-animated.webp",
+    "provenance_record": true,
+    "gif_size": [
+      442,
+      394
+    ],
+    "gif_frames": 9,
+    "gif_loop": 0,
+    "gif_has_alpha": true,
+    "gif_duration": [
+      160,
+      160,
+      160,
+      160,
+      160,
+      160,
+      160,
+      160,
+      160
+    ],
+    "webp_size": [
+      1052,
+      2142
+    ],
+    "webp_frames": 9,
+    "webp_loop": 0,
+    "webp_has_alpha": true,
+    "webp_duration": [
+      160,
+      160,
+      160,
+      160,
+      160,
+      160,
+      160,
+      160,
+      160
+    ],
+    "same_geometry": false,
+    "same_timing": true,
+    "pixel_equal": false,
+    "gif_safe": false,
+    "reason": "original GIF canvas/crop differs from existing WebP; preserve current composition"
+  },
+  {
+    "gif_name": "file_000000002f04821299c916e577a4c4e9.gif",
+    "webp": "assets\\painting\\rider-left-animated.webp",
+    "provenance_record": true,
+    "gif_size": [
+      442,
+      394
+    ],
+    "gif_frames": 9,
+    "gif_loop": 0,
+    "gif_has_alpha": true,
+    "gif_duration": [
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180
+    ],
+    "webp_size": [
+      865,
+      2009
+    ],
+    "webp_frames": 9,
+    "webp_loop": 0,
+    "webp_has_alpha": true,
+    "webp_duration": [
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180
+    ],
+    "same_geometry": false,
+    "same_timing": true,
+    "pixel_equal": false,
+    "gif_safe": false,
+    "reason": "original GIF canvas/crop differs from existing WebP; preserve current composition"
+  },
+  {
+    "gif_name": "file_0000000059a081fdba23be0a86bae41b.gif",
+    "webp": "assets\\painting\\gate-right-animated.webp",
+    "provenance_record": true,
+    "gif_size": [
+      362,
+      362
+    ],
+    "gif_frames": 12,
+    "gif_loop": 0,
+    "gif_has_alpha": true,
+    "gif_duration": [
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140
+    ],
+    "webp_size": [
+      1069,
+      1228
+    ],
+    "webp_frames": 12,
+    "webp_loop": 0,
+    "webp_has_alpha": true,
+    "webp_duration": [
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140
+    ],
+    "same_geometry": false,
+    "same_timing": true,
+    "pixel_equal": false,
+    "gif_safe": false,
+    "reason": "original GIF canvas/crop differs from existing WebP; preserve current composition"
+  },
+  {
+    "gif_name": "file_00000000bb6c81fdbce92aef89cd7595.gif",
+    "webp": "assets\\painting\\gate-left-animated.webp",
+    "provenance_record": true,
+    "gif_size": [
+      362,
+      362
+    ],
+    "gif_frames": 12,
+    "gif_loop": 0,
+    "gif_has_alpha": true,
+    "gif_duration": [
+      120,
+      120,
+      120,
+      120,
+      120,
+      120,
+      120,
+      120,
+      120,
+      120,
+      120,
+      120
+    ],
+    "webp_size": [
+      1219,
+      1157
+    ],
+    "webp_frames": 12,
+    "webp_loop": 0,
+    "webp_has_alpha": true,
+    "webp_duration": [
+      120,
+      120,
+      120,
+      120,
+      120,
+      120,
+      120,
+      120,
+      120,
+      120,
+      120,
+      120
+    ],
+    "same_geometry": false,
+    "same_timing": true,
+    "pixel_equal": false,
+    "gif_safe": false,
+    "reason": "original GIF canvas/crop differs from existing WebP; preserve current composition"
+  },
+  {
+    "gif_name": "file_000000006c408212a6a7def967f953c9.gif",
+    "webp": "assets\\painting\\dragons-animated.webp",
+    "provenance_record": true,
+    "gif_size": [
+      362,
+      362
+    ],
+    "gif_frames": 12,
+    "gif_loop": 0,
+    "gif_has_alpha": true,
+    "gif_duration": [
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180
+    ],
+    "webp_size": [
+      670,
+      465
+    ],
+    "webp_frames": 12,
+    "webp_loop": 0,
+    "webp_has_alpha": true,
+    "webp_duration": [
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180
+    ],
+    "same_geometry": false,
+    "same_timing": true,
+    "pixel_equal": false,
+    "gif_safe": false,
+    "reason": "original GIF canvas/crop differs from existing WebP; preserve current composition"
+  },
+  {
+    "gif_name": "file_00000000d71c81fd8d56eecbc029645c.gif",
+    "webp": "assets\\painting\\moon-animated.webp",
+    "provenance_record": true,
+    "gif_size": [
+      414,
+      408
+    ],
+    "gif_frames": 9,
+    "gif_loop": 0,
+    "gif_has_alpha": true,
+    "gif_duration": [
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180
+    ],
+    "webp_size": [
+      485,
+      686
+    ],
+    "webp_frames": 9,
+    "webp_loop": 0,
+    "webp_has_alpha": true,
+    "webp_duration": [
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180,
+      180
+    ],
+    "same_geometry": false,
+    "same_timing": true,
+    "pixel_equal": false,
+    "gif_safe": false,
+    "reason": "original GIF canvas/crop differs from existing WebP; preserve current composition"
+  },
+  {
+    "gif_name": "file_00000000ed388212adb39abdcb17b48e.gif",
+    "webp": "assets\\painting\\sun-animated.webp",
+    "provenance_record": true,
+    "gif_size": [
+      427,
+      409
+    ],
+    "gif_frames": 9,
+    "gif_loop": 0,
+    "gif_has_alpha": true,
+    "gif_duration": [
+      150,
+      150,
+      150,
+      150,
+      150,
+      150,
+      150,
+      150,
+      150
+    ],
+    "webp_size": [
+      415,
+      704
+    ],
+    "webp_frames": 9,
+    "webp_loop": 0,
+    "webp_has_alpha": true,
+    "webp_duration": [
+      150,
+      150,
+      150,
+      150,
+      150,
+      150,
+      150,
+      150,
+      150
+    ],
+    "same_geometry": false,
+    "same_timing": true,
+    "pixel_equal": false,
+    "gif_safe": false,
+    "reason": "original GIF canvas/crop differs from existing WebP; preserve current composition"
+  },
+  {
+    "gif_name": "file_00000000d68081fdb6e9eee11a1f394d.gif",
+    "webp": "assets\\painting\\deity-animated.webp",
+    "provenance_record": true,
+    "gif_size": [
+      591,
+      295
+    ],
+    "gif_frames": 9,
+    "gif_loop": 0,
+    "gif_has_alpha": true,
+    "gif_duration": [
+      160,
+      160,
+      160,
+      160,
+      160,
+      160,
+      160,
+      160,
+      160
+    ],
+    "webp_size": [
+      785,
+      403
+    ],
+    "webp_frames": 9,
+    "webp_loop": 0,
+    "webp_has_alpha": true,
+    "webp_duration": [
+      160,
+      160,
+      160,
+      160,
+      160,
+      160,
+      160,
+      160,
+      160
+    ],
+    "same_geometry": false,
+    "same_timing": true,
+    "pixel_equal": false,
+    "gif_safe": false,
+    "reason": "original GIF canvas/crop differs from existing WebP; preserve current composition"
+  }
+]

@@ -1,6 +1,6 @@
 /* 用户指定纸纹：帛画之下及五境后的一级页面 */
 .shaft-sticky .shaft-image {
- background-image: url("../assets/fullframe/silk-map.webp"), url("../assets/backgrounds/paper-texture-cropped.webp");
+ background-image: url("https://res.cloudinary.com/sogzqizm/image/upload/v1796137883/common-scene-12.webp"), url("https://res.cloudinary.com/sogzqizm/image/upload/v1796137877/common-detail-01.webp");
  background-size: auto 103%, cover;
  background-position: center, center;
  background-repeat: no-repeat;
@@ -10,7 +10,7 @@
  .shaft-sticky .shaft-image { background-size: auto 115%, cover; }
 }
 .decode-section, .epilogue-section {
- background: #e9d5a6 url("../assets/backgrounds/paper-texture-cropped.webp") center / cover;
+ background: #e9d5a6 url("https://res.cloudinary.com/sogzqizm/image/upload/v1796137877/common-detail-01.webp") center / cover;
  color: #392d20;
  --rice: #392d20;
  --rice-dim: #584631;

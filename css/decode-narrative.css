@@ -4,7 +4,7 @@
 .dx-sun-bird .dx-spot-1{--x:48%;--y:31%}.dx-sun-bird .dx-spot-2{--x:62%;--y:21%}.dx-sun-bird .dx-spot-3{--x:70%;--y:36%}
 body.decode-scenery{background:#102825;color:#e9e1c9}
 body.decode-scenery::before{background:radial-gradient(ellipse at 76% 26%,#438e7450,transparent 56%),radial-gradient(ellipse at 12% 78%,#52777035,transparent 60%),linear-gradient(125deg,#10201f,#142e2c 48%,#10221f);z-index:-2}
-body.decode-scenery::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:url('../assets/backgrounds/paper-texture-cropped.webp') center/cover no-repeat;opacity:.045;mix-blend-mode:screen}
+body.decode-scenery::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:url('https://res.cloudinary.com/sogzqizm/image/upload/v1796137877/common-detail-01.webp') center/cover no-repeat;opacity:.045;mix-blend-mode:screen}
 .decode-scenery .decode-wrap{width:min(1320px,90%);max-width:none;padding:110px 0 0;margin:auto}
 .decode-opening{position:relative;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:4vw;min-height:140svh;align-items:start;padding:40px 5% 100px 0}
 .decode-opening .decode-hero{position:sticky;top:150px;text-align:left;margin:0;padding:50px 0 0;transition:opacity .3s}

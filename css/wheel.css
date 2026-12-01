@@ -7,7 +7,7 @@
 
 .wheel-section {
   position: relative;
-  background: #0a242a url("../assets/backgrounds/encounter-lakeshore.webp") center / cover no-repeat;
+  background: #0a242a url("https://res.cloudinary.com/sogzqizm/image/upload/v1796137874/common-bg-01.webp") center / cover no-repeat;
 }
 
 /* 五个不可见锚点，零尺寸，不参与布局，仅承接 realm-* hash */
@@ -73,23 +73,23 @@
   animation-fill-mode: both;
 }
 .wb-1 {
-  background-image: url(../assets/backgrounds/encounter-lakeshore.webp);
+  background-image: url(https://res.cloudinary.com/sogzqizm/image/upload/v1796137874/common-bg-01.webp);
   animation-name: wb-1;
 }
 .wb-2 {
-  background-image: url(../assets/backgrounds/human.webp);
+  background-image: url(https://res.cloudinary.com/sogzqizm/image/upload/v1796137878/common-scene-03.webp);
   animation-name: wb-2;
 }
 .wb-3 {
-  background-image: url(../assets/backgrounds/underworld.webp);
+  background-image: url(https://res.cloudinary.com/sogzqizm/image/upload/v1796137879/common-scene-05.webp);
   animation-name: wb-3;
 }
 .wb-4 {
-  background-image: url(../assets/backgrounds/gate.webp);
+  background-image: url(https://res.cloudinary.com/sogzqizm/image/upload/v1796137877/common-scene-01.webp);
   animation-name: wb-4;
 }
 .wb-5 {
-  background-image: url(../assets/backgrounds/heaven.webp);
+  background-image: url(https://res.cloudinary.com/sogzqizm/image/upload/v1796137878/common-scene-02.webp);
   animation-name: wb-5;
 }
 

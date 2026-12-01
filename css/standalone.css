@@ -5,11 +5,11 @@
    ============================================================ */
 
 /* ---------- 各境静态背景变量 ---------- */
-body.realm-encounter { --static-scenery: url("../assets/backgrounds/encounter-lakeshore.webp"); }
-body.realm-human { --static-scenery: url("../assets/backgrounds/human.webp"); }
-body.realm-underworld { --static-scenery: url("../assets/backgrounds/underworld.webp"); }
-body.realm-gate { --static-scenery: url("../assets/backgrounds/gate.webp"); }
-body.realm-heaven { --static-scenery: url("../assets/backgrounds/heaven.webp"); }
+body.realm-encounter { --static-scenery: url("https://res.cloudinary.com/sogzqizm/image/upload/v1796137874/common-bg-01.webp"); }
+body.realm-human { --static-scenery: url("https://res.cloudinary.com/sogzqizm/image/upload/v1796137878/common-scene-03.webp"); }
+body.realm-underworld { --static-scenery: url("https://res.cloudinary.com/sogzqizm/image/upload/v1796137879/common-scene-05.webp"); }
+body.realm-gate { --static-scenery: url("https://res.cloudinary.com/sogzqizm/image/upload/v1796137877/common-scene-01.webp"); }
+body.realm-heaven { --static-scenery: url("https://res.cloudinary.com/sogzqizm/image/upload/v1796137878/common-scene-02.webp"); }
 
 /* 独立页没有全局 story-backdrops，强制本境 scene 使用本境背景 */
 body.standalone .chapter .scene {

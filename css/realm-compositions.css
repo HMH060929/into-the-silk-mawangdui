@@ -1,8 +1,8 @@
 /* Five reading compositions. Existing cultural text and restoration controls are retained. */
 .paper-study .study-index { color:#8c3f30; letter-spacing:.24em; font:14px/1.8 serif; }
 .realm-encounter .realm-exploration { --field:#eee6d6; --ink:#293f38; --accent:#8f4231; background:#eee6d6; }
-.realm-encounter .explore-scene { background:linear-gradient(#eee6d6c9,#eee6d6c9),url('../assets/backgrounds/paper-texture-cropped.webp') center/cover; border-color:#8e775b30; }
-.realm-encounter .explore-scene::before { background:url('../assets/ink-branch.svg') right center/auto 85% no-repeat; opacity:.13; filter:none; }
+.realm-encounter .explore-scene { background:linear-gradient(#eee6d6c9,#eee6d6c9),url('https://res.cloudinary.com/sogzqizm/image/upload/v1796137877/common-detail-01.webp') center/cover; border-color:#8e775b30; }
+.realm-encounter .explore-scene::before { background:url('https://res.cloudinary.com/sogzqizm/image/upload/v1796137875/common-dec-03.svg') right center/auto 85% no-repeat; opacity:.13; filter:none; }
 .realm-encounter .explore-scene::after { background:linear-gradient(0deg,#eee6d6,transparent 20% 80%,#eee6d6); }
 .realm-encounter .explore-copy p:not(.explore-kicker) { color:#39483c; }
 .realm-encounter .explore-copy h2 { color:#293f38; }

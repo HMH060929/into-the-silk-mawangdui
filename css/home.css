@@ -215,7 +215,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   position: absolute;
   inset: -15%;
   background: linear-gradient(#02161b26, transparent 22%, #031b2012 55%, #03191e99 100%),
-    url("../assets/backgrounds/intro.webp") center / cover;
+    url("https://res.cloudinary.com/sogzqizm/image/upload/v1796137879/common-scene-04.webp") center / cover;
   filter: none;
 }
 .hero-haze {
@@ -296,7 +296,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .shaft-image {
   position: absolute;
   inset: 0;
-  background: url("../assets/backgrounds/intro.webp") center/cover;
+  background: url("https://res.cloudinary.com/sogzqizm/image/upload/v1796137879/common-scene-04.webp") center/cover;
   opacity: .3;
   transform: scale(1.2);
 }
@@ -522,7 +522,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .epilogue-bg {
   position: absolute;
   inset: 0;
-  background: url("../assets/backgrounds/heaven.webp") center/cover;
+  background: url("https://res.cloudinary.com/sogzqizm/image/upload/v1796137878/common-scene-02.webp") center/cover;
   opacity: .22;
 }
 .epilogue-shade {

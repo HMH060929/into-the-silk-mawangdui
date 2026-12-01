@@ -6,7 +6,7 @@
   .realm-ink-entry {
    display: block; position: fixed; inset: -12px; z-index: 1000;
    pointer-events: none;
-   background: #e6e1bd url("../assets/backgrounds/paper-texture-cropped.webp") center / cover;
+   background: #e6e1bd url("https://res.cloudinary.com/sogzqizm/image/upload/v1796137877/common-detail-01.webp") center / cover;
    mask-image:
     radial-gradient(ellipse at 47% 48%, transparent calc(var(--ink-hole) * .92), #000 calc(var(--ink-hole) + 26px)),
     radial-gradient(ellipse at 58% 42%, transparent calc(var(--ink-hole) * .76), #000 calc(var(--ink-hole) * .85 + 38px)),

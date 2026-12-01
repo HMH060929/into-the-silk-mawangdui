@@ -1,0 +1,2786 @@
+[
+  {
+    "file": "index.html",
+    "kind": "img:src",
+    "target": "assets/fh_part1_lw3-BDqJUJ3Z.webp",
+    "old_url": "assets/fh_part1_lw3-BDqJUJ3Z.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137874/common-dec-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "index.html",
+    "kind": "img:src",
+    "target": "assets/fh_part1_lw4-BFxUKgky.webp",
+    "old_url": "assets/fh_part1_lw4-BFxUKgky.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137875/common-dec-02.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "index.html",
+    "kind": "img:src",
+    "target": "assets/painting/moon.webp",
+    "old_url": "assets/painting/moon.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137887/f5-scene-02.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "index.html",
+    "kind": "img:src",
+    "target": "assets/painting/deity.webp",
+    "old_url": "assets/painting/deity.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137885/common-scene-14.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "index.html",
+    "kind": "img:src",
+    "target": "assets/painting/sun.webp",
+    "old_url": "assets/painting/sun.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137888/f5-scene-04.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "index.html",
+    "kind": "img:src",
+    "target": "assets/painting/canopy.webp",
+    "old_url": "assets/painting/canopy.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137898/f1-scene-02.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "index.html",
+    "kind": "img:src",
+    "target": "assets/encounter/envoys-animated.webp",
+    "old_url": "assets/encounter/envoys-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145394/file_00000000fde481fd9176e488429c1b09.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "index.html",
+    "kind": "img:src",
+    "target": "assets/encounter/xinzhui-maids-animated.webp",
+    "old_url": "assets/encounter/xinzhui-maids-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145391/file_00000000d84081fd881912ba00b823b3.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "index.html",
+    "kind": "img:src",
+    "target": "assets/painting/earth.webp",
+    "old_url": "assets/painting/earth.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137885/common-scene-15.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "index.html",
+    "kind": "img:src",
+    "target": "assets/painting/giant-animated.webp",
+    "old_url": "assets/painting/giant-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145398/file_00000000404881fd8234808f173b05a8.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "index.html",
+    "kind": "img:src",
+    "target": "assets/painting/fish-animated.webp",
+    "old_url": "assets/painting/fish-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145404/file_00000000c7648212add6bd51c63d0f7c.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "index.html",
+    "kind": "img:src",
+    "target": "assets/encounter/envoys-animated.webp",
+    "old_url": "assets/encounter/envoys-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145394/file_00000000fde481fd9176e488429c1b09.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "index.html",
+    "kind": "img:src",
+    "target": "assets/encounter/xinzhui-maids-animated.webp",
+    "old_url": "assets/encounter/xinzhui-maids-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145391/file_00000000d84081fd881912ba00b823b3.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "index.html",
+    "kind": "img:src",
+    "target": "assets/painting/roof-animated.webp",
+    "old_url": "assets/painting/roof-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145408/file_00000000eef48230a8ee356f9a015fb1.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "index.html",
+    "kind": "img:src",
+    "target": "assets/painting/banquet-animated.webp",
+    "old_url": "assets/painting/banquet-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145414/file_00000000fcd48212863d141da859ca07.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "index.html",
+    "kind": "img:src",
+    "target": "assets/painting/earth.webp",
+    "old_url": "assets/painting/earth.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137885/common-scene-15.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "index.html",
+    "kind": "img:src",
+    "target": "assets/painting/giant-animated.webp",
+    "old_url": "assets/painting/giant-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145398/file_00000000404881fd8234808f173b05a8.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "index.html",
+    "kind": "img:src",
+    "target": "assets/painting/gate-left-animated.webp",
+    "old_url": "assets/painting/gate-left-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137902/f4-scene-04.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "index.html",
+    "kind": "img:src",
+    "target": "assets/painting/dragons-animated.webp",
+    "old_url": "assets/painting/dragons-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137915/f3-scene-02.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "index.html",
+    "kind": "img:src",
+    "target": "assets/painting/gate-right-animated.webp",
+    "old_url": "assets/painting/gate-right-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137904/f4-scene-06.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "index.html",
+    "kind": "img:src",
+    "target": "assets/painting/sun-animated.webp",
+    "old_url": "assets/painting/sun-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137888/f5-scene-03.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "index.html",
+    "kind": "img:src",
+    "target": "assets/painting/moon-animated.webp",
+    "old_url": "assets/painting/moon-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137887/f5-scene-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "index.html",
+    "kind": "img:src",
+    "target": "assets/painting/deity-animated.webp",
+    "old_url": "assets/painting/deity-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137888/common-scene-13.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "index.html",
+    "kind": "img:src",
+    "target": "assets/wheel/cloud-rim.svg",
+    "old_url": "assets/wheel/cloud-rim.svg",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137874/common-cloud-03.svg",
+    "format": "SVG"
+  },
+  {
+    "file": "index.html",
+    "kind": "img:src",
+    "target": "assets/encounter/xinzhui-maids-animated.webp",
+    "old_url": "assets/encounter/xinzhui-maids-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145391/file_00000000d84081fd881912ba00b823b3.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "index.html",
+    "kind": "img:src",
+    "target": "assets/fullframe/puzzle-encounter.webp",
+    "old_url": "assets/fullframe/puzzle-encounter.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137880/common-scene-06.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "index.html",
+    "kind": "img:src",
+    "target": "assets/painting/banquet-animated.webp",
+    "old_url": "assets/painting/banquet-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145414/file_00000000fcd48212863d141da859ca07.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "index.html",
+    "kind": "img:src",
+    "target": "assets/fullframe/puzzle-human.webp",
+    "old_url": "assets/fullframe/puzzle-human.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137882/common-scene-09.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "index.html",
+    "kind": "img:src",
+    "target": "assets/painting/giant-animated.webp",
+    "old_url": "assets/painting/giant-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145398/file_00000000404881fd8234808f173b05a8.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "index.html",
+    "kind": "img:src",
+    "target": "assets/fullframe/puzzle-underworld.webp",
+    "old_url": "assets/fullframe/puzzle-underworld.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137882/common-scene-10.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "index.html",
+    "kind": "img:src",
+    "target": "assets/painting/gate-left-animated.webp",
+    "old_url": "assets/painting/gate-left-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137902/f4-scene-04.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "index.html",
+    "kind": "img:src",
+    "target": "assets/fullframe/puzzle-gate.webp",
+    "old_url": "assets/fullframe/puzzle-gate.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137882/common-scene-07.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "index.html",
+    "kind": "img:src",
+    "target": "assets/painting/sun-animated.webp",
+    "old_url": "assets/painting/sun-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137888/f5-scene-03.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "index.html",
+    "kind": "img:src",
+    "target": "assets/fullframe/puzzle-heaven.webp",
+    "old_url": "assets/fullframe/puzzle-heaven.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137882/common-scene-08.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "index.html",
+    "kind": "img:src",
+    "target": "assets/fullframe/puzzle-heaven.webp",
+    "old_url": "assets/fullframe/puzzle-heaven.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137882/common-scene-08.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "index.html",
+    "kind": "img:src",
+    "target": "assets/fullframe/puzzle-gate.webp",
+    "old_url": "assets/fullframe/puzzle-gate.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137882/common-scene-07.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "index.html",
+    "kind": "img:src",
+    "target": "assets/fullframe/puzzle-encounter.webp",
+    "old_url": "assets/fullframe/puzzle-encounter.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137880/common-scene-06.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "index.html",
+    "kind": "img:src",
+    "target": "assets/fullframe/puzzle-human.webp",
+    "old_url": "assets/fullframe/puzzle-human.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137882/common-scene-09.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "index.html",
+    "kind": "img:src",
+    "target": "assets/fullframe/puzzle-underworld.webp",
+    "old_url": "assets/fullframe/puzzle-underworld.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137882/common-scene-10.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "index.html",
+    "kind": "img:src",
+    "target": "assets/backgrounds/encounter-lakeshore.webp",
+    "old_url": "assets/backgrounds/encounter-lakeshore.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137874/common-bg-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "index.html",
+    "kind": "img:src",
+    "target": "assets/encounter/xinzhui-maids-animated.webp",
+    "old_url": "assets/encounter/xinzhui-maids-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145391/file_00000000d84081fd881912ba00b823b3.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "index.html",
+    "kind": "img:src",
+    "target": "assets/backgrounds/human.webp",
+    "old_url": "assets/backgrounds/human.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137878/common-scene-03.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "index.html",
+    "kind": "img:src",
+    "target": "assets/painting/banquet-animated.webp",
+    "old_url": "assets/painting/banquet-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145414/file_00000000fcd48212863d141da859ca07.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "index.html",
+    "kind": "img:src",
+    "target": "assets/backgrounds/underworld.webp",
+    "old_url": "assets/backgrounds/underworld.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137879/common-scene-05.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "index.html",
+    "kind": "img:src",
+    "target": "assets/painting/giant-animated.webp",
+    "old_url": "assets/painting/giant-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145398/file_00000000404881fd8234808f173b05a8.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "index.html",
+    "kind": "img:src",
+    "target": "assets/backgrounds/gate.webp",
+    "old_url": "assets/backgrounds/gate.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137877/common-scene-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "index.html",
+    "kind": "img:src",
+    "target": "assets/painting/gate-left-animated.webp",
+    "old_url": "assets/painting/gate-left-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137902/f4-scene-04.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "index.html",
+    "kind": "img:src",
+    "target": "assets/backgrounds/heaven.webp",
+    "old_url": "assets/backgrounds/heaven.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137878/common-scene-02.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "index.html",
+    "kind": "img:src",
+    "target": "assets/painting/sun-animated.webp",
+    "old_url": "assets/painting/sun-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137888/f5-scene-03.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "index.html",
+    "kind": "img:src",
+    "target": "assets/fullframe/silk-map.webp",
+    "old_url": "assets/fullframe/silk-map.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137883/common-scene-12.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/giant-hands.html",
+    "kind": "img:src",
+    "target": "assets/decode/explorer/giant-hands-subject.webp",
+    "old_url": "../../assets/decode/explorer/giant-hands-subject.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137905/decode-detail-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/giant-hands.html",
+    "kind": "image:href",
+    "target": "assets/decode/explorer/giant-hands-subject.webp",
+    "old_url": "../../assets/decode/explorer/giant-hands-subject.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137905/decode-detail-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/giant-hands.html",
+    "kind": "image:href",
+    "target": "assets/decode/explorer/giant-hands-subject.webp",
+    "old_url": "../../assets/decode/explorer/giant-hands-subject.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137905/decode-detail-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/giant-hands.html",
+    "kind": "image:href",
+    "target": "assets/decode/explorer/giant-hands-subject.webp",
+    "old_url": "../../assets/decode/explorer/giant-hands-subject.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137905/decode-detail-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/giant-hands.html",
+    "kind": "img:src",
+    "target": "assets/fullframe/silk-map.webp",
+    "old_url": "../../assets/fullframe/silk-map.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137883/common-scene-12.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/giant-hands.html",
+    "kind": "img:src",
+    "target": "assets/painting/giant-animated.webp",
+    "old_url": "../../assets/painting/giant-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145398/file_00000000404881fd8234808f173b05a8.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "html/decode/giant-hands.html",
+    "kind": "img:src",
+    "target": "assets/painting/earth.webp",
+    "old_url": "../../assets/painting/earth.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137885/common-scene-15.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/giant-hands.html",
+    "kind": "img:src",
+    "target": "assets/fullframe/silk-map.webp",
+    "old_url": "../../assets/fullframe/silk-map.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137883/common-scene-12.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/giant-hands.html",
+    "kind": "img:src",
+    "target": "assets/decode/explorer/giant-hands-subject.webp",
+    "old_url": "../../assets/decode/explorer/giant-hands-subject.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137905/decode-detail-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/giant-hands.html",
+    "kind": "image:href",
+    "target": "assets/decode/explorer/giant-hands-subject.webp",
+    "old_url": "../../assets/decode/explorer/giant-hands-subject.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137905/decode-detail-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/giant-hands.html",
+    "kind": "image:href",
+    "target": "assets/decode/explorer/giant-hands-subject.webp",
+    "old_url": "../../assets/decode/explorer/giant-hands-subject.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137905/decode-detail-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/giant-hands.html",
+    "kind": "image:href",
+    "target": "assets/decode/explorer/giant-hands-subject.webp",
+    "old_url": "../../assets/decode/explorer/giant-hands-subject.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137905/decode-detail-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/identify-xinzhui.html",
+    "kind": "img:src",
+    "target": "assets/decode/explorer/identify-xinzhui-subject.webp",
+    "old_url": "../../assets/decode/explorer/identify-xinzhui-subject.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137905/decode-detail-02.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/identify-xinzhui.html",
+    "kind": "image:href",
+    "target": "assets/decode/explorer/identify-xinzhui-subject.webp",
+    "old_url": "../../assets/decode/explorer/identify-xinzhui-subject.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137905/decode-detail-02.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/identify-xinzhui.html",
+    "kind": "image:href",
+    "target": "assets/decode/explorer/identify-xinzhui-subject.webp",
+    "old_url": "../../assets/decode/explorer/identify-xinzhui-subject.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137905/decode-detail-02.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/identify-xinzhui.html",
+    "kind": "image:href",
+    "target": "assets/decode/explorer/identify-xinzhui-subject.webp",
+    "old_url": "../../assets/decode/explorer/identify-xinzhui-subject.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137905/decode-detail-02.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/identify-xinzhui.html",
+    "kind": "img:src",
+    "target": "assets/fullframe/silk-map.webp",
+    "old_url": "../../assets/fullframe/silk-map.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137883/common-scene-12.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/identify-xinzhui.html",
+    "kind": "img:src",
+    "target": "assets/encounter/xinzhui-maids-animated.webp",
+    "old_url": "../../assets/encounter/xinzhui-maids-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145391/file_00000000d84081fd881912ba00b823b3.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "html/decode/identify-xinzhui.html",
+    "kind": "img:src",
+    "target": "assets/fullframe/silk-map.webp",
+    "old_url": "../../assets/fullframe/silk-map.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137883/common-scene-12.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/identify-xinzhui.html",
+    "kind": "img:src",
+    "target": "assets/decode/explorer/identify-xinzhui-subject.webp",
+    "old_url": "../../assets/decode/explorer/identify-xinzhui-subject.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137905/decode-detail-02.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/identify-xinzhui.html",
+    "kind": "image:href",
+    "target": "assets/decode/explorer/identify-xinzhui-subject.webp",
+    "old_url": "../../assets/decode/explorer/identify-xinzhui-subject.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137905/decode-detail-02.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/identify-xinzhui.html",
+    "kind": "image:href",
+    "target": "assets/decode/explorer/identify-xinzhui-subject.webp",
+    "old_url": "../../assets/decode/explorer/identify-xinzhui-subject.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137905/decode-detail-02.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/identify-xinzhui.html",
+    "kind": "image:href",
+    "target": "assets/decode/explorer/identify-xinzhui-subject.webp",
+    "old_url": "../../assets/decode/explorer/identify-xinzhui-subject.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137905/decode-detail-02.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/sun-bird.html",
+    "kind": "img:src",
+    "target": "assets/painting/sun-animated.webp",
+    "old_url": "../../assets/painting/sun-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137888/f5-scene-03.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/sun-bird.html",
+    "kind": "image:href",
+    "target": "assets/painting/sun-animated.webp",
+    "old_url": "../../assets/painting/sun-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137888/f5-scene-03.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/sun-bird.html",
+    "kind": "image:href",
+    "target": "assets/painting/sun-animated.webp",
+    "old_url": "../../assets/painting/sun-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137888/f5-scene-03.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/sun-bird.html",
+    "kind": "image:href",
+    "target": "assets/painting/sun-animated.webp",
+    "old_url": "../../assets/painting/sun-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137888/f5-scene-03.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/sun-bird.html",
+    "kind": "img:src",
+    "target": "assets/fullframe/silk-map.webp",
+    "old_url": "../../assets/fullframe/silk-map.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137883/common-scene-12.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/sun-bird.html",
+    "kind": "img:src",
+    "target": "assets/painting/sun-animated.webp",
+    "old_url": "../../assets/painting/sun-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137888/f5-scene-03.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/sun-bird.html",
+    "kind": "img:src",
+    "target": "assets/painting/moon-animated.webp",
+    "old_url": "../../assets/painting/moon-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137887/f5-scene-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/sun-bird.html",
+    "kind": "img:src",
+    "target": "assets/fullframe/silk-map.webp",
+    "old_url": "../../assets/fullframe/silk-map.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137883/common-scene-12.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/sun-bird.html",
+    "kind": "img:src",
+    "target": "assets/painting/sun-animated.webp",
+    "old_url": "../../assets/painting/sun-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137888/f5-scene-03.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/sun-bird.html",
+    "kind": "image:href",
+    "target": "assets/painting/sun-animated.webp",
+    "old_url": "../../assets/painting/sun-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137888/f5-scene-03.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/sun-bird.html",
+    "kind": "image:href",
+    "target": "assets/painting/sun-animated.webp",
+    "old_url": "../../assets/painting/sun-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137888/f5-scene-03.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/sun-bird.html",
+    "kind": "image:href",
+    "target": "assets/painting/sun-animated.webp",
+    "old_url": "../../assets/painting/sun-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137888/f5-scene-03.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/twin-gates.html",
+    "kind": "img:src",
+    "target": "assets/painting/gate-left-animated.webp",
+    "old_url": "../../assets/painting/gate-left-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137902/f4-scene-04.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/twin-gates.html",
+    "kind": "image:href",
+    "target": "assets/painting/gate-left-animated.webp",
+    "old_url": "../../assets/painting/gate-left-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137902/f4-scene-04.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/twin-gates.html",
+    "kind": "image:href",
+    "target": "assets/painting/gate-left-animated.webp",
+    "old_url": "../../assets/painting/gate-left-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137902/f4-scene-04.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/twin-gates.html",
+    "kind": "image:href",
+    "target": "assets/painting/gate-left-animated.webp",
+    "old_url": "../../assets/painting/gate-left-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137902/f4-scene-04.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/twin-gates.html",
+    "kind": "img:src",
+    "target": "assets/fullframe/silk-map.webp",
+    "old_url": "../../assets/fullframe/silk-map.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137883/common-scene-12.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/twin-gates.html",
+    "kind": "img:src",
+    "target": "assets/painting/gate-left-animated.webp",
+    "old_url": "../../assets/painting/gate-left-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137902/f4-scene-04.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/twin-gates.html",
+    "kind": "img:src",
+    "target": "assets/painting/gate-right-animated.webp",
+    "old_url": "../../assets/painting/gate-right-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137904/f4-scene-06.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/twin-gates.html",
+    "kind": "img:src",
+    "target": "assets/fullframe/silk-map.webp",
+    "old_url": "../../assets/fullframe/silk-map.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137883/common-scene-12.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/twin-gates.html",
+    "kind": "img:src",
+    "target": "assets/painting/gate-left-animated.webp",
+    "old_url": "../../assets/painting/gate-left-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137902/f4-scene-04.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/twin-gates.html",
+    "kind": "image:href",
+    "target": "assets/painting/gate-left-animated.webp",
+    "old_url": "../../assets/painting/gate-left-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137902/f4-scene-04.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/twin-gates.html",
+    "kind": "image:href",
+    "target": "assets/painting/gate-left-animated.webp",
+    "old_url": "../../assets/painting/gate-left-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137902/f4-scene-04.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/twin-gates.html",
+    "kind": "image:href",
+    "target": "assets/painting/gate-left-animated.webp",
+    "old_url": "../../assets/painting/gate-left-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137902/f4-scene-04.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/vessels.html",
+    "kind": "image:href",
+    "target": "assets/fullframe/silk-map.webp",
+    "old_url": "../../assets/fullframe/silk-map.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137883/common-scene-12.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/vessels.html",
+    "kind": "image:href",
+    "target": "assets/fullframe/silk-map.webp",
+    "old_url": "../../assets/fullframe/silk-map.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137883/common-scene-12.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/vessels.html",
+    "kind": "image:href",
+    "target": "assets/fullframe/silk-map.webp",
+    "old_url": "../../assets/fullframe/silk-map.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137883/common-scene-12.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/vessels.html",
+    "kind": "image:href",
+    "target": "assets/fullframe/silk-map.webp",
+    "old_url": "../../assets/fullframe/silk-map.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137883/common-scene-12.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/vessels.html",
+    "kind": "image:href",
+    "target": "assets/fullframe/silk-map.webp",
+    "old_url": "../../assets/fullframe/silk-map.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137883/common-scene-12.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/vessels.html",
+    "kind": "image:href",
+    "target": "assets/fullframe/silk-map.webp",
+    "old_url": "../../assets/fullframe/silk-map.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137883/common-scene-12.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/vessels.html",
+    "kind": "image:href",
+    "target": "assets/fullframe/silk-map.webp",
+    "old_url": "../../assets/fullframe/silk-map.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137883/common-scene-12.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/vessels.html",
+    "kind": "img:src",
+    "target": "assets/painting/banquet-animated.webp",
+    "old_url": "../../assets/painting/banquet-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145414/file_00000000fcd48212863d141da859ca07.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "html/decode/vessels.html",
+    "kind": "img:src",
+    "target": "assets/fullframe/silk-map.webp",
+    "old_url": "../../assets/fullframe/silk-map.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137883/common-scene-12.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/decode/vessels.html",
+    "kind": "img:src",
+    "target": "assets/fullframe/silk-map.webp",
+    "old_url": "../../assets/fullframe/silk-map.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137883/common-scene-12.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/encounter.html",
+    "kind": "img:src",
+    "target": "assets/fullframe/silk-map.webp",
+    "old_url": "../../assets/fullframe/silk-map.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137883/common-scene-12.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/encounter.html",
+    "kind": "img:src",
+    "target": "assets/encounter/cloud-10.webp",
+    "old_url": "../../assets/encounter/cloud-10.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137892/f1-cloud-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/encounter.html",
+    "kind": "img:src",
+    "target": "assets/encounter/f1-decoration-01.webp",
+    "old_url": "../../assets/encounter/f1-decoration-01.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137896/f1-dec-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/encounter.html",
+    "kind": "img:src",
+    "target": "assets/encounter/xinzhui-maids-animated.webp",
+    "old_url": "../../assets/encounter/xinzhui-maids-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145391/file_00000000d84081fd881912ba00b823b3.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "html/realms/encounter.html",
+    "kind": "img:src",
+    "target": "assets/encounter/cloud-12.webp",
+    "old_url": "../../assets/encounter/cloud-12.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137893/f1-cloud-03.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/encounter.html",
+    "kind": "img:src",
+    "target": "assets/encounter/cloud-11.webp",
+    "old_url": "../../assets/encounter/cloud-11.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137893/f1-cloud-02.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/encounter.html",
+    "kind": "img:src",
+    "target": "assets/fullframe/crop-encounter.webp",
+    "old_url": "../../assets/fullframe/crop-encounter.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137897/f1-detail-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/encounter.html",
+    "kind": "img:src",
+    "target": "assets/encounter/envoys-animated.webp",
+    "old_url": "../../assets/encounter/envoys-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145394/file_00000000fde481fd9176e488429c1b09.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "html/realms/encounter.html",
+    "kind": "img:src",
+    "target": "assets/encounter/xinzhui-maids-animated.webp",
+    "old_url": "../../assets/encounter/xinzhui-maids-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145391/file_00000000d84081fd881912ba00b823b3.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "html/realms/encounter.html",
+    "kind": "img:src",
+    "target": "assets/painting/canopy.webp",
+    "old_url": "../../assets/painting/canopy.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137898/f1-scene-02.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/encounter.html",
+    "kind": "img:src",
+    "target": "assets/painting/canopy.webp",
+    "old_url": "../../assets/painting/canopy.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137898/f1-scene-02.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/encounter.html",
+    "kind": "img:src",
+    "target": "assets/fullframe/silk-map.webp",
+    "old_url": "../../assets/fullframe/silk-map.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137883/common-scene-12.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/encounter.html",
+    "kind": "img:src",
+    "target": "assets/encounter/f1-birds-scene.webp",
+    "old_url": "../../assets/encounter/f1-birds-scene.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137891/f1-char-03.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/encounter.html",
+    "kind": "img:src",
+    "target": "assets/encounter/scene-cloud-02.webp",
+    "old_url": "../../assets/encounter/scene-cloud-02.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137895/f1-cloud-05.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/encounter.html",
+    "kind": "img:src",
+    "target": "assets/encounter/scene-cloud-01.webp",
+    "old_url": "../../assets/encounter/scene-cloud-01.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137894/f1-cloud-04.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/encounter.html",
+    "kind": "img:src",
+    "target": "assets/encounter/scene-cloud-05.webp",
+    "old_url": "../../assets/encounter/scene-cloud-05.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137896/f1-cloud-08.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/encounter.html",
+    "kind": "img:src",
+    "target": "assets/encounter/scene-cloud-03.webp",
+    "old_url": "../../assets/encounter/scene-cloud-03.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137895/f1-cloud-06.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/encounter.html",
+    "kind": "img:src",
+    "target": "assets/fullframe/silk-map.webp",
+    "old_url": "../../assets/fullframe/silk-map.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137883/common-scene-12.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/encounter.html",
+    "kind": "img:src",
+    "target": "assets/fullframe/crop-encounter.webp",
+    "old_url": "../../assets/fullframe/crop-encounter.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137897/f1-detail-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/encounter.html",
+    "kind": "image:href",
+    "target": "assets/fullframe/crop-encounter.webp",
+    "old_url": "../../assets/fullframe/crop-encounter.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137897/f1-detail-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/encounter.html",
+    "kind": "image:href",
+    "target": "assets/fullframe/crop-encounter.webp",
+    "old_url": "../../assets/fullframe/crop-encounter.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137897/f1-detail-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/encounter.html",
+    "kind": "image:href",
+    "target": "assets/fullframe/crop-encounter.webp",
+    "old_url": "../../assets/fullframe/crop-encounter.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137897/f1-detail-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/encounter.html",
+    "kind": "img:src",
+    "target": "assets/encounter/xinzhui-maids-animated.webp",
+    "old_url": "../../assets/encounter/xinzhui-maids-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145391/file_00000000d84081fd881912ba00b823b3.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "html/realms/encounter.html",
+    "kind": "img:src",
+    "target": "assets/encounter/envoys-animated.webp",
+    "old_url": "../../assets/encounter/envoys-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145394/file_00000000fde481fd9176e488429c1b09.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "html/realms/encounter.html",
+    "kind": "img:src",
+    "target": "assets/painting/canopy.webp",
+    "old_url": "../../assets/painting/canopy.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137898/f1-scene-02.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/encounter.html",
+    "kind": "img:src",
+    "target": "assets/painting/bird-animated.webp",
+    "old_url": "../../assets/painting/bird-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145388/file_000000002e5481fd869c5f3f548d7412.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "html/realms/encounter.html",
+    "kind": "img:src",
+    "target": "assets/encounter/xinzhui-maids-animated.webp",
+    "old_url": "../../assets/encounter/xinzhui-maids-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145391/file_00000000d84081fd881912ba00b823b3.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "html/realms/encounter.html",
+    "kind": "img:src",
+    "target": "assets/encounter/xinzhui-maids-animated.webp",
+    "old_url": "../../assets/encounter/xinzhui-maids-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145391/file_00000000d84081fd881912ba00b823b3.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "html/realms/encounter.html",
+    "kind": "img:src",
+    "target": "assets/encounter/envoys-animated.webp",
+    "old_url": "../../assets/encounter/envoys-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145394/file_00000000fde481fd9176e488429c1b09.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "html/realms/encounter.html",
+    "kind": "img:src",
+    "target": "assets/painting/canopy.webp",
+    "old_url": "../../assets/painting/canopy.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137898/f1-scene-02.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/encounter.html",
+    "kind": "img:src",
+    "target": "assets/encounter/xinzhui-maids-animated.webp",
+    "old_url": "../../assets/encounter/xinzhui-maids-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145391/file_00000000d84081fd881912ba00b823b3.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "html/realms/encounter.html",
+    "kind": "img:src",
+    "target": "assets/encounter/scene-01.webp",
+    "old_url": "../../assets/encounter/scene-01.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137898/f1-scene-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/encounter.html",
+    "kind": "img:src",
+    "target": "assets/encounter/scene-cloud-01.webp",
+    "old_url": "../../assets/encounter/scene-cloud-01.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137894/f1-cloud-04.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/encounter.html",
+    "kind": "img:src",
+    "target": "assets/encounter/scene-cloud-02.webp",
+    "old_url": "../../assets/encounter/scene-cloud-02.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137895/f1-cloud-05.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/encounter.html",
+    "kind": "img:src",
+    "target": "assets/encounter/scene-cloud-03.webp",
+    "old_url": "../../assets/encounter/scene-cloud-03.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137895/f1-cloud-06.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/encounter.html",
+    "kind": "img:src",
+    "target": "assets/encounter/scene-cloud-04.webp",
+    "old_url": "../../assets/encounter/scene-cloud-04.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137895/f1-cloud-07.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/encounter.html",
+    "kind": "img:src",
+    "target": "assets/encounter/scene-cloud-05.webp",
+    "old_url": "../../assets/encounter/scene-cloud-05.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137896/f1-cloud-08.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/encounter.html",
+    "kind": "img:src",
+    "target": "assets/fullframe/puzzle-encounter.webp",
+    "old_url": "../../assets/fullframe/puzzle-encounter.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137880/common-scene-06.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/encounter.html",
+    "kind": "img:src",
+    "target": "assets/encounter/xinzhui-maids-animated.webp",
+    "old_url": "../../assets/encounter/xinzhui-maids-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145391/file_00000000d84081fd881912ba00b823b3.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "html/realms/encounter.html",
+    "kind": "img:src",
+    "target": "assets/encounter/envoys-animated.webp",
+    "old_url": "../../assets/encounter/envoys-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145394/file_00000000fde481fd9176e488429c1b09.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "html/realms/encounter.html",
+    "kind": "img:src",
+    "target": "assets/painting/canopy.webp",
+    "old_url": "../../assets/painting/canopy.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137898/f1-scene-02.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/encounter.html",
+    "kind": "img:src",
+    "target": "assets/painting/bird-animated.webp",
+    "old_url": "../../assets/painting/bird-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145388/file_000000002e5481fd869c5f3f548d7412.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "html/realms/encounter.html",
+    "kind": "img:src",
+    "target": "assets/encounter/xinzhui-maids-animated.webp",
+    "old_url": "../../assets/encounter/xinzhui-maids-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145391/file_00000000d84081fd881912ba00b823b3.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "html/realms/encounter.html",
+    "kind": "img:src",
+    "target": "assets/encounter/envoys-animated.webp",
+    "old_url": "../../assets/encounter/envoys-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145394/file_00000000fde481fd9176e488429c1b09.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "html/realms/encounter.html",
+    "kind": "img:src",
+    "target": "assets/painting/canopy.webp",
+    "old_url": "../../assets/painting/canopy.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137898/f1-scene-02.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/encounter.html",
+    "kind": "img:src",
+    "target": "assets/encounter/envoys-animated.webp",
+    "old_url": "../../assets/encounter/envoys-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145394/file_00000000fde481fd9176e488429c1b09.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "html/realms/encounter.html",
+    "kind": "img:src",
+    "target": "assets/encounter/xinzhui-maids-animated.webp",
+    "old_url": "../../assets/encounter/xinzhui-maids-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145391/file_00000000d84081fd881912ba00b823b3.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "html/realms/encounter.html",
+    "kind": "img:src",
+    "target": "assets/fullframe/puzzle-encounter.webp",
+    "old_url": "../../assets/fullframe/puzzle-encounter.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137880/common-scene-06.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/gate.html",
+    "kind": "img:src",
+    "target": "assets/fullframe/silk-map.webp",
+    "old_url": "../../assets/fullframe/silk-map.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137883/common-scene-12.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/gate.html",
+    "kind": "img:src",
+    "target": "assets/gate/plum-branch.webp",
+    "old_url": "../../assets/gate/plum-branch.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137899/f4-dec-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/gate.html",
+    "kind": "img:src",
+    "target": "assets/painting/gate-left-animated.webp",
+    "old_url": "../../assets/painting/gate-left-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137902/f4-scene-04.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/gate.html",
+    "kind": "img:src",
+    "target": "assets/painting/gate-right-animated.webp",
+    "old_url": "../../assets/painting/gate-right-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137904/f4-scene-06.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/gate.html",
+    "kind": "img:src",
+    "target": "assets/gate/blue-rock.webp",
+    "old_url": "../../assets/gate/blue-rock.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137901/f4-scene-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/gate.html",
+    "kind": "img:src",
+    "target": "assets/gate/garden-tree.webp",
+    "old_url": "../../assets/gate/garden-tree.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137901/f4-scene-02.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/gate.html",
+    "kind": "img:src",
+    "target": "assets/gate/golden-garden.webp",
+    "old_url": "../../assets/gate/golden-garden.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137902/f4-scene-03.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/gate.html",
+    "kind": "img:src",
+    "target": "assets/gate/plum-branch.webp",
+    "old_url": "../../assets/gate/plum-branch.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137899/f4-dec-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/gate.html",
+    "kind": "img:src",
+    "target": "assets/painting/dragons-animated.webp",
+    "old_url": "../../assets/painting/dragons-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137915/f3-scene-02.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/gate.html",
+    "kind": "img:src",
+    "target": "assets/painting/gate-left-animated.webp",
+    "old_url": "../../assets/painting/gate-left-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137902/f4-scene-04.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/gate.html",
+    "kind": "img:src",
+    "target": "assets/painting/gate-right-animated.webp",
+    "old_url": "../../assets/painting/gate-right-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137904/f4-scene-06.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/gate.html",
+    "kind": "img:src",
+    "target": "assets/fullframe/silk-map.webp",
+    "old_url": "../../assets/fullframe/silk-map.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137883/common-scene-12.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/gate.html",
+    "kind": "img:src",
+    "target": "assets/fullframe/crop-gate.webp",
+    "old_url": "../../assets/fullframe/crop-gate.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137900/f4-detail-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/gate.html",
+    "kind": "img:src",
+    "target": "assets/painting/gate-left-animated.webp",
+    "old_url": "../../assets/painting/gate-left-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137902/f4-scene-04.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/gate.html",
+    "kind": "img:src",
+    "target": "assets/painting/gate-right-animated.webp",
+    "old_url": "../../assets/painting/gate-right-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137904/f4-scene-06.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/gate.html",
+    "kind": "img:src",
+    "target": "assets/painting/dragons-animated.webp",
+    "old_url": "../../assets/painting/dragons-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137915/f3-scene-02.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/gate.html",
+    "kind": "img:src",
+    "target": "assets/painting/rider-left-animated.webp",
+    "old_url": "../../assets/painting/rider-left-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137909/f4-char-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/gate.html",
+    "kind": "img:src",
+    "target": "assets/painting/rider-right-animated.webp",
+    "old_url": "../../assets/painting/rider-right-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137900/f4-char-02.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/gate.html",
+    "kind": "img:src",
+    "target": "assets/painting/dragons-animated.webp",
+    "old_url": "../../assets/painting/dragons-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137915/f3-scene-02.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/gate.html",
+    "kind": "img:src",
+    "target": "assets/fh_part8_yun01-D78p76SP.webp",
+    "old_url": "../../assets/fh_part8_yun01-D78p76SP.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137910/f4-cloud-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/gate.html",
+    "kind": "img:src",
+    "target": "assets/painting/gate-left-animated.webp",
+    "old_url": "../../assets/painting/gate-left-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137902/f4-scene-04.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/gate.html",
+    "kind": "img:src",
+    "target": "assets/painting/gate-right-animated.webp",
+    "old_url": "../../assets/painting/gate-right-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137904/f4-scene-06.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/gate.html",
+    "kind": "img:src",
+    "target": "assets/painting/gate-left-animated.webp",
+    "old_url": "../../assets/painting/gate-left-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137902/f4-scene-04.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/gate.html",
+    "kind": "img:src",
+    "target": "assets/painting/gate-left-animated.webp",
+    "old_url": "../../assets/painting/gate-left-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137902/f4-scene-04.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/gate.html",
+    "kind": "img:src",
+    "target": "assets/painting/gate-right-animated.webp",
+    "old_url": "../../assets/painting/gate-right-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137904/f4-scene-06.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/gate.html",
+    "kind": "img:src",
+    "target": "assets/painting/dragons-animated.webp",
+    "old_url": "../../assets/painting/dragons-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137915/f3-scene-02.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/gate.html",
+    "kind": "img:src",
+    "target": "assets/painting/rider-left-animated.webp",
+    "old_url": "../../assets/painting/rider-left-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137909/f4-char-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/gate.html",
+    "kind": "img:src",
+    "target": "assets/painting/rider-right-animated.webp",
+    "old_url": "../../assets/painting/rider-right-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137900/f4-char-02.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/gate.html",
+    "kind": "img:src",
+    "target": "assets/painting/gate-left-animated.webp",
+    "old_url": "../../assets/painting/gate-left-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137902/f4-scene-04.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/gate.html",
+    "kind": "img:src",
+    "target": "assets/painting/gate-right-animated.webp",
+    "old_url": "../../assets/painting/gate-right-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137904/f4-scene-06.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/gate.html",
+    "kind": "img:src",
+    "target": "assets/fullframe/puzzle-gate.webp",
+    "old_url": "../../assets/fullframe/puzzle-gate.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137882/common-scene-07.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/heaven.html",
+    "kind": "img:src",
+    "target": "assets/fullframe/silk-map.webp",
+    "old_url": "../../assets/fullframe/silk-map.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137883/common-scene-12.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/heaven.html",
+    "kind": "img:src",
+    "target": "assets/realms/fifth/title-riyue-calligraphy.webp",
+    "old_url": "../../assets/realms/fifth/title-riyue-calligraphy.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137889/f5-scene-05.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/heaven.html",
+    "kind": "img:src",
+    "target": "assets/fullframe/crop-heaven.webp",
+    "old_url": "../../assets/fullframe/crop-heaven.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137886/f5-detail-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/heaven.html",
+    "kind": "img:src",
+    "target": "assets/painting/sun-animated.webp",
+    "old_url": "../../assets/painting/sun-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137888/f5-scene-03.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/heaven.html",
+    "kind": "img:src",
+    "target": "assets/painting/moon-animated.webp",
+    "old_url": "../../assets/painting/moon-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137887/f5-scene-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/heaven.html",
+    "kind": "img:src",
+    "target": "assets/painting/sun-animated.webp",
+    "old_url": "../../assets/painting/sun-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137888/f5-scene-03.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/heaven.html",
+    "kind": "img:src",
+    "target": "assets/painting/moon-animated.webp",
+    "old_url": "../../assets/painting/moon-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137887/f5-scene-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/heaven.html",
+    "kind": "img:src",
+    "target": "assets/painting/sun-animated.webp",
+    "old_url": "../../assets/painting/sun-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137888/f5-scene-03.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/heaven.html",
+    "kind": "image:href",
+    "target": "assets/fullframe/silk-map.webp",
+    "old_url": "../../assets/fullframe/silk-map.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137883/common-scene-12.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/heaven.html",
+    "kind": "img:src",
+    "target": "assets/painting/sun.webp",
+    "old_url": "../../assets/painting/sun.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137888/f5-scene-04.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/heaven.html",
+    "kind": "img:src",
+    "target": "assets/painting/moon.webp",
+    "old_url": "../../assets/painting/moon.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137887/f5-scene-02.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/heaven.html",
+    "kind": "image:href",
+    "target": "assets/painting/deity.webp",
+    "old_url": "../../assets/painting/deity.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137885/common-scene-14.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/heaven.html",
+    "kind": "image:href",
+    "target": "assets/fullframe/silk-map.webp",
+    "old_url": "../../assets/fullframe/silk-map.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137883/common-scene-12.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/heaven.html",
+    "kind": "img:src",
+    "target": "assets/painting/gate-left.webp",
+    "old_url": "../../assets/painting/gate-left.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137902/f4-scene-05.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/heaven.html",
+    "kind": "img:src",
+    "target": "assets/painting/gate-right.webp",
+    "old_url": "../../assets/painting/gate-right.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137904/f4-scene-07.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/heaven.html",
+    "kind": "img:src",
+    "target": "assets/fullframe/silk-map.webp",
+    "old_url": "../../assets/fullframe/silk-map.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137883/common-scene-12.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/heaven.html",
+    "kind": "img:src",
+    "target": "assets/fullframe/crop-heaven.webp",
+    "old_url": "../../assets/fullframe/crop-heaven.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137886/f5-detail-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/heaven.html",
+    "kind": "img:src",
+    "target": "assets/painting/sun-animated.webp",
+    "old_url": "../../assets/painting/sun-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137888/f5-scene-03.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/heaven.html",
+    "kind": "img:src",
+    "target": "assets/painting/moon-animated.webp",
+    "old_url": "../../assets/painting/moon-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137887/f5-scene-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/heaven.html",
+    "kind": "img:src",
+    "target": "assets/painting/deity-animated.webp",
+    "old_url": "../../assets/painting/deity-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137888/common-scene-13.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/heaven.html",
+    "kind": "img:src",
+    "target": "assets/painting/sun-animated.webp",
+    "old_url": "../../assets/painting/sun-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137888/f5-scene-03.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/heaven.html",
+    "kind": "img:src",
+    "target": "assets/painting/moon-animated.webp",
+    "old_url": "../../assets/painting/moon-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137887/f5-scene-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/heaven.html",
+    "kind": "img:src",
+    "target": "assets/painting/sun-animated.webp",
+    "old_url": "../../assets/painting/sun-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137888/f5-scene-03.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/heaven.html",
+    "kind": "img:src",
+    "target": "assets/painting/deity-animated.webp",
+    "old_url": "../../assets/painting/deity-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137888/common-scene-13.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/heaven.html",
+    "kind": "img:src",
+    "target": "assets/fullframe/silk-map.webp",
+    "old_url": "../../assets/fullframe/silk-map.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137883/common-scene-12.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/heaven.html",
+    "kind": "img:src",
+    "target": "assets/painting/sun-animated.webp",
+    "old_url": "../../assets/painting/sun-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137888/f5-scene-03.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/heaven.html",
+    "kind": "img:src",
+    "target": "assets/painting/moon-animated.webp",
+    "old_url": "../../assets/painting/moon-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137887/f5-scene-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/heaven.html",
+    "kind": "img:src",
+    "target": "assets/painting/deity-animated.webp",
+    "old_url": "../../assets/painting/deity-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137888/common-scene-13.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/heaven.html",
+    "kind": "img:src",
+    "target": "assets/painting/moon-animated.webp",
+    "old_url": "../../assets/painting/moon-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137887/f5-scene-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/heaven.html",
+    "kind": "img:src",
+    "target": "assets/painting/sun-animated.webp",
+    "old_url": "../../assets/painting/sun-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137888/f5-scene-03.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/heaven.html",
+    "kind": "img:src",
+    "target": "assets/painting/deity-animated.webp",
+    "old_url": "../../assets/painting/deity-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137888/common-scene-13.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/heaven.html",
+    "kind": "img:src",
+    "target": "assets/fullframe/puzzle-heaven.webp",
+    "old_url": "../../assets/fullframe/puzzle-heaven.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137882/common-scene-08.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/human.html",
+    "kind": "img:src",
+    "target": "assets/fullframe/silk-map.webp",
+    "old_url": "../../assets/fullframe/silk-map.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137883/common-scene-12.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/human.html",
+    "kind": "img:src",
+    "target": "assets/human/cloud_cluster_01_left_upper.webp",
+    "old_url": "../../assets/human/cloud_cluster_01_left_upper.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137909/f2-cloud-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/human.html",
+    "kind": "img:src",
+    "target": "assets/human/cloud_cluster_02_left_middle.webp",
+    "old_url": "../../assets/human/cloud_cluster_02_left_middle.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137909/f2-cloud-02.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/human.html",
+    "kind": "img:src",
+    "target": "assets/painting/banquet-animated.webp",
+    "old_url": "../../assets/painting/banquet-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145414/file_00000000fcd48212863d141da859ca07.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "html/realms/human.html",
+    "kind": "img:src",
+    "target": "assets/painting/roof-animated.webp",
+    "old_url": "../../assets/painting/roof-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145408/file_00000000eef48230a8ee356f9a015fb1.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "html/realms/human.html",
+    "kind": "img:src",
+    "target": "assets/painting/banquet-animated.webp",
+    "old_url": "../../assets/painting/banquet-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145414/file_00000000fcd48212863d141da859ca07.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "html/realms/human.html",
+    "kind": "img:src",
+    "target": "assets/human/1-20.webp",
+    "old_url": "../../assets/human/1-20.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137918/f2-scene-1-20.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/human.html",
+    "kind": "image:href",
+    "target": "assets/fullframe/silk-map.webp",
+    "old_url": "../../assets/fullframe/silk-map.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137883/common-scene-12.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/human.html",
+    "kind": "img:src",
+    "target": "assets/encounter/xinzhui-maids.webp",
+    "old_url": "../../assets/encounter/xinzhui-maids.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137892/f1-char-05.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/human.html",
+    "kind": "img:src",
+    "target": "assets/encounter/envoys.webp",
+    "old_url": "../../assets/encounter/envoys.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137890/f1-char-02.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/human.html",
+    "kind": "img:src",
+    "target": "assets/painting/roof.webp",
+    "old_url": "../../assets/painting/roof.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137911/f2-scene-03.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/human.html",
+    "kind": "img:src",
+    "target": "assets/painting/banquet.webp",
+    "old_url": "../../assets/painting/banquet.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137908/f2-char-02.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/human.html",
+    "kind": "img:src",
+    "target": "assets/fullframe/silk-map.webp",
+    "old_url": "../../assets/fullframe/silk-map.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137883/common-scene-12.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/human.html",
+    "kind": "img:src",
+    "target": "assets/fullframe/crop-human.webp",
+    "old_url": "../../assets/fullframe/crop-human.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137910/f2-detail-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/human.html",
+    "kind": "img:src",
+    "target": "assets/painting/roof-animated.webp",
+    "old_url": "../../assets/painting/roof-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145408/file_00000000eef48230a8ee356f9a015fb1.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "html/realms/human.html",
+    "kind": "img:src",
+    "target": "assets/painting/banquet-animated.webp",
+    "old_url": "../../assets/painting/banquet-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145414/file_00000000fcd48212863d141da859ca07.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "html/realms/human.html",
+    "kind": "img:src",
+    "target": "assets/painting/bird-animated.webp",
+    "old_url": "../../assets/painting/bird-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145388/file_000000002e5481fd869c5f3f548d7412.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "html/realms/human.html",
+    "kind": "img:src",
+    "target": "assets/painting/roof-animated.webp",
+    "old_url": "../../assets/painting/roof-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145408/file_00000000eef48230a8ee356f9a015fb1.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "html/realms/human.html",
+    "kind": "img:src",
+    "target": "assets/painting/banquet-animated.webp",
+    "old_url": "../../assets/painting/banquet-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145414/file_00000000fcd48212863d141da859ca07.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "html/realms/human.html",
+    "kind": "img:src",
+    "target": "assets/painting/banquet-animated.webp",
+    "old_url": "../../assets/painting/banquet-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145414/file_00000000fcd48212863d141da859ca07.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "html/realms/human.html",
+    "kind": "img:src",
+    "target": "assets/act2-corridor/offerings.webp",
+    "old_url": "../../assets/act2-corridor/offerings.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137910/f2-scene-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/human.html",
+    "kind": "img:src",
+    "target": "assets/fullframe/silk-map.webp",
+    "old_url": "../../assets/fullframe/silk-map.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137883/common-scene-12.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/human.html",
+    "kind": "img:src",
+    "target": "assets/human/golden-landscape-right.webp",
+    "old_url": "../../assets/human/golden-landscape-right.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137906/f2-bg-02.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/human.html",
+    "kind": "img:src",
+    "target": "assets/human/golden-landscape-left.webp",
+    "old_url": "../../assets/human/golden-landscape-left.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137906/f2-bg-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/human.html",
+    "kind": "img:src",
+    "target": "assets/human/1-15.webp",
+    "old_url": "../../assets/human/1-15.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137912/f2-scene-1-15.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/human.html",
+    "kind": "img:src",
+    "target": "assets/painting/roof-animated.webp",
+    "old_url": "../../assets/painting/roof-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145408/file_00000000eef48230a8ee356f9a015fb1.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "html/realms/human.html",
+    "kind": "img:src",
+    "target": "assets/painting/banquet-animated.webp",
+    "old_url": "../../assets/painting/banquet-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145414/file_00000000fcd48212863d141da859ca07.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "html/realms/human.html",
+    "kind": "img:src",
+    "target": "assets/painting/bird-animated.webp",
+    "old_url": "../../assets/painting/bird-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145388/file_000000002e5481fd869c5f3f548d7412.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "html/realms/human.html",
+    "kind": "img:src",
+    "target": "assets/painting/banquet-animated.webp",
+    "old_url": "../../assets/painting/banquet-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145414/file_00000000fcd48212863d141da859ca07.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "html/realms/human.html",
+    "kind": "img:src",
+    "target": "assets/fullframe/puzzle-human.webp",
+    "old_url": "../../assets/fullframe/puzzle-human.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137882/common-scene-09.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/underworld.html",
+    "kind": "img:src",
+    "target": "assets/fullframe/silk-map.webp",
+    "old_url": "../../assets/fullframe/silk-map.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137883/common-scene-12.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/underworld.html",
+    "kind": "img:src",
+    "target": "assets/painting/giant-animated.webp",
+    "old_url": "../../assets/painting/giant-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145398/file_00000000404881fd8234808f173b05a8.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "html/realms/underworld.html",
+    "kind": "img:src",
+    "target": "assets/painting/underworld.webp",
+    "old_url": "../../assets/painting/underworld.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137915/f3-scene-04.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/underworld.html",
+    "kind": "img:src",
+    "target": "assets/painting/giant-animated.webp",
+    "old_url": "../../assets/painting/giant-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145398/file_00000000404881fd8234808f173b05a8.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "html/realms/underworld.html",
+    "kind": "img:src",
+    "target": "assets/painting/fish-animated.webp",
+    "old_url": "../../assets/painting/fish-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145404/file_00000000c7648212add6bd51c63d0f7c.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "html/realms/underworld.html",
+    "kind": "img:src",
+    "target": "assets/painting/beasts-animated.webp",
+    "old_url": "../../assets/painting/beasts-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145401/file_00000000bec481fd9b7619a57e6f3641.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "html/realms/underworld.html",
+    "kind": "img:src",
+    "target": "assets/fullframe/silk-map.webp",
+    "old_url": "../../assets/fullframe/silk-map.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137883/common-scene-12.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/underworld.html",
+    "kind": "img:src",
+    "target": "assets/fullframe/crop-underworld.webp",
+    "old_url": "../../assets/fullframe/crop-underworld.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137914/f3-detail-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/underworld.html",
+    "kind": "img:src",
+    "target": "assets/painting/fish-animated.webp",
+    "old_url": "../../assets/painting/fish-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145404/file_00000000c7648212add6bd51c63d0f7c.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "html/realms/underworld.html",
+    "kind": "img:src",
+    "target": "assets/painting/beasts-animated.webp",
+    "old_url": "../../assets/painting/beasts-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145401/file_00000000bec481fd9b7619a57e6f3641.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "html/realms/underworld.html",
+    "kind": "img:src",
+    "target": "assets/painting/giant-animated.webp",
+    "old_url": "../../assets/painting/giant-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145398/file_00000000404881fd8234808f173b05a8.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "html/realms/underworld.html",
+    "kind": "img:src",
+    "target": "assets/painting/earth.webp",
+    "old_url": "../../assets/painting/earth.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137885/common-scene-15.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/underworld.html",
+    "kind": "img:src",
+    "target": "assets/painting/fish-animated.webp",
+    "old_url": "../../assets/painting/fish-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145404/file_00000000c7648212add6bd51c63d0f7c.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "html/realms/underworld.html",
+    "kind": "img:src",
+    "target": "assets/painting/beasts-animated.webp",
+    "old_url": "../../assets/painting/beasts-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145401/file_00000000bec481fd9b7619a57e6f3641.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "html/realms/underworld.html",
+    "kind": "img:src",
+    "target": "assets/painting/giant-animated.webp",
+    "old_url": "../../assets/painting/giant-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145398/file_00000000404881fd8234808f173b05a8.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "html/realms/underworld.html",
+    "kind": "img:src",
+    "target": "assets/painting/underworld.webp",
+    "old_url": "../../assets/painting/underworld.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137915/f3-scene-04.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/underworld.html",
+    "kind": "img:src",
+    "target": "assets/painting/fish-animated.webp",
+    "old_url": "../../assets/painting/fish-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145404/file_00000000c7648212add6bd51c63d0f7c.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "html/realms/underworld.html",
+    "kind": "img:src",
+    "target": "assets/painting/beasts-animated.webp",
+    "old_url": "../../assets/painting/beasts-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145401/file_00000000bec481fd9b7619a57e6f3641.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "html/realms/underworld.html",
+    "kind": "img:src",
+    "target": "assets/painting/giant-animated.webp",
+    "old_url": "../../assets/painting/giant-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145398/file_00000000404881fd8234808f173b05a8.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "html/realms/underworld.html",
+    "kind": "img:src",
+    "target": "assets/painting/earth.webp",
+    "old_url": "../../assets/painting/earth.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137885/common-scene-15.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/underworld.html",
+    "kind": "img:src",
+    "target": "assets/painting/giant-animated.webp",
+    "old_url": "../../assets/painting/giant-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145398/file_00000000404881fd8234808f173b05a8.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "html/realms/underworld.html",
+    "kind": "img:src",
+    "target": "assets/painting/fish-animated.webp",
+    "old_url": "../../assets/painting/fish-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145404/file_00000000c7648212add6bd51c63d0f7c.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "html/realms/underworld.html",
+    "kind": "img:src",
+    "target": "assets/painting/earth.webp",
+    "old_url": "../../assets/painting/earth.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137885/common-scene-15.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/underworld.html",
+    "kind": "img:src",
+    "target": "assets/painting/earth.webp",
+    "old_url": "../../assets/painting/earth.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137885/common-scene-15.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "html/realms/underworld.html",
+    "kind": "img:src",
+    "target": "assets/painting/giant-animated.webp",
+    "old_url": "../../assets/painting/giant-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145398/file_00000000404881fd8234808f173b05a8.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "html/realms/underworld.html",
+    "kind": "img:src",
+    "target": "assets/painting/fish-animated.webp",
+    "old_url": "../../assets/painting/fish-animated.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796145404/file_00000000c7648212add6bd51c63d0f7c.gif",
+    "format": "GIF"
+  },
+  {
+    "file": "html/realms/underworld.html",
+    "kind": "img:src",
+    "target": "assets/fullframe/puzzle-underworld.webp",
+    "old_url": "../../assets/fullframe/puzzle-underworld.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137882/common-scene-10.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/decode-gallery.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/encounter-lakeshore.webp",
+    "old_url": "../assets/backgrounds/encounter-lakeshore.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137874/common-bg-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/decode-giant-hands.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/underworld.webp",
+    "old_url": "../assets/backgrounds/underworld.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137879/common-scene-05.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/decode-giant-hands.css",
+    "kind": "css:url",
+    "target": "assets/decode/giant-hands/silk-grain.svg",
+    "old_url": "../assets/decode/giant-hands/silk-grain.svg",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137904/decode-bg-01.svg",
+    "format": "SVG"
+  },
+  {
+    "file": "css/decode-giant-hands.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/paper-texture-cropped.webp",
+    "old_url": "../assets/backgrounds/paper-texture-cropped.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137877/common-detail-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/decode-jade.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/paper-texture-cropped.webp",
+    "old_url": "../assets/backgrounds/paper-texture-cropped.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137877/common-detail-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/decode-narrative.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/paper-texture-cropped.webp",
+    "old_url": "../assets/backgrounds/paper-texture-cropped.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137877/common-detail-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/decode-scenery.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/heaven.webp",
+    "old_url": "../assets/backgrounds/heaven.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137878/common-scene-02.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/decode-scenery.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/underworld.webp",
+    "old_url": "../assets/backgrounds/underworld.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137879/common-scene-05.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/decode-scenery.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/gate.webp",
+    "old_url": "../assets/backgrounds/gate.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137877/common-scene-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/decode-scenery.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/encounter-lakeshore.webp",
+    "old_url": "../assets/backgrounds/encounter-lakeshore.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137874/common-bg-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/decode-scenery.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/human.webp",
+    "old_url": "../assets/backgrounds/human.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137878/common-scene-03.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/encounter-atmosphere.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/paper-texture-cropped.webp",
+    "old_url": "../assets/backgrounds/paper-texture-cropped.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137877/common-detail-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/encounter-atmosphere.css",
+    "kind": "css:url",
+    "target": "assets/encounter/f1-decoration-01.webp",
+    "old_url": "../assets/encounter/f1-decoration-01.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137896/f1-dec-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/focus-intro.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/encounter-lakeshore.webp",
+    "old_url": "../assets/backgrounds/encounter-lakeshore.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137874/common-bg-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/focus-intro.css",
+    "kind": "css:url",
+    "target": "assets/mobile/cloud-back.webp",
+    "old_url": "../assets/mobile/cloud-back.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137874/common-cloud-02.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/focus-intro.css",
+    "kind": "css:url",
+    "target": "assets/fh_part8_yun02-BQu_L6bM.webp",
+    "old_url": "../assets/fh_part8_yun02-BQu_L6bM.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137873/common-cloud-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/gate-opening.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/paper-texture-cropped.webp",
+    "old_url": "../assets/backgrounds/paper-texture-cropped.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137877/common-detail-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/heaven-calligraphy.css",
+    "kind": "css:url",
+    "target": "assets/realms/fifth/title-riyue-calligraphy.webp",
+    "old_url": "../assets/realms/fifth/title-riyue-calligraphy.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137889/f5-scene-05.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/heaven-calligraphy.css",
+    "kind": "css:url",
+    "target": "assets/realms/fifth/title-riyue-calligraphy.webp",
+    "old_url": "../assets/realms/fifth/title-riyue-calligraphy.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137889/f5-scene-05.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/heaven-calligraphy.css",
+    "kind": "css:url",
+    "target": "assets/realms/fifth/title-riyue-calligraphy.webp",
+    "old_url": "../assets/realms/fifth/title-riyue-calligraphy.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137889/f5-scene-05.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/heaven-calligraphy.css",
+    "kind": "css:url",
+    "target": "assets/realms/fifth/title-riyue-calligraphy.webp",
+    "old_url": "../assets/realms/fifth/title-riyue-calligraphy.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137889/f5-scene-05.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/heaven-calligraphy.css",
+    "kind": "css:url",
+    "target": "assets/realms/fifth/title-riyue-calligraphy.webp",
+    "old_url": "../assets/realms/fifth/title-riyue-calligraphy.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137889/f5-scene-05.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/heaven-calligraphy.css",
+    "kind": "css:url",
+    "target": "assets/realms/fifth/title-riyue-calligraphy.webp",
+    "old_url": "../assets/realms/fifth/title-riyue-calligraphy.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137889/f5-scene-05.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/home.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/intro.webp",
+    "old_url": "../assets/backgrounds/intro.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137879/common-scene-04.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/home.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/intro.webp",
+    "old_url": "../assets/backgrounds/intro.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137879/common-scene-04.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/home.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/heaven.webp",
+    "old_url": "../assets/backgrounds/heaven.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137878/common-scene-02.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/paper-surface.css",
+    "kind": "css:url",
+    "target": "assets/fullframe/silk-map.webp",
+    "old_url": "../assets/fullframe/silk-map.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137883/common-scene-12.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/paper-surface.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/paper-texture-cropped.webp",
+    "old_url": "../assets/backgrounds/paper-texture-cropped.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137877/common-detail-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/paper-surface.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/paper-texture-cropped.webp",
+    "old_url": "../assets/backgrounds/paper-texture-cropped.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137877/common-detail-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/prologue-light.css",
+    "kind": "css:url",
+    "target": "assets/fullframe/silk-map.webp",
+    "old_url": "../assets/fullframe/silk-map.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137883/common-scene-12.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/realm-compositions.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/paper-texture-cropped.webp",
+    "old_url": "../assets/backgrounds/paper-texture-cropped.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137877/common-detail-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/realm-compositions.css",
+    "kind": "css:url",
+    "target": "assets/ink-branch.svg",
+    "old_url": "../assets/ink-branch.svg",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137875/common-dec-03.svg",
+    "format": "SVG"
+  },
+  {
+    "file": "css/realm-entry-surface.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/paper-texture-cropped.webp",
+    "old_url": "../assets/backgrounds/paper-texture-cropped.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137877/common-detail-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/realm-entry-surface.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/paper-texture-cropped.webp",
+    "old_url": "../assets/backgrounds/paper-texture-cropped.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137877/common-detail-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/realm-ink-entry.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/paper-texture-cropped.webp",
+    "old_url": "../assets/backgrounds/paper-texture-cropped.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137877/common-detail-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/realm-reference.css",
+    "kind": "css:url",
+    "target": "assets/ink-branch.svg",
+    "old_url": "../assets/ink-branch.svg",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137875/common-dec-03.svg",
+    "format": "SVG"
+  },
+  {
+    "file": "css/realm-reference.css",
+    "kind": "css:url",
+    "target": "assets/ink-branch.svg",
+    "old_url": "../assets/ink-branch.svg",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137875/common-dec-03.svg",
+    "format": "SVG"
+  },
+  {
+    "file": "css/realm-reference.css",
+    "kind": "css:url",
+    "target": "assets/realms/realm-landscape.svg",
+    "old_url": "../assets/realms/realm-landscape.svg",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137873/common-bg-03.svg",
+    "format": "SVG"
+  },
+  {
+    "file": "css/silk-reveal.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/paper-texture-cropped.webp",
+    "old_url": "../assets/backgrounds/paper-texture-cropped.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137877/common-detail-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/silk-reveal.css",
+    "kind": "css:url",
+    "target": "assets/fullframe/silk-map.webp",
+    "old_url": "../assets/fullframe/silk-map.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137883/common-scene-12.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/silk-reveal.css",
+    "kind": "css:url",
+    "target": "assets/fullframe/silk-linework.webp",
+    "old_url": "../assets/fullframe/silk-linework.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137883/common-scene-11.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/standalone.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/encounter-lakeshore.webp",
+    "old_url": "../assets/backgrounds/encounter-lakeshore.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137874/common-bg-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/standalone.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/human.webp",
+    "old_url": "../assets/backgrounds/human.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137878/common-scene-03.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/standalone.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/underworld.webp",
+    "old_url": "../assets/backgrounds/underworld.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137879/common-scene-05.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/standalone.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/gate.webp",
+    "old_url": "../assets/backgrounds/gate.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137877/common-scene-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/standalone.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/heaven.webp",
+    "old_url": "../assets/backgrounds/heaven.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137878/common-scene-02.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/story.css",
+    "kind": "css:url",
+    "target": "assets/fh_part1_bg-Db812tz1.webp",
+    "old_url": "../assets/fh_part1_bg-Db812tz1.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137874/common-bg-02.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/story.css",
+    "kind": "css:url",
+    "target": "assets/fh_part1_bg-Db812tz1.webp",
+    "old_url": "../assets/fh_part1_bg-Db812tz1.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137874/common-bg-02.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/story.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/intro.webp",
+    "old_url": "../assets/backgrounds/intro.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137879/common-scene-04.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/story.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/encounter-lakeshore.webp",
+    "old_url": "../assets/backgrounds/encounter-lakeshore.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137874/common-bg-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/story.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/human.webp",
+    "old_url": "../assets/backgrounds/human.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137878/common-scene-03.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/story.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/underworld.webp",
+    "old_url": "../assets/backgrounds/underworld.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137879/common-scene-05.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/story.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/gate.webp",
+    "old_url": "../assets/backgrounds/gate.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137877/common-scene-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/story.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/heaven.webp",
+    "old_url": "../assets/backgrounds/heaven.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137878/common-scene-02.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/story.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/intro.webp",
+    "old_url": "../assets/backgrounds/intro.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137879/common-scene-04.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/story.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/encounter-lakeshore.webp",
+    "old_url": "../assets/backgrounds/encounter-lakeshore.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137874/common-bg-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/story.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/human.webp",
+    "old_url": "../assets/backgrounds/human.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137878/common-scene-03.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/story.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/underworld.webp",
+    "old_url": "../assets/backgrounds/underworld.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137879/common-scene-05.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/story.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/gate.webp",
+    "old_url": "../assets/backgrounds/gate.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137877/common-scene-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/story.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/heaven.webp",
+    "old_url": "../assets/backgrounds/heaven.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137878/common-scene-02.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/story.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/intro.webp",
+    "old_url": "../assets/backgrounds/intro.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137879/common-scene-04.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/story.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/encounter-lakeshore.webp",
+    "old_url": "../assets/backgrounds/encounter-lakeshore.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137874/common-bg-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/story.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/human.webp",
+    "old_url": "../assets/backgrounds/human.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137878/common-scene-03.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/story.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/underworld.webp",
+    "old_url": "../assets/backgrounds/underworld.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137879/common-scene-05.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/story.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/gate.webp",
+    "old_url": "../assets/backgrounds/gate.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137877/common-scene-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/story.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/heaven.webp",
+    "old_url": "../assets/backgrounds/heaven.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137878/common-scene-02.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/three-realms.css",
+    "kind": "css:url",
+    "target": "assets/fullframe/silk-map.webp",
+    "old_url": "../assets/fullframe/silk-map.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137883/common-scene-12.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/wheel.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/encounter-lakeshore.webp",
+    "old_url": "../assets/backgrounds/encounter-lakeshore.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137874/common-bg-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/wheel.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/encounter-lakeshore.webp",
+    "old_url": "../assets/backgrounds/encounter-lakeshore.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137874/common-bg-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/wheel.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/human.webp",
+    "old_url": "../assets/backgrounds/human.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137878/common-scene-03.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/wheel.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/underworld.webp",
+    "old_url": "../assets/backgrounds/underworld.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137879/common-scene-05.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/wheel.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/gate.webp",
+    "old_url": "../assets/backgrounds/gate.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137877/common-scene-01.webp",
+    "format": "WEBP"
+  },
+  {
+    "file": "css/wheel.css",
+    "kind": "css:url",
+    "target": "assets/backgrounds/heaven.webp",
+    "old_url": "../assets/backgrounds/heaven.webp",
+    "new_url": "https://res.cloudinary.com/sogzqizm/image/upload/v1796137878/common-scene-02.webp",
+    "format": "WEBP"
+  }
+]
