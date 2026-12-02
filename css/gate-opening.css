@@ -104,7 +104,7 @@ body.realm-gate :is(.gate-opening-cue,.gate-passage-skip):focus-visible { outlin
   0%,30% { opacity: 0; transform: translateY(24%) scale(.72); clip-path: inset(24% 36%); }
   68%,100% { opacity: 1; transform: translateY(0) scale(1); clip-path: inset(0); }
 }
-/* Native SVG references keep all three upload URLs together in gate.html.
+/* Native SVG references keep pending upload URLs together in gate.html.
    Width/height and viewBox preserve every source pixel, including transparent edges. */
 body.realm-gate .gate-scene-library { position: absolute; width: 0; height: 0; overflow: hidden; pointer-events: none; }
 body.realm-gate .gate-scene {
@@ -142,6 +142,39 @@ body.realm-gate .rs-story--gate > .folio-map.gate-scene-crossing {
   body.realm-gate .gate-scene--transition { margin-left: var(--gate-scene-offset,-5vw); }
 }
 body.realm-gate .gate-scene--relief { width: min(100%,1120px); margin-bottom: 16px; }
+body.realm-gate .gate-scene--pattern {
+  margin-top: calc(-1 * var(--gate-pattern-overlap,120px)); z-index: 1;
+}
+body.realm-gate .rs-story--gate .folio[aria-labelledby="gate-object-5"] { z-index: 3; }
+body.realm-gate .gate-scene--lotus {
+  width: min(94%,720px); margin: 8px auto 0; pointer-events: none;
+}
+body.realm-gate .gate-scene--lotus + .folio-notes { margin-top: 0; padding-top: 12px; }
+/* Equal visible heights, not equal PNG canvases. Only fully transparent margins
+   are clipped: left (124,5)-(1095,1152), right (25,0)-(1045,1222). */
+body.realm-gate .gate-que-frame {
+  position: relative; display: block; flex: 0 0 auto; width: min(100%,calc(min(32svh,315px) * .85));
+  aspect-ratio: .85; height: auto; margin: 0 auto; padding: 0; overflow: hidden;
+}
+body.realm-gate .gate-que-frame > img {
+  position: absolute !important; display: block; height: auto !important;
+  width: var(--que-image-width) !important; max-width: none !important; max-height: none !important;
+  min-width: 0; margin: 0; left: var(--que-image-left); top: var(--que-image-top);
+  object-fit: contain; transform: none !important;
+}
+body.realm-gate .gate-que-frame--left {
+  --que-image-width: 125.03205293%; --que-image-left: -12.51602646%; --que-image-top: -.43591979%;
+}
+body.realm-gate .gate-que-frame--right {
+  --que-image-width: 102.91710792%; --que-image-left: -1.50669106%; --que-image-top: 0%;
+}
+body.realm-gate .gate-opening-pair .gate-que-frame { width: min(43%,297.5px); margin: 0; }
+body.realm-gate .gate-passage-wing .gate-que-frame { width: min(100%,297.5px); position: absolute; bottom: 0; left: 50%; translate: -50% 0; }
+body.realm-gate .folio-art figure:has(> .gate-que-frame + .gate-que-frame) > .gate-que-frame {
+  width: min(calc((100% - 12px) / 2),calc(min(32svh,315px) * .85)); margin: 0;
+}
+body.realm-gate .repair-lanterns .gate-que-frame { width: min(100%,calc(clamp(12rem,44vw,22rem) * .85)); }
+body.realm-gate .folio-gallery .gate-que-frame { width: min(100%,187px); }
 body.realm-gate .reference-gate .coda :is(.coda-q,.coda-p) { color: var(--surface-ink); }
 body.realm-gate .reference-gate .coda-reading strong { color: var(--surface-accent); }
 @media (max-width: 800px) {

@@ -11,6 +11,14 @@
       scene.style.setProperty('--gate-scene-width', `${width}px`);
       scene.style.setProperty('--gate-scene-offset', `${-scene.parentElement.getBoundingClientRect().left}px`);
     }
+    const pattern = reader.querySelector('.gate-scene--pattern');
+    const rider = pattern?.previousElementSibling;
+    const art = rider?.querySelector('.folio-art');
+    if (art) {
+      const gap = Math.max(0, rider.clientHeight - art.offsetTop - art.offsetHeight);
+      const overlap = Math.max(40, Math.min(64, width * .12));
+      pattern.style.setProperty('--gate-pattern-overlap', `${gap + overlap}px`);
+    }
     refresh();
   }
   function refresh() {
