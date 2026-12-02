@@ -28,10 +28,10 @@ body.realm-heaven .reference-heaven .riyue-subtitle { margin:14px 0 0; color:#24
     body.realm-heaven .riyue-intro-stage { position:sticky; top:var(--riyue-top); }
     body.realm-heaven .riyue-window-zoom { animation:riyue-enter-window linear both; animation-timeline:--riyue-entry; animation-range:contain 0% contain 100%; }
     body.realm-heaven .riyue-intro-veil { animation:riyue-release-veil linear both; animation-timeline:--riyue-entry; animation-range:contain 0% contain 100%; }
-    body.realm-heaven .riyue-intro-backdrop { animation:riyue-reveal-content linear both; animation-timeline:--riyue-entry; animation-range:contain 0% contain 100%; }
+    body.realm-heaven .riyue-intro-backdrop { animation:none; opacity:1; }
     body.realm-heaven .riyue-intro-cue { animation:riyue-cue-retreat linear both; animation-timeline:--riyue-entry; animation-range:contain 0% contain 100%; }
-    /* Overlap exactly the last stage: the actual article enters behind the veil. */
-    body.realm-heaven .riyue-content { margin-top:calc(-1 * var(--riyue-view)); }
+    /* Sequential stages: the following painting and article never overlap. */
+    body.realm-heaven .riyue-content { margin-top:0; }
   }
 }
 @keyframes riyue-enter-window {

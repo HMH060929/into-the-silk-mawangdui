@@ -1,0 +1,39 @@
+/* Shared, fixed music control. Its audio element is never recreated by anchors. */
+.silk-music {
+  position: fixed;
+  z-index: 200;
+  right: max(20px, env(safe-area-inset-right));
+  top: max(14px, env(safe-area-inset-top));
+  bottom: auto;
+  pointer-events: auto;
+  display: inline-flex;
+  gap: 7px;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 8px 10px;
+  border: 1px solid #b69b6966;
+  border-radius: 2px;
+  background: #0d1918e8;
+  backdrop-filter: blur(12px);
+  color: #e8e0cd;
+  font: 400 12px/1.5 var(--ex-font-ui, sans-serif);
+  letter-spacing: .08em;
+  cursor: pointer;
+  height: 44px;
+  box-sizing: border-box;
+  white-space: nowrap;
+  flex: 0 0 auto;
+}
+.silk-music:hover { border-color: #d2b481; }
+.silk-music:focus-visible { outline: 2px solid #d2b481; outline-offset: 4px; }
+.music-icon { width: 16px; height: 16px; fill: #c7ab76; flex: 0 0 auto; }
+.music-pause,.silk-music[data-state="playing"] .music-play { display: none; }
+.silk-music[data-state="playing"] .music-pause { display: block; }
+/* Keep the existing menu at its original right edge. */
+.site-header > .silk-music,.chapter-dialog-head > .silk-music { position: static; margin-left: auto; margin-right: 10px; }
+@media (max-width: 600px) {
+  .silk-music { padding: 8px; min-width: 44px; }
+  .site-header > .silk-music,.chapter-dialog-head > .silk-music { margin-right: 8px; }
+  .silk-music .music-label { display: none; }
+}

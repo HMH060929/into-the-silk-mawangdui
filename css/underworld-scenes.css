@@ -1,0 +1,78 @@
+/* Third realm only. Incoming image URLs are temporary, pending Cloudinary upload.
+   Each scene keeps its original canvas ratio and has independent size/offset controls. */
+body.realm-underworld .reference-underworld > .f3-added-scene {
+  position: relative;
+  display: block;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  overflow: clip;
+  background: transparent;
+  scroll-margin-top: 150px;
+}
+body.realm-underworld .f3-added-scene > img {
+  display: block;
+  width: var(--scene-width);
+  max-width: 100%;
+  height: auto;
+  margin: 0;
+  padding: 0;
+  object-fit: contain;
+  transform: translate(var(--scene-x, 0px), var(--scene-y, 0px));
+}
+/* First-act backdrop: the full animated subject stays behind the original words.
+   Only transparent canvas gutters extend beyond the left/right page edges. */
+body.realm-underworld .act-divider--waterfall {
+  position: relative;
+  isolation: isolate;
+  min-height: min(96svh, 152vw);
+  overflow: clip;
+  padding-inline: 5vw;
+  scroll-margin-top: 150px;
+}
+body.realm-underworld .act-divider--waterfall > :is(p, h2) {
+  position: relative;
+  z-index: 1;
+  align-self: flex-end;
+  width: 65%;
+}
+body.realm-underworld .act-divider--waterfall > .f3-added-scene--waterfall {
+  position: absolute;
+  z-index: 0;
+  left: 0;
+  top: 0;
+  width: min(114%, calc(96svh * 358 / 478));
+  margin: 0;
+  padding: 0;
+  transform: translateX(-10%);
+  pointer-events: none;
+}
+body.realm-underworld .f3-added-scene--waterfall > img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 358 / 478;
+}
+body.realm-underworld .act-divider--waterfall h2 > span { display: inline-block; }
+@media (max-width: 800px) {
+  body.realm-underworld .act-divider--waterfall > :is(p, h2) { width: 50%; }
+}
+/* Retain the existing static-image boxes when GIF canvas ratios differ.
+   Contain preserves every animation frame without stretching or cropping. */
+body.realm-underworld .f3-added-scene--tree > img { aspect-ratio: 658 / 957; }
+body.realm-underworld .f3-added-scene--mountain > img { aspect-ratio: 1086 / 1448; }
+body.realm-underworld .f3-added-scene--tree {
+  --scene-width: min(88%, 850px);
+  --scene-x: 0px;
+  --scene-y: 0px;
+}
+/* Keep the original right-aligned box; preserve the GIF's own transparent canvas. */
+body.realm-underworld .f3-added-scene--tree > img {
+  margin-left: auto;
+  margin-right: 0;
+}
+body.realm-underworld .f3-added-scene--mountain {
+  --scene-width: 100%;
+  --scene-x: 0px;
+  --scene-y: 0px;
+}

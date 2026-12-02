@@ -1,0 +1,109 @@
+/* Only the independent film and chapter dialog. Original chapter styles remain intact. */
+body.intro-pending { overflow: hidden; }
+body.intro-pending > :not(.intro-film):not(script):not(noscript) { visibility: hidden; }
+.intro-film {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(ellipse at center, #46301e 0%, #211a13 48%, #110f0c 100%);
+  opacity: 1;
+  transition: opacity .7s ease;
+}
+.intro-film[hidden] { display: none; }
+.intro-film.is-leaving { opacity: 0; pointer-events: none; }
+.intro-film video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+  max-height: none;
+  background: transparent;
+  object-fit: contain;
+  filter: none;
+  transform: none;
+}
+.intro-film .intro-backdrop { object-fit: cover; filter: blur(28px); transform: scale(1.12); pointer-events: none; }
+.intro-film #opening-film { z-index: 1; object-fit: contain; }
+.intro-film .intro-film-caption { display: none; }
+@media (max-width: 600px) and (orientation: portrait) { .intro-film #opening-film { object-fit: cover; object-position: center; } }
+.intro-film video::-webkit-media-controls { display: none !important; }
+.intro-film-caption { position: absolute; top: max(24px, env(safe-area-inset-top)); left: 32px; display: grid; gap: 12px; color: #e9e2d3; }
+.intro-film-caption > span { font: 400 20px/1.5 var(--ex-font-serif); letter-spacing: .22em; }
+.intro-film-caption small { max-width: 180px; font: 400 11px/1.8 var(--ex-font-ui); letter-spacing: .18em; color: #b9a17d; }
+.intro-skip,.intro-start,.intro-sound { position: absolute; z-index: 2; border: 1px solid #b69b6966; color: #eee4d3; background: #171611c9; font: 400 13px/1.5 var(--ex-font-ui); letter-spacing: .12em; padding: 12px 18px; min-height: 44px; cursor: pointer; }
+.intro-skip { bottom: max(24px, env(safe-area-inset-bottom)); right: max(24px, env(safe-area-inset-right)); }
+.intro-start,.intro-sound { bottom: max(24px, env(safe-area-inset-bottom)); left: max(24px, env(safe-area-inset-left)); }
+.intro-start[hidden],.intro-sound[hidden] { display: none; }
+.intro-skip:focus-visible,.intro-start:focus-visible,.intro-sound:focus-visible { outline: 2px solid #d2b481; outline-offset: 4px; }
+/* Preserve the original header and its right-hand trigger position. */
+body.home-journey .site-header > .menu-button {
+  min-width: 48px;
+  min-height: 44px;
+  padding: 8px;
+  box-sizing: border-box;
+  border: 1px solid var(--ex-line);
+  border-radius: 2px;
+  background: transparent;
+  color: var(--ex-silk);
+  font: 400 13px/1.5 var(--ex-font-ui);
+  letter-spacing: .08em;
+}
+.chapter-dialog {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: #070b0ae8;
+  color: #ded7c9;
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+.chapter-dialog::backdrop { background: #02040373; backdrop-filter: blur(10px); }
+.chapter-dialog[open] { display: flex; flex-direction: column; animation: chapter-arrive .3s ease both; }
+.chapter-dialog-head { flex: 0 0 88px; display: flex; align-items: center; justify-content: space-between; padding: max(18px, env(safe-area-inset-top)) 40px 18px; }
+.chapter-close { display: inline-flex; align-items: center; gap: 14px; min-height: 44px; padding: 10px 0 10px 14px; border: 0; background: transparent; color: #d5cdbf; font: 400 13px/1 var(--ex-font-ui); letter-spacing: .28em; cursor: pointer; }
+.chapter-close span { font-size: 26px; font-weight: 300; line-height: 1; }
+.chapter-index { width: 100%; overflow-y: auto; overscroll-behavior: contain; padding: 24px max(8vw, calc((100% - 1040px) / 2)) 64px; scrollbar-width: thin; scrollbar-color: #65583c transparent; }
+.chapter-index-label { display: flex; justify-content: space-between; margin: 0 0 24px; padding-bottom: 18px; color: #95805b; font: 400 12px/1.5 var(--ex-font-ui); letter-spacing: .22em; }
+.chapter-index ol { list-style: none; margin: 0; padding: 0; }
+.chapter-index a { display: grid; grid-template-columns: 70px minmax(0,1fr); align-items: center; column-gap: 20px; row-gap: 9px; min-height: 112px; padding: 20px 0; border-bottom: 1px solid #c8b48625; color: inherit; transition: color .25s, padding-left .25s; }
+/* Scoped to the dialog: other chapters already use .chapter-number. */
+.chapter-index .chapter-number { position: static; grid-row: 1 / 3; color: #9b814c; font: 400 14px/1.5 var(--ex-font-ui); letter-spacing: .18em; }
+.chapter-index strong { font: 400 clamp(28px, 3.1vw, 44px)/1.3 var(--ex-font-serif); letter-spacing: .13em; }
+.chapter-index small { grid-column: 2; color: #958e80; font: 400 12px/1.5 var(--ex-font-ui); letter-spacing: .22em; }
+.chapter-index a:is(:hover,:focus-visible) { color: #e7c990; padding-left: 10px; }
+.chapter-index a:focus-visible,.chapter-close:focus-visible { outline: 1px solid #b69b69; outline-offset: -1px; }
+@keyframes chapter-arrive { from { opacity: 0; } to { opacity: 1; } }
+@media (max-width: 1023px) { .chapter-dialog-head { padding-inline: 20px; } }
+@media (max-width: 600px) {
+  .intro-film-caption { left: 20px; top: max(18px, env(safe-area-inset-top)); }
+  .intro-film-caption small { display: none; }
+  .intro-film-caption > span { font-size: 16px; }
+  .intro-skip,.intro-start,.intro-sound { bottom: max(18px, env(safe-area-inset-bottom)); padding: 10px 14px; }
+  .intro-skip { right: max(16px, env(safe-area-inset-right)); } .intro-start,.intro-sound { left: max(16px, env(safe-area-inset-left)); }
+  .chapter-dialog-head { flex-basis: 76px; }
+  .chapter-index { padding: 30px 24px max(40px, env(safe-area-inset-bottom)); }
+  .chapter-index-label { margin-bottom: 12px; }
+  .chapter-index a { grid-template-columns: 32px minmax(0,1fr); column-gap: 14px; min-height: 106px; padding-block: 20px; }
+  .chapter-index strong { font-size: clamp(25px, 7vw, 32px); letter-spacing: .08em; }
+  .chapter-index small { font-size: 10px; letter-spacing: .15em; }
+  .chapter-index .chapter-number { font-size: 12px; }
+  .chapter-close { font-size: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .intro-film { transition: none; }
+  .chapter-dialog[open] { animation: none; }
+  .chapter-index a { transition: none; }
+}

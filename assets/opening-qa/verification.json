@@ -1,0 +1,13 @@
+{
+  "browser": "Local Google Chrome, headless Playwright",
+  "viewports": ["390x844", "768x1024", "1440x900"],
+  "opening": {"duration": 9.133333, "mutedAutoplay": true, "nativeControls": false, "objectFit": "contain", "endedAutoReveal": true, "lastFrameRetainedDuringFade": true, "blockedFallbackVerified": true},
+  "prologue": {"originalHeroStructureRestored": true, "landscapeBackground": "common-scene-04.webp", "reeds": ["common-dec-01.webp", "common-dec-02.webp"], "originalTextAndShaftRetained": true},
+  "audio": {"duringFilm": "paused", "onSiteEntry": "playing in tested Chrome", "forcedAutoplayBlock": "shows 开启音乐; first content click starts playback", "loopBoundaryVerified": true, "volume": 0.35, "pauseResumeVerified": true, "audioElements": 1, "sameInstanceAcrossSixChapterJumps": true, "standaloneDetailPageVerified": "html/realms/encounter.html"},
+  "navigation": {"anchors": ["prologue", "three-realms", "realms", "silk-puzzle", "decode", "epilogue"], "allDestinationsVerified": true, "closeAndEscapeVerified": true, "restoredScrollPosition": 1800, "independentMobileScrollVerifiedAt": "390x650", "scrollSnapInterferenceFixed": true},
+  "removedSection": "帛上万象 HTML, CSS, navigation and anchors removed",
+  "horizontalOverflowAtRequestedViewports": false,
+  "browserConsoleErrors": [],
+  "localPathErrors": [],
+  "limits": "Responsive viewport checks in Chrome; not a physical iOS or Safari test."
+}

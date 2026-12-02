@@ -1,0 +1,156 @@
+/* Shared native CSS glow: explicit artwork markers survive CDN/path changes.
+   No JavaScript. Existing scroll stories, details and form states remain native. */
+body { --glow-core: 246 230 184; --glow-halo: 233 184 92; --glow-soft: 212 165 83; }
+/* The blue palette belongs to the fourth-realm page only. Homepage previews and
+   every decode route retain gold, even when they depict the same gate artwork. */
+body.realm-gate {
+  --glow-core: 190 225 247; --glow-halo: 117 188 235; --glow-soft: 96 166 214;
+}
+
+/* Supersede old URL-dependent shadows. Animate the filter directly, allowing
+   compositor interpolation. All offsets are zero; SourceGraphic stays sharp. */
+html body#top [data-glow][data-glow] {
+  --glow-base-filter: brightness(1);
+  --glow-strength: .85;
+  /* Two layers keep animated GIFs inexpensive to rasterize. */
+  --glow-bright: var(--glow-base-filter)
+    drop-shadow(0 0 5px rgb(var(--glow-core) / calc(.60 * var(--glow-strength))))
+    drop-shadow(0 0 22px rgb(var(--glow-halo) / calc(.72 * var(--glow-strength))));
+  --glow-faint: var(--glow-base-filter)
+    drop-shadow(0 0 5px rgb(var(--glow-core) / calc(.06 * var(--glow-strength))))
+    drop-shadow(0 0 22px rgb(var(--glow-halo) / calc(.08 * var(--glow-strength))));
+  --glow-off: var(--glow-base-filter)
+    drop-shadow(0 0 5px transparent) drop-shadow(0 0 22px transparent);
+  /* Touch-accessible fallback for browsers without CSS view timelines. */
+  filter: var(--glow-faint);
+}
+
+/* Rectangular painted crops have no isolated alpha silhouette. Light a feathered
+   oval behind the existing figure, leaving the original pixels and layout intact. */
+html body#top [data-glow="wash"][data-glow] {
+  position: relative; isolation: isolate; filter: none; view-timeline-name: --glow-crop;
+}
+[data-glow="wash"]::before {
+  content: ''; position: absolute; inset: -20px -12px; z-index: -1;
+  pointer-events: none; border-radius: 50%;
+  background: radial-gradient(ellipse, rgb(var(--glow-halo) / .56), rgb(var(--glow-soft) / .28) 48%, transparent 72%);
+  opacity: .12; filter: blur(18px);
+}
+.glow-wash-image { filter: none !important; }
+/* The opening's transparent painting is separate from its paper background. */
+html body#top .shaft-sticky [data-glow="painting"][data-glow] { filter: none; }
+.shaft-sticky [data-glow="painting"]::before { filter: var(--glow-faint); }
+
+/* Filter the completed circular lens / gate silhouette, never the surrounding card. */
+html body#top [data-glow="lens"][data-glow] { --glow-strength: .6; }
+[data-glow="lens"] :is(svg, image) { filter: none !important; }
+html body#top :is(.folio-map,.mn-anchor,.vertical-subject) [data-glow] { --glow-strength: .28; }
+html body#top .mn-anchor[data-glow] { --glow-strength: .28; }
+html body#top .dx-board:has(.dx-item[open]) > [data-glow] { --glow-strength: .35; }
+html body#top .dx-item[open] [data-glow] { --glow-strength: .85; }
+
+/* Preserve original repair and puzzle colours, opacity, positioning and dimensions. */
+html body#top .paint-tile:not(:has(.paint-apply:checked)) > [data-glow] {
+  --glow-base-filter: grayscale(1) contrast(.75) brightness(.76); --glow-strength: .55;
+}
+html body#top .puzzle-slot:has(.puzzle-fit:not(:checked)) [data-glow] {
+  --glow-base-filter: grayscale(.9) contrast(.85);
+}
+html body#top :is(.repair-picker,.puzzle-slot,.puzzle-tile) [data-glow] { --glow-strength: .4; }
+html body#top .repair-complete [data-glow] { --glow-strength: .6; }
+html body#top .gate-lamp:not(:has(input:checked)) [data-glow],
+html body#top .repair-gate:not(:has(#light-left:checked)) .repair-gate-left [data-glow],
+html body#top .repair-gate:not(:has(#light-right:checked)) .repair-gate-right [data-glow] { --glow-strength: .14; }
+body.realm-gate .gate-lamp:has(input:checked) img { filter: none; }
+body.realm-gate .repair-lanterns > div::before { background: none; }
+.epilogue-banner:has([data-glow]) { filter: none; }
+.decode-scenery .vs-art:has([data-glow]) { filter: none; }
+@media (hover: hover) {
+  html body#top [data-glow][data-glow]:hover { --glow-strength: 1; }
+}
+html body#top :is(a,summary,.paint-tile,.gate-lamp):focus-within [data-glow] { --glow-strength: 1; }
+
+@keyframes artifact-contour {
+  0%, 100% { filter: var(--glow-off); }
+  12%, 88% { filter: var(--glow-faint); }
+  38%, 62% { filter: var(--glow-bright); }
+}
+@keyframes artifact-crop-light {
+  0%, 100% { opacity: 0; }
+  12%, 88% { opacity: .06; }
+  38%, 62% { opacity: .52; }
+}
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    html body#top [data-glow][data-glow]:where(:not([data-glow="wash"]):not([data-glow="painting"])) {
+      animation: artifact-contour linear both;
+      animation-timeline: view(); animation-range: cover 0% cover 100%;
+    }
+    [data-glow="wash"]::before {
+      animation: artifact-crop-light linear both;
+      animation-timeline: --glow-crop; animation-range: cover 0% cover 100%;
+    }
+    .shaft-sticky [data-glow="painting"]::before {
+      animation: artifact-contour linear both;
+      animation-timeline: --shaft; animation-range: cover 0% cover 100%;
+    }
+    /* SVG graphic groups use their containing HTML box as the scroll subject. */
+    .vs-art { view-timeline-name: --glow-vessels; }
+    html body#top .vs-art [data-glow][data-glow] { animation-timeline: --glow-vessels; }
+    /* A clipping container is not the reading viewport. Track the existing outer
+       scene/card so clipped artwork still responds to page/horizontal scrolling. */
+    .reference-hero-art { view-timeline-name: --glow-hero; }
+    html body#top .reference-hero-art [data-glow][data-glow] { animation-timeline: --glow-hero; }
+    .reference-journey .folio { view-timeline-name: --rs-step, --glow-folio; }
+    html body#top .folio [data-glow][data-glow] { animation-timeline: --glow-folio; }
+    .folio [data-glow="wash"]::before { animation-timeline: --glow-folio; }
+    .decode-scenery .clue { view-timeline-name: --glow-clue; }
+    html body#top .clue [data-glow][data-glow] { animation-timeline: --glow-clue; }
+    .map-frame { view-timeline-name: --glow-map; }
+    html body#top .map-frame [data-glow][data-glow] { animation-timeline: --glow-map; --glow-strength: .4; }
+    #decode .decode-slide { view-timeline-name: --glow-decode-card; view-timeline-axis: inline; }
+    html body#top #decode .decode-subject[data-glow] { animation-timeline: --glow-decode-card; }
+    .f1-gallery-rail > a { view-timeline-name: --glow-gallery-card; view-timeline-axis: inline; }
+    html body#top .f1-gallery-rail [data-glow][data-glow] { animation-timeline: --glow-gallery-card; }
+    .repair-workbench { view-timeline-name: --glow-repair; }
+    html body#top .repair-workbench [data-glow][data-glow] { animation-timeline: --glow-repair; }
+    .puzzle-board { view-timeline-name: --glow-puzzle; }
+    html body#top .puzzle-slot [data-glow][data-glow] { animation-timeline: --glow-puzzle; }
+    /* Keep the wheel's original rotation, lighting only the current realm beat. */
+    html body#top .wheel-carousel [data-glow][data-glow] { animation-timeline: --wheel; }
+    html body#top .fg-1 [data-glow][data-glow] { animation-range: contain 0% contain 20%; }
+    html body#top .fg-2 [data-glow][data-glow] { animation-range: contain 18% contain 40%; }
+    html body#top .fg-3 [data-glow][data-glow] { animation-range: contain 38% contain 60%; }
+    html body#top .fg-4 [data-glow][data-glow] { animation-range: contain 58% contain 80%; }
+    html body#top .fg-5 [data-glow][data-glow] { animation-range: contain 78% contain 100%; }
+    /* Retain the existing arrival/assembly animation beside the filter-only track. */
+    html body#top .theatre-details img[data-glow][data-glow] {
+      animation: realm-unveil .6s ease both, artifact-contour linear both;
+      animation-timeline: auto, view(); animation-range: normal, cover 0% cover 100%;
+    }
+    html body#top .repair-person-slot:has(.repair-seat:checked) img[data-glow][data-glow],
+    html body#top .stack-slot:has(.stack-fit:checked) img[data-glow][data-glow] {
+      animation: repair-seat .54s cubic-bezier(.18,.72,.3,1) both, artifact-contour linear both;
+      animation-timeline: auto, --glow-repair; animation-range: normal, cover 0% cover 100%;
+    }
+    html body#top .repair-complete figure[data-glow][data-glow] {
+      animation: repair-finish .45s ease-out both, artifact-contour linear both;
+      animation-timeline: auto, view(); animation-range: normal, cover 0% cover 100%;
+    }
+    html body#top .puzzle-slot:has(.puzzle-fit:checked) img[data-glow][data-glow] {
+      animation: puzzle-fit .68s cubic-bezier(.22,.7,.27,1) both, artifact-contour linear both;
+      animation-timeline: auto, --glow-puzzle; animation-range: normal, cover 0% cover 100%;
+    }
+    html body#top .puzzle-slot:has(.puzzle-miss:focus) img[data-glow][data-glow] {
+      animation: puzzle-mismatch .29s ease-in-out, artifact-contour linear both;
+      animation-timeline: auto, --glow-puzzle; animation-range: normal, cover 0% cover 100%;
+    }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html body#top [data-glow][data-glow]:not([data-glow="wash"]):not([data-glow="painting"]),
+  .shaft-sticky [data-glow="painting"]::before {
+    animation: none; filter: var(--glow-bright); --glow-strength: .45;
+  }
+  [data-glow="wash"]::before { animation: none; opacity: .2; }
+}

@@ -1,0 +1,80 @@
+[
+  {
+    "asset_id": "F3-SCENE-WATERFALL",
+    "filename": "悬崖海浪循环动画.gif",
+    "source_file": "D:\\桌面C\\交互课程\\汉梦\\into-the-silk-mawangdui\\cloudinary-upload\\incoming\\GIF\\悬崖海浪循环动画.gif",
+    "width": 358,
+    "height": 478,
+    "alpha_bbox": [
+      36,
+      2,
+      349,
+      458
+    ],
+    "has_transparency": true,
+    "placement": "第一幕标题后方的大幅场景，文字在前景",
+    "temporary_src": "../../cloudinary-upload/incoming/GIF/悬崖海浪循环动画.gif",
+    "status": "pending-cloudinary-upload",
+    "cloudinary_url": null,
+    "bytes": 617921,
+    "previous_static_filename": "f3-waterfall-figure.webp",
+    "original_gif_unmodified": true,
+    "frames": 9,
+    "duration_ms": 1440,
+    "loop": 0,
+    "sha256": "d4c3e3906f905a2ec04de4c53e8b83b619b9aeedef13d7eb7290266fe3521ebd",
+    "display_canvas_ratio": "358/478"
+  },
+  {
+    "asset_id": "F3-SCENE-TREE-ROCK",
+    "filename": "传统树景九帧风动画.gif",
+    "source_file": "D:\\桌面C\\交互课程\\汉梦\\into-the-silk-mawangdui\\cloudinary-upload\\incoming\\GIF\\传统树景九帧风动画.gif",
+    "width": 347,
+    "height": 506,
+    "alpha_bbox": [
+      28,
+      16,
+      346,
+      463
+    ],
+    "has_transparency": true,
+    "placement": "原有图片之后、合看本境之前，右侧贴边",
+    "temporary_src": "../../cloudinary-upload/incoming/GIF/传统树景九帧风动画.gif",
+    "status": "pending-cloudinary-upload",
+    "cloudinary_url": null,
+    "bytes": 653990,
+    "previous_static_filename": "f3-tree-rock-right.webp",
+    "original_gif_unmodified": true,
+    "frames": 9,
+    "duration_ms": 1440,
+    "loop": 0,
+    "sha256": "90684d9919455e17406a691cb265d635d5a44d8474af6ac6d2232ba6abf7cd61",
+    "display_canvas_ratio": "658/957"
+  },
+  {
+    "asset_id": "F3-SCENE-GOLD-MOUNTAIN",
+    "filename": "九宫格水墨山水云雾动画.gif",
+    "source_file": "D:\\桌面C\\交互课程\\汉梦\\into-the-silk-mawangdui\\cloudinary-upload\\incoming\\GIF\\九宫格水墨山水云雾动画.gif",
+    "width": 333,
+    "height": 478,
+    "alpha_bbox": [
+      0,
+      18,
+      333,
+      477
+    ],
+    "has_transparency": true,
+    "placement": "画中线索·补充说明之前，左右贴边",
+    "temporary_src": "../../cloudinary-upload/incoming/GIF/九宫格水墨山水云雾动画.gif",
+    "status": "pending-cloudinary-upload",
+    "cloudinary_url": null,
+    "bytes": 903066,
+    "previous_static_filename": "f3-golden-mountain.webp",
+    "original_gif_unmodified": true,
+    "frames": 9,
+    "duration_ms": 1620,
+    "loop": 0,
+    "sha256": "d29b2f4d400012c64d07ee267171b50c422ab3bcfd8fbd19accd378dd397f510",
+    "display_canvas_ratio": "1086/1448"
+  }
+]

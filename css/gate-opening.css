@@ -1,4 +1,8 @@
 /* Fourth realm only. The entry, passage and reading share the existing warm-paper surface. */
+body.realm-gate .gate-complete {
+  margin-top: 20px;
+  text-align: center;
+}
 body.realm-gate .reference-gate #gate.gate-opening {
   display: block; min-height: 0; padding: 0; overflow: visible; color: var(--surface-ink);
 }
@@ -150,6 +154,23 @@ body.realm-gate .gate-scene--lotus {
   width: min(94%,720px); margin: 8px auto 0; pointer-events: none;
 }
 body.realm-gate .gate-scene--lotus + .folio-notes { margin-top: 0; padding-top: 12px; }
+/* CSS equivalents of the former gate-scenes.js: existing breakpoint offsets above
+   already align the full-width scenes with the page. Keep their overlap intrinsic. */
+body.realm-gate .rs-story--gate .folio[aria-labelledby="gate-object-5"] { min-height: 0; padding-bottom: 0; }
+body.realm-gate .gate-scene--pattern { margin-top: calc(-1 * clamp(40px,12vw,64px)); }
+@supports (animation-timeline: view()) {
+  @media (min-width: 701px) {
+    body.realm-gate .rs-story--gate { timeline-scope: --gate-cross-landscape, --gate-cross-pattern; }
+    body.realm-gate .gate-scene--landscape { view-timeline-name: --gate-cross-landscape; }
+    body.realm-gate .gate-scene--pattern { view-timeline-name: --gate-cross-pattern; }
+    body.realm-gate .rs-story--gate > .folio-map {
+      animation: gate-map-yield linear, gate-map-yield linear;
+      animation-timeline: --gate-cross-landscape, --gate-cross-pattern;
+      animation-range: entry 0% exit 100%, entry 0% exit 100%;
+    }
+    @keyframes gate-map-yield { from, to { visibility: hidden; } }
+  }
+}
 /* Equal visible heights, not equal PNG canvases. Only fully transparent margins
    are clipped: left (124,5)-(1095,1152), right (25,0)-(1045,1222). */
 body.realm-gate .gate-que-frame {

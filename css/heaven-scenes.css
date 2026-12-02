@@ -1,15 +1,90 @@
-/* Fifth realm only: calligraphy -> unchanged common painting choreography -> article. */
-body.realm-heaven main>.focus-intro,
-body.realm-heaven:has(main :target) main>.focus-intro{display:block;position:relative;inset:auto;height:var(--riyue-view);z-index:2;margin:0;animation:none;pointer-events:none;background:none;scroll-margin-top:var(--riyue-top)}
-body.realm-heaven .focus-intro .fi-sticky{position:relative;inset:auto;top:auto;height:var(--riyue-view);min-height:0;padding:0;opacity:1;visibility:visible}
-body.realm-heaven .focus-intro .fi-frame{animation:none;opacity:1;transform:translate(-50%,-50%) scale(.92)}
-body.realm-heaven .riyue-content{margin-top:0}
-@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){
- body.realm-heaven main>.focus-intro,body.realm-heaven:has(main :target) main>.focus-intro{height:240svh;margin-top:calc(-1 * var(--riyue-view));view-timeline-name:--heaven-painting;view-timeline-axis:block;view-timeline-inset:var(--riyue-top) 0}
- body.realm-heaven .focus-intro .fi-sticky{position:sticky;top:var(--riyue-top);animation:realm-entry-dismiss linear both;animation-timeline:--heaven-painting;animation-range:contain 0% contain 100%}
- body.realm-heaven .focus-intro .fi-frame{animation:realm-entry-zoom cubic-bezier(.25,.6,.3,1) both;animation-timeline:--heaven-painting;animation-range:contain 0% contain 100%}
- body.realm-heaven .riyue-content{margin-top:calc(-1 * var(--riyue-view))}
-}}
+/* Fifth realm only. Original calligraphy remains driven by its scroll timeline.
+   Third realm: realm-entry-surface.css, 1.8s, cubic-bezier(.25,.6,.3,1).
+   After scale(22): .12s reveal, .96s zoom, .12s hold, .30s crossfade.
+   The trigger starts this clock at the end of the strokes, never at page load. */
+body.realm-heaven .riyue-stroke-entry {
+  position:absolute; top:100%; width:1px; height:1px;
+  /* The document already reserves nav-height + 10px in scroll-padding-top. */
+  scroll-margin-top:-10px; pointer-events:none;
+}
+body.realm-heaven .riyue-silk-transition { display:none; }
+/* A one-pixel landing target stops a wheel/touch fling at the article start.
+   It has no flow height and does not change the hero composition. */
+body.realm-heaven .riyue-content-start {
+  position:absolute; top:0; left:0; width:1px; height:1px;
+  pointer-events:none; scroll-margin-top:-10px;
+}
+@supports (animation-trigger: --riyue-silk play-once) {
+  @media (prefers-reduced-motion:no-preference) {
+    /* Only the existing automatic painting transition holds the landing.
+       Before/after it, native scrolling remains completely unsnapped.
+       A positive delay plus forwards fill keeps this inactive on page load. */
+    html:has(body.realm-heaven):not(:has(.riyue-content :target)) {
+      trigger-scope:--riyue-silk;
+      animation:riyue-land-at-start 1.499s .001s steps(1,end) forwards;
+      animation-trigger:--riyue-silk play-once;
+    }
+    body.realm-heaven .riyue-content-start {
+      scroll-snap-align:start; scroll-snap-stop:always;
+    }
+    body.realm-heaven .riyue-intro {
+      timeline-trigger:--riyue-silk --riyue-entry contain 94% cover 100%;
+    }
+    body.realm-heaven .riyue-stroke-entry { top:calc(var(--riyue-view) * 2.068 + 2px); }
+    body.realm-heaven .riyue-intro-stage {
+      animation:riyue-stage-dismiss 1.5s linear both;
+      animation-trigger:--riyue-silk play-once;
+    }
+    body.realm-heaven .riyue-silk-transition {
+      position:fixed; inset:var(--riyue-top) 0 0; z-index:2; display:grid; place-items:center;
+      overflow:clip; pointer-events:none;
+      background:linear-gradient(145deg,var(--tone-a),var(--tone-b) 55%,var(--tone-c));
+      animation:riyue-silk-reveal .12s ease-out both;
+      animation-trigger:--riyue-silk play-once;
+    }
+    body.realm-heaven .riyue-silk-transition::before {
+      content:""; position:absolute; inset:0; pointer-events:none;
+      background:url('https://res.cloudinary.com/sogzqizm/image/upload/v1796137877/common-detail-01.webp') center/800px auto;
+      opacity:.12; mix-blend-mode:soft-light;
+    }
+    body.realm-heaven .riyue-silk-image {
+      position:relative; display:block;
+      width:min(86vw,calc(var(--riyue-view) * .51),480px);
+      height:auto; max-width:none; aspect-ratio:1080/1681;
+      object-fit:contain; transform-origin:50% 50%;
+      animation:riyue-silk-zoom .96s .12s cubic-bezier(.25,.6,.3,1) both;
+      animation-trigger:--riyue-silk play-once;
+    }
+    /* Article starts under the final stroke viewport; no second scroll scene. */
+    body.realm-heaven .riyue-content {
+      /* Match #heaven-painting-entry, 2px beyond the existing 94% trigger. */
+      margin-top:calc(var(--riyue-view) * -1.132 + 2px);
+      /* The opaque opening fades off the real article. Keeping the article
+         readable also covers fast scrolls that skip the trigger range. */
+      opacity:1;
+    }
+  }
+}
+@keyframes riyue-land-at-start {
+  from { scroll-snap-type:y mandatory; }
+  to { scroll-snap-type:none; }
+}
+@keyframes riyue-silk-reveal {
+  from { opacity:0; visibility:hidden; }
+  to { opacity:1; visibility:visible; }
+}
+@keyframes riyue-silk-zoom {
+  from { transform:translateY(6px) scale(.7); }
+  to { transform:translateY(0) scale(1.08); }
+}
+@keyframes riyue-stage-dismiss {
+  0%,80% { opacity:1; visibility:visible; }
+  100% { opacity:0; visibility:hidden; }
+}
+/* Keep direct chapter links readable without replaying the introduction. */
+body.realm-heaven:has(.riyue-content :target) .riyue-intro { display:none; }
+body.realm-heaven:has(.riyue-content :target) .riyue-content { margin-top:0; animation:none; opacity:1; }
+
 /* Decorative references are independent from archaeological illustrations. */
 body.realm-heaven .reference-heaven #heaven{isolation:isolate;overflow:clip}
 body.realm-heaven .reference-heaven .riyue-ornament{position:absolute;inset:0 auto auto 0;z-index:0;display:block;width:100%;max-width:none;height:auto;margin:0;padding:0;border:0;opacity:.18;pointer-events:none}
@@ -19,4 +94,3 @@ body.realm-heaven .reference-heaven .riyue-scene>img{position:relative;display:b
 body.realm-heaven .reference-heaven .mn-steps>.riyue-magnolia{width:min(38vw,620px);margin:8px -5vw 8px auto;z-index:0}
 body.realm-heaven .reference-heaven .riyue-landscape{margin-block:0}
 @media(max-width:700px){body.realm-heaven .reference-heaven .mn-steps>.riyue-magnolia{width:70vw;margin:8px -6vw 8px auto}}
-@media(prefers-reduced-motion:reduce){body.realm-heaven main>.focus-intro,body.realm-heaven:has(main :target) main>.focus-intro{height:var(--riyue-view);margin:0;view-timeline-name:none}body.realm-heaven .focus-intro .fi-sticky{position:relative;top:auto;animation:none}body.realm-heaven .focus-intro .fi-frame{animation:none}body.realm-heaven .riyue-content{margin-top:0}}
